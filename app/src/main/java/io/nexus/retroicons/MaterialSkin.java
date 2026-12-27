@@ -97,7 +97,7 @@ final class MaterialSkin {
         final String icon;final Paint p=new Paint(Paint.ANTI_ALIAS_FLAG);final Path path=new Path();
         int color;boolean checked;
         Glyph(Context c,String icon,int color){super(c);this.icon=icon;this.color=color;setImportantForAccessibility(IMPORTANT_FOR_ACCESSIBILITY_NO);}
-        void update(int color,boolean checked){this.color=color;this.checked=checked;invalidate();}
+        void update(int color,boolean checked){if(this.color==color&&this.checked==checked)return;this.color=color;this.checked=checked;invalidate();}
         @Override protected void onDraw(Canvas canvas){
             super.onDraw(canvas);float scale=Math.min(getWidth(),getHeight())/24f;
             canvas.save();canvas.translate((getWidth()-24*scale)/2,(getHeight()-24*scale)/2);canvas.scale(scale,scale);

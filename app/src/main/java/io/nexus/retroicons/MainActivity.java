@@ -48,7 +48,7 @@ import java.util.concurrent.ThreadPoolExecutor;
 
 public class MainActivity extends Activity {
     private static final int SAVE_ICON=41, SAVE_BACKUP=42, IMPORT_FONT=43, IMPORT_PROFILE=44, EXPORT_PROFILE=45;
-    private static final String VERSION="2.3.0";
+    private static final String VERSION="1.0.1 Aurora";
     private AppearancePrefs prefs;private FontEngine fontEngine;private UiStrings txt;private String locale="en";
     private String tr(String s){return txt==null?s:txt.get(s);}
     private String formatNumber(int n){return java.text.NumberFormat.getIntegerInstance(Locale.forLanguageTag(locale)).format(n);}
@@ -192,7 +192,7 @@ public class MainActivity extends Activity {
             Exception failure=null;
             try{loadCatalog();}catch(Exception e){failure=e;}
             final Exception error=failure;
-            long wait=animate?Math.max(0,("minimal".equals(prefs.splash)?850:1220)-(SystemClock.uptimeMillis()-started)):0;
+            long wait=animate?Math.max(0,("minimal".equals(prefs.splash)?320:720)-(SystemClock.uptimeMillis()-started)):0;
             startupHandler.postDelayed(()->{
                 if(isDestroyed()||isFinishing())return;
                 if(error!=null){

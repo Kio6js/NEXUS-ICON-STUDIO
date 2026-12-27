@@ -1,0 +1,14 @@
+Nexus experimental Prism dock motion, modified 2026-12-27. GPL-3.0-or-later.
+Adapted from Glassgram contributors (GPL-3.0-or-later)
+https://github.com/shashachkaaa/Glassgram/tree/fc228ce0131ba1c64214bbeb8f0974b195b0f02c
+scripts/prepare_glasmio_ui.py (adjusted lens flex ranges).
+Glasmio Copyright 2026 NEORUAA, Apache-2.0
+https://github.com/NEORUAA/Glasmio/tree/611819ef9d62a65ebe7cff01275d234a450bf958
+NavigationTabMotion.kt, IosLoupeMotion.kt and LiquidMenuMorphMotion.kt.
+NexusTabMotion.kt combines selected functions, removes the upstream gesture
+adapter and uses Nexus input, sizing, four slots, motion settings and Prism rendering.
+See LICENSE and THIRD_PARTY_NOTICES.md for upstream terms.
+GlassBottomBar.kt adapts the expanded GlasmioNavigationBar, hit testing, touch anchor,
+platter response and tab layout from Glassgram's generated GlassBottomBar.kt and
+NavigationIndicatorGeometry.kt. Nexus supplies the four controls and Prism background.
+Telegram services, search, snow and compact modes are excluded.

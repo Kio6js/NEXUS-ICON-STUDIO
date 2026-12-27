@@ -28,7 +28,7 @@ final class LauncherEdition {
         return "io.nexus.retroicons.era"+edition;
     }
     static int current(Context c,String prefix){
-        if(id(prefix).isEmpty())return 43;
+        if(id(prefix).isEmpty())return 46;
         try{
             String pkg=packageId(prefix);
             android.content.pm.PackageManager pm=c.getPackageManager();

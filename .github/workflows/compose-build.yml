@@ -1,4 +1,4 @@
-name: Nexus Compose 3.3.1
+name: Nexus 1.0.1 Aurora
 on:
   workflow_dispatch:
   push:
@@ -19,7 +19,6 @@ jobs:
         with:
           gradle-version: '8.9'
       - uses: android-actions/setup-android@v4
-      - uses: android-actions/setup-android@v4
       - name: Install Android SDK
         run: sdkmanager "platforms;android-35" "build-tools;35.0.0"
       - name: Build actual Kotlin and Compose app
@@ -30,9 +29,10 @@ jobs:
           test -f "$APK"
           "$ANDROID_HOME/build-tools/35.0.0/aapt2" dump badging "$APK" | head -8
           python3 tools/verify-compose-apk.py "$APK"
+          python3 tools/test-aurora.py "$APK"
       - uses: actions/upload-artifact@v4
         with:
-          name: Nexus_2.0_Compose_3.3.1_unsigned
+          name: Nexus_Aurora_1.0.1_unsigned
           path: app/build/outputs/apk/release/app-release-unsigned.apk
           if-no-files-found: error
           retention-days: 7

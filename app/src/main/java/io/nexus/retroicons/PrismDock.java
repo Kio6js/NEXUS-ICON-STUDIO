@@ -29,7 +29,8 @@ final class PrismDock extends FrameLayout {
     final View source; final View backdrop;
     final String mode; final int tint,accent;
     float blur,refraction,opacity;
-    final int interval;
+    int interval; boolean paused;
+    void pauseCapture(){paused=true;removeCallbacks(refresh);queued=false;}
     private Object gpu;
     private long lastRecord;
     private boolean queued,thermalLimited,failed;
@@ -61,7 +62,7 @@ final class PrismDock extends FrameLayout {
 
     /** Used by Compose scroll observers and native scroll containers. */
     void schedule(){
-        if(!isAttachedToWindow()||getWindowVisibility()!=View.VISIBLE||queued||"solid".equals(mode)||"off".equals(mode)||Build.VERSION.SDK_INT<31||failed)return;
+        if(paused||!isAttachedToWindow()||getWindowVisibility()!=View.VISIBLE||queued||"solid".equals(mode)||"off".equals(mode)||Build.VERSION.SDK_INT<31||failed)return;
         long delay=Math.max(0,interval-(SystemClock.uptimeMillis()-lastRecord));
         queued=true;postDelayed(refresh,delay);
     }
@@ -87,7 +88,7 @@ final class PrismDock extends FrameLayout {
     @Override protected void onSizeChanged(int w,int h,int ow,int oh){super.onSizeChanged(w,h,ow,oh);rim.setShader(null);cap=null;release();failed=false;schedule();}
     private void release(){if(Build.VERSION.SDK_INT>=31&&gpu!=null)Gpu31.release(gpu);gpu=null;}
     private void capture(){
-        if(!isAttachedToWindow()||getWindowVisibility()!=View.VISIBLE||getWidth()==0||getHeight()==0)return;
+        if(paused||!isAttachedToWindow()||getWindowVisibility()!=View.VISIBLE||getWidth()==0||getHeight()==0)return;
         lastRecord=SystemClock.uptimeMillis();
         if(Build.VERSION.SDK_INT<31||!source.isHardwareAccelerated()){renderer="Solid fallback";release();backdrop.invalidate();return;}
         thermalLimited=PerformanceLab.thermal(getContext())>=3;

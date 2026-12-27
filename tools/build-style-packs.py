@@ -22,6 +22,9 @@ def pack(style):
   name=f.name.removeprefix(prefix);names.add(pathlib.Path(name).stem);shutil.copyfile(f,draw/name)
  for f in (src/'res/drawable-nodpi').glob('pack_logo.png' if style=='hyper' else '*.png'):shutil.copyfile(f,draw/f.name)
  af=ET.parse(src/'res/xml'/('hyper_filter.xml' if style=='hyper' else 'appfilter.xml'))
+ if style!='hyper':
+  for entry in af.findall('item'):
+   if entry.get('drawable','').startswith('ic_aurora_'):af.getroot().remove(entry)
  items=af.findall('item');assert len(items)==(507 if style=="hyper" else 5352)
  if style=='hyper':
   for i in items:

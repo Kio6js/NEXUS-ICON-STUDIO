@@ -16,7 +16,7 @@ final class MigrationEngine {
  static JSONObject obj(String raw){try{return new JSONObject(raw);}catch(Exception e){return new JSONObject();}}
  static JSONObject snapshot(Context c)throws Exception{
     SharedPreferences s=StudioPrefs.store(c);JSONObject j=new JSONObject();
-    j.put("format","nexus-retro-migration");j.put("schema",SCHEMA);j.put("release","2.3.0");j.put("appearance",AppearancePrefs.load(c).json());j.put("studio",StudioPrefs.exportProfile(c));
+    j.put("format","nexus-retro-migration");j.put("schema",SCHEMA);j.put("release","1.0.1 Aurora");j.put("appearance",AppearancePrefs.load(c).json());j.put("studio",StudioPrefs.exportProfile(c));
     JSONArray favorites=new JSONArray();ArrayList<String> ids=new ArrayList<>(c.getSharedPreferences("nexus_favorites",0).getStringSet("ids",Collections.emptySet()));Collections.sort(ids);for(String id:ids)favorites.put(id);
     j.put("favorites",favorites);j.put("collections",obj(s.getString("collections","{}")));j.put("manual_mappings",obj(s.getString("manual_mappings","{}")));
     JSONObject w=new JSONObject();w.put("tint",s.getInt("workshop_tint",0xff4b78b1));w.put("corner",StudioPrefs.number(c,"workshop_corner",72,100));w.put("gloss",StudioPrefs.number(c,"workshop_gloss",66,100));j.put("workshop",w);

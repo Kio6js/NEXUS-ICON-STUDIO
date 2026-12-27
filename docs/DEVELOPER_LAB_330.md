@@ -6,7 +6,7 @@
 
 ## ابزارهای توسعه
 
-ورود از تنظیمات با peigon tea یا pigeon tea. در هر ابزار یک متن با دکمهٔ ذخیره روی گوشی نگه داشته می‌شود. هیچ توکن یا رمز عبوری داخل این متن‌ها وارد نکنید. خروجی قابل انتخاب و کپی است. زبان کنسول انگلیسی است. شل سیستم، روت یا اجرای فایل در دسترس نیست.
+ورود از تنظیمات با [developer passphrase] یا [developer passphrase]. در هر ابزار یک متن با دکمهٔ ذخیره روی گوشی نگه داشته می‌شود. هیچ توکن یا رمز عبوری داخل این متن‌ها وارد نکنید. خروجی قابل انتخاب و کپی است. زبان کنسول انگلیسی است. شل سیستم، روت یا اجرای فایل در دسترس نیست.
 
 Each command runs independently against the active in-app catalog. Use help, pack, stats, categories, find camera, or show followed by an exact icon ID. A script is limited to 4096 characters.
 

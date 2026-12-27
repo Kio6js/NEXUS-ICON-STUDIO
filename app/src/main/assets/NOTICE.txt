@@ -1,6 +1,6 @@
-Nexus Universal 1.0 (2.3.0) • Copyright 2026 Kiyarash Farhid
+Nexus Icon Studio 3.4.0 • Copyright 2026 Kiyarash Farhid
 The Nexus application code is free software under the GNU General Public License, version 3 or any later version. You may redistribute and modify it under those terms. It comes without warranty, including merchantability or fitness for a particular purpose. See GPL-3.0.txt.
-Corresponding source: NexusUniversal_Source.zip, supplied alongside the APK.
+Corresponding source: NR340.zip, supplied alongside the APK.
 
 KernelSU contributors • GPL-3.0-or-later
 https://github.com/tiann/KernelSU/tree/6f02d30148555d8bed2ac4a2da8e8063013bfa59/manager/app/src/main/java/me/weishu/kernelsu/ui/component
@@ -10,3 +10,7 @@ The GPL notice covers application code. Artwork, marks, reference data and fonts
 
 Launcher editions: Nexus Glass 2007, Leather 2010, Steel 2012, Prism 2026, Hyper 4, Nothing-inspired Mono.
 Each edition is an independently signed Android launcher resource pack. The host reconstructs each APK byte-for-byte from its existing art and signed index. User confirmation and compatible launcher are required.
+
+Navigation port, December 27, 2026. Derived from Glassgram fc228ce (GPL-3.0-or-later)
+and Glasmio 611819e (Copyright 2026 NEORUAA, Apache-2.0).
+See app/src/main/assets/glass-dock for changes, links, license and third-party notices.

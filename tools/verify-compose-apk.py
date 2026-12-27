@@ -5,10 +5,10 @@ with zipfile.ZipFile(sys.argv[1]) as z:
     data=b"".join(z.read(n) for n in z.namelist() if n.startswith("classes") and n.endswith(".dex"))
     assert b"Lio/nexus/retroicons/RenaissanceActivity;" in data, "Kotlin activity missing"
     assert b"Landroidx/compose/runtime/Composer;" in data, "Compose runtime missing"
-    assert len(json.loads(z.read("assets/catalog.json")))==1505
-    assert len(json.loads(z.read("assets/packages.json")))==1209
-    assert len(list(ET.fromstring(z.read("assets/appfilter.xml")).iter("item")))==5352
-    print("PASS: actual Compose runtime and RenaissanceActivity DEX markers, 1505 graphics and 5352 mappings.")
+    assert len(json.loads(z.read("assets/catalog.json")))==5505
+    assert len(json.loads(z.read("assets/packages.json")))==8762
+    assert len(list(ET.fromstring(z.read("assets/appfilter.xml")).iter("item")))==19256
+    print("PASS: actual Compose runtime and RenaissanceActivity DEX markers, 5505 graphics and 19256 mappings.")
     for marker in [b'DampedDragAnimation;',b'DragGestureInspectorKt;',b'PrismStyle;',b'iconFlight']:
         assert marker in data,marker
     project=Path(__file__).resolve().parents[1]
@@ -24,9 +24,13 @@ with zipfile.ZipFile(sys.argv[1]) as z:
     catalog={x['name'] for x in json.loads(z.read('assets/catalog.json'))}
     hyper={i["name"] for i in json.loads(z.read("assets/hyper_catalog.json"))}
     assert len(hyper)==73
-    assert len(catalog)==1505
+    extra={k for k in catalog if k.startswith('ic_aurora_')}
+    shared=catalog-extra
+    assert len(catalog)==5505 and len(extra)==4000 and len(shared)==1505
+    assert extra<=set(items.values()) and extra<=set(packages.values())
+    assert len({k for k,v in packages.items() if v in extra})==7553
     assert set(items.values())<=catalog
-    assert {x.get('drawable') for x in ET.fromstring(z.read('assets/drawable.xml')).iter('item')}==catalog|{'era'+k+'_'+n for k in ['2007','2010','2012','2026','mono'] for n in catalog}|{'erahyper_'+n for n in hyper}
+    assert {x.get('drawable') for x in ET.fromstring(z.read('assets/drawable.xml')).iter('item')}==catalog|{'era'+k+'_'+n for k in ['2007','2010','2012','2026','mono'] for n in shared}|{'erahyper_'+n for n in hyper}
     for name in ['appfilter.xml','drawable.xml']:
         assert z.read('assets/'+name)==(project/'app/src/main/res/xml'/name).read_bytes()
     from hashlib import sha256
@@ -34,13 +38,16 @@ with zipfile.ZipFile(sys.argv[1]) as z:
     assert len(additions)==300
     art={sha256(z.read(n)).digest() for n in z.namelist() if n.endswith('.webp')}
     new={sha256((project/'app/src/main/res/drawable-nodpi'/(n+'.webp')).read_bytes()).digest() for n in additions}
+    fresh={sha256((project/'app/src/main/res/drawable-nodpi'/(n+'.webp')).read_bytes()).digest() for n in extra}
+    assert len(fresh)==4000 and fresh<=art
+    print('PASS 4000 unique Aurora icons and 7553 additional package identifiers')
     assert len(new)==300 and new<=art
     print('PASS: Copypus and Maglev exact activities, 300 distinct WebP resources, matching XML indexes')
     for year in ("2007","2010","2012","2026","hyper","mono"):
-        expected={sha256((project/'app/src/main/res/drawable-nodpi'/('era%s_%s.webp'%(year,n))).read_bytes()).digest() for n in (hyper if year=="hyper" else catalog)}
+        expected={sha256((project/'app/src/main/res/drawable-nodpi'/('era%s_%s.webp'%(year,n))).read_bytes()).digest() for n in (hyper if year=="hyper" else shared)}
         assert expected<=art
-    assert len(z.read('assets/margins.txt').splitlines())==9103
-    assert sum(n.endswith('.webp') for n in z.namelist())>=9103
+    assert len(z.read('assets/margins.txt').splitlines())==13103
+    assert sum(n.endswith('.webp') for n in z.namelist())>=13103
     for method in (b'TimeMachine', b'Welcome', b'Editor', b'History', b'previewLayer',b'Installed'):
         assert method in data,method
-    print('PASS: all 7598 variants packaged, all 9103 margin checks, new Compose screens')
+    print('PASS: all 7598 variants packaged, all 13103 margin checks, new Compose screens')

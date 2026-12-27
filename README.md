@@ -1,11 +1,11 @@
 # NEXUS-ICON-STUDIO
-An open-source Android icon studio bringing back the soul of classic design. 9,100+ icon variants, 7 visual styles, launcher integration and powerful customization tools. No root required.Nexus Retro 路 Icon Studio
+An open-source Android icon studio bringing back the soul of classic design. 13,103 icon variants, 7 visual styles, launcher integration and powerful customization tools. No root required.
 
 **Back when icons had a soul.**
 
-Android 6.0+ 路 Version 3.3.1 路 Seven collections 路 No root required
+Android 6.0+ · Version 1.0.1 Aurora · Seven collections · No root required
 
-[Quick start](#quick-start) 路 [Collections](#collections) 路 [Icon Doctor](#icon-doctor) 路 [Build from source](#build-from-source) 路 [Contributing](#contributing) 路 [Licensing](#licensing)
+[Quick start](#quick-start) · [Collections](#collections) · [Icon Doctor](#icon-doctor) · [Build from source](#build-from-source) · [Contributing](#contributing) · [Licensing](#licensing)
 
 Remember when a calendar icon looked like a little stack of paper, a camera had a polished lens, and even the corners of a button caught the light? Nexus Retro brings that attention to texture, depth, and detail to an Android home screen.
 
@@ -15,9 +15,9 @@ Nexus Retro is built in Kotlin and Java with Jetpack Compose and Android Views. 
 
 ## Quick start
 
-1. Install the Studio APK from a trusted build of this project. The 3.3.1 build is named `Nexus331.apk`.
+1. Install the Studio APK from a trusted build of this project. The Aurora build is named `Nexus-Aurora-1.0.1.apk`.
 2. Open **Icon styles** or **Time Machine**. Pick a collection and browse the gallery. Studio remembers your selection.
-3. For **Original**, select the main Nexus pack in your launcher's icon settings. For another style, open **Settings 鈫� Icon pack plugins** in Studio and install the matching companion pack.
+3. For **Original**, select the main Nexus pack in your launcher's icon settings. For another style, open **Settings → Icon pack plugins** in Studio and install the matching companion pack.
 4. If Android asks for permission to install from Studio, allow it only if you trust the build. Return to Studio, tap **Install** again, and confirm the system prompt.
 5. Open your launcher's icon pack settings and select the pack by name. Check a few familiar apps on your home screen.
 
@@ -27,9 +27,9 @@ Already using a companion pack? After updating Studio, check **Icon pack plugins
 
 ## Collections
 
-| Collection | Visual style | Icons in 3.3.1 |
+| Collection | Visual style | Icons in Aurora |
 | --- | --- | ---: |
-| Original | Classic illustrated icons with depth, highlights, and shadows | 1,505 |
+| Original | Classic illustrated icons with depth, highlights, and shadows | 5,505 |
 | Glass 2007 | Curved reflections and polished edges | 1,505 |
 | Leather 2010 | Warm borders and fine stitching | 1,505 |
 | Steel 2012 | Brushed metal frames and hardware details | 1,505 |
@@ -37,9 +37,9 @@ Already using a companion pack? After updating Studio, check **Icon pack plugins
 | Nothing Mono | High-contrast monochrome artwork on circular tiles | 1,505 |
 | Hyper 4 | A smaller collection for selected apps, including eight Nexus additions | 73 |
 
-The seven collections contain **9,103 icon variants**. Six share a catalog of 1,505 designs. Hyper has its own catalog and leaves unsupported apps to the launcher's usual behavior. The years describe visual themes.
+The seven collections contain **13,103 icon variants**. Original includes 4,000 new designs plus the 1,505 shared with five companion packs. Hyper has its own catalog and leaves unsupported apps to the launcher's usual behavior. The years describe visual themes.
 
-The standard launcher filter contains **5,352 component mappings**. Several launcher activities can point to the same design, so the number of mappings differs from the number of distinct apps.
+The standard launcher filter contains **19,256 component mappings**. Several launcher activities can point to the same design, so the number of mappings differs from the number of distinct apps.
 
 ## Inside the studio
 
@@ -79,7 +79,7 @@ The part before the slash is the package. Everything after it identifies the lau
 4. Open an issue with the relevant lines and the actual version shown in Studio. In 3.3.1, the copied report header can still show an older version.
 
 ```text
-Studio version    3.3.1
+Studio version    1.0.1 Aurora
 Device            A142
 Android           17
 Launcher          com.nothing.launcher
@@ -89,6 +89,33 @@ Component         com.psiphon3/ca.psiphon.psiphon4.MainActivity
 Observed          The launcher shows the original app icon.
 ```
 
+### 1.0.1 Aurora · Hotfix
+
+Find the new designs in Original → Gallery → Aurora 4000, or open Aurora 4000 from Release Vault. The 4,000 design files map to 7,553 additional package IDs. The six separately signed companion packs remain unchanged.
+
+Press and slide across the floating dock to see a continuous mesh refract the labels and symbols. For the monochrome menu open Time Machine → 2007 Edition. Back from the main menu returns to Aurora. Selecting Apply opens the 2007 pack setup.
+
+The artwork import uses [Lawnicons at 06d4b78](https://github.com/LawnchairLauncher/lawnicons/tree/06d4b7884b61bacc9381d8b93a9796f2ec400a65) under Apache 2.0. See licenses/LAWNICONS-NOTICE.txt. All generated WebP files are included. No artwork generation step is needed to build. The optional tools/aurora4000.py documents the one-time conversion from the 1.0 catalog on Linux with librsvg, Python, Pillow and NumPy.
+
+### 1.0 Aurora · Reboot
+
+Aurora starts the new naming series. The Android package keeps its identity and advances from code 44 to 45. See Release Vault for the original series through 3.4.0. Companion packs retain their own versions.
+
+- Drag across the floating dock to see a curved magnifier split the captions and glyphs. The four Nexus routes stay available in right-to-left layouts. Enable motion and the floating dock for this effect.
+- Open a gallery icon and scrub through the four historical collections. Tap an unmapped app in Icon Doctor to generate an offline design. Icon DNA uses the installed app artwork with separate frame, shadow and palette presets. Save PNG or pin a shortcut on supported launchers.
+- Home Preview compares a simulated grid with the themed result. Choose an image or use the system wallpaper accent. The palette applies to the preview and to new DNA compositions.
+- Studio opening effects follow the chosen collection. Tilt highlights run in the editor and detail screen when the device has a gyroscope and motion is enabled.
+- Frame timing adjusts the dock blur under load. The gallery warms up to four additional thumbnails after scrolling settles. Refresh rate remains under device control.
+
+Build using JDK 17, Gradle 8.9, Android SDK 35 and Build Tools 35.0.0. Run the existing release workflow or execute `gradle :app:assembleRelease`. The source archive excludes signing keys. Run `python3 tools/test-aurora.py app/build/outputs/apk/release/app-release-unsigned.apk` after packaging.
+
+### What changed in 3.4.0
+
+- The floating dock adapts Glassgram and Glasmio navigation geometry and spring motion to the Nexus Prism renderer. See NOTICE and app/src/main/assets/glass-dock for credits and license terms.
+- Tap to skip the new Studio opening animation, or select Minimal or Off in Appearance.
+- Page transitions, touch feedback and the home preview use coordinated motion. Recent catalog results are cached to speed up style changes.
+- The six companion packs retain their 3.3.1 versions.
+
 ### What changed in 3.3.1
 
 This release adds exact launcher matches for **ComicScreen, Flow, Hamrah-E-Aval, Hitman GO, Muse, Open SSTP Client, Psiphon, and Teeny Titans 2** across all seven collections.
@@ -96,26 +123,6 @@ This release adds exact launcher matches for **ComicScreen, Flow, Hamrah-E-Aval,
 The Muse entry targets the specific Chromium WebAPK ID in the [A142 report](tools/a142-331.txt). If another installation uses a different ID, please include its component in your report.
 
 All 56 app and collection combinations passed the mapping checks. The six companion APKs were also reconstructed from the signed Studio build and verified. Visual behavior on a physical A142 running Nothing Launcher remains unconfirmed.
-
-## Developer Lab
-
-The console works against the active in-memory catalog. Start with one command at a time.
-
-```text
-help
-pack
-stats
-categories
-find camera
-```
-
-For a narrower query, try the SQL subset.
-
-```sql
-SELECT name FROM icons WHERE category = 'Phone' LIMIT 8
-```
-
-The Lab also includes a small BASIC interpreter, JSON parsing, and a hex color contrast tool. The catalog console has no system shell or root access. Saved snippets remain on the device, so keep credentials and tokens out of them. See the [Developer Lab guide](docs/DEVELOPER_LAB_330.md) for syntax, limits, and the separate GitHub Actions workflow.
 
 ## Build from source
 
@@ -164,10 +171,10 @@ These checks cover the packaged catalogs, launcher filters, companion reconstruc
 
 ## Contributing
 
-- **Missing icons** 鈥� Include the component from Icon Doctor and the affected collection.
-- **Artwork** 鈥� Share an original design or a source with clear redistribution terms. Include authorship and license information.
-- **Launcher bugs** 鈥� Include your launcher version, Android version, pack version, steps to reproduce, and a cropped screenshot if useful.
-- **Translations** 鈥� Include the screen name, current wording, and suggested replacement. For Persian, check alignment and mixed right-to-left and left-to-right text.
+- **Missing icons** — Include the component from Icon Doctor and the affected collection.
+- **Artwork** — Share an original design or a source with clear redistribution terms. Include authorship and license information.
+- **Launcher bugs** — Include your launcher version, Android version, pack version, steps to reproduce, and a cropped screenshot if useful.
+- **Translations** — Include the screen name, current wording, and suggested replacement. For Persian, check alignment and mixed right-to-left and left-to-right text.
 
 For code changes, keep the pull request focused and describe which checks you ran. If the change affects a companion pack, include results from the reconstruction tests.
 
@@ -186,4 +193,4 @@ Nexus Retro is an independent project. Product names identify compatible apps, l
 
 ---
 
-**Created by Kiyarash Farhid** 路 Made with nostalgia, curiosity, and questionable sleeping habits.
+**Created by Kiyarash Farhid** · Made with nostalgia, curiosity, and questionable sleeping habits.
