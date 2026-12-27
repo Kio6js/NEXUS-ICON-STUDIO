@@ -1,0 +1,785 @@
+# preferred stem|category|package|launcher components (fully-qualified or dot-relative, comma-separated)
+Phone|Phone|com.android.dialer|.main.impl.MainActivity,.DialtactsActivity
+Phone|Phone|com.google.android.dialer|com.google.android.dialer.extensions.GoogleDialtactsActivity,.main.impl.MainActivity,.DialtactsActivity
+Phone|Phone|com.samsung.android.dialer|.DialtactsActivity,com.samsung.android.dialer.DialtactsActivity
+Phone|Phone|com.android.contacts|.activities.DialtactsActivity
+Contacts|Phone|com.google.android.contacts|.activities.PeopleActivity,.activities.ContactsActivity
+Contacts|Phone|com.android.contacts|.activities.PeopleActivity,.activities.ContactsActivity
+Contacts|Phone|com.samsung.android.app.contacts|.activities.PeopleActivity,.activities.MainActivity
+Messages|Phone|com.google.android.apps.messaging|.ui.ConversationListActivity,.ui.ConversationListActivityAlias
+Messages|Phone|com.android.mms|.ui.ConversationList
+Messages|Phone|com.samsung.android.messaging|.ui.view.main.WithActivity,.ui.view.main.MainActivity
+Settings|Phone|com.android.settings|.Settings
+Camera|Phone|com.android.camera|.Camera,.CameraLauncher
+Camera|Phone|com.android.camera2|.CameraActivity
+Camera|Phone|com.google.android.GoogleCamera|com.android.camera.CameraLauncher,com.android.camera.CameraActivity
+Camera|Phone|com.sec.android.app.camera|.Camera
+Camera|Phone|org.lineageos.aperture|.CameraActivity,.MainActivity
+Camera|Phone|net.sourceforge.opencamera|.MainActivity
+Calculator|Phone|com.google.android.calculator|.Calculator
+Calculator|Phone|com.android.calculator2|.Calculator
+Calculator|Phone|com.sec.android.app.popupcalculator|.Calculator
+Calendar|Phone|com.google.android.calendar|.LaunchActivity
+Calendar|Phone|com.android.calendar|.AllInOneActivity
+Calendar|Phone|com.samsung.android.calendar|.launch.LaunchActivity,.launch.MainActivity
+Clock|Phone|com.google.android.deskclock|.DeskClock
+Clock|Phone|com.android.deskclock|.DeskClock
+Clock|Phone|com.sec.android.app.clockpackage|.ClockPackage
+Photos|Phone|com.sec.android.gallery3d|.app.Gallery,.app.GalleryActivity
+Photos|Phone|com.android.gallery3d|.app.Gallery,.app.GalleryActivity
+Mail|Phone|com.android.email|.activity.Welcome,.activity.EmailActivity
+Mail|Phone|com.samsung.android.email.provider|com.samsung.android.email.ui.activity.MessageListActivity
+Mail|Phone|com.microsoft.office.outlook|.MainActivity
+Notes|Phone|com.samsung.android.app.notes|.memolist.MemoListActivity,.app.main.noteslist.NotesListActivity
+Notes|Phone|com.google.android.keep|.activities.BrowseActivity
+Music|Phone|com.sec.android.app.music|.common.activity.MusicMainActivity
+Music|Phone|com.android.music|.MusicBrowserActivity
+Music|Phone|com.apple.android.music|.activities.MainActivity
+Videos|Phone|com.samsung.android.video|.VideoListActivity
+Safari|Phone|com.sec.android.app.sbrowser|.SBrowserMainActivity
+Safari|Phone|org.mozilla.firefox|.App,.HomeActivity
+Safari|Phone|org.mozilla.fenix|.App,.HomeActivity
+Safari|Phone|com.brave.browser|com.google.android.apps.chrome.Main,com.google.android.apps.chrome.MainActivity
+App Store|Phone|com.android.vending|.AssetBrowserActivity,.MainActivity
+App Store|Phone|com.sec.android.app.samsungapps|.Main,.MainActivity
+App Store|Phone|org.fdroid.fdroid|.views.main.MainActivity
+Weather|Phone|com.sec.android.daemonapp|.app.MainActivity
+Weather|Phone|com.google.android.apps.weather|.WeatherActivity,.MainActivity
+Voice Memos|Phone|com.sec.android.app.voicenote|.activity.VoiceNoteActivity
+Voice Memos|Phone|com.google.android.apps.recorder|.ui.recordings.MainActivity
+Voice Memos|Phone|com.android.soundrecorder|.SoundRecorder
+Compass|Phone|com.sec.android.app.compass|.CompassActivity
+Reminders|Phone|com.samsung.android.app.reminder|.activity.MainActivity
+Passbook|Phone|com.google.android.apps.walletnfcrel|.MainActivity,.ui.launcher.WalletLauncherActivity
+Passbook|Phone|com.samsung.android.spay|.ui.SpayMainActivity
+Game Center|Phone|com.samsung.android.game.gamehome|.GameHomeActivity
+Podcasts|Phone|au.com.shiftyjelly.pocketcasts|.ui.MainActivity
+iBooks|Phone|com.google.android.apps.books|.app.BooksActivity
+Find iPhone|Phone|com.google.android.apps.adm|.activities.MainActivity
+iCloud Drive (Files)|Archive extras|com.google.android.documentsui|.files.FilesActivity,.LauncherActivity
+iCloud Drive (Files)|Archive extras|com.android.documentsui|.files.FilesActivity,.LauncherActivity
+iCloud Drive (Files)|Archive extras|com.sec.android.app.myfiles|.external.ui.MainActivity
+iCloud Drive (Files)|Archive extras|com.google.android.apps.nbu.files|.home.HomeActivity
+Health|Archive extras|com.sec.android.app.shealth|.home.HomeActivity
+Home|Archive extras|com.google.android.apps.chromecast.app|.MainActivity
+Home|Archive extras|com.samsung.android.oneconnect|.ui.main.MainActivity
+Apple Watch|Archive extras|com.samsung.android.app.watchmanager|.setupwizard.SetupWizardWelcomeActivity
+ABC News|Third-party|com.abc.abcnews|.MainActivity
+Amazon Shopping|Third-party|com.amazon.mShop.android.shopping|.com.amazon.mShop.home.HomeActivity,com.amazon.mShop.home.HomeActivity
+Amazon Cloud Player|Third-party|com.amazon.mp3|.activities.MusicHomeActivity,.activities.MainActivity
+Amazon Instant Video|Third-party|com.amazon.avod.thirdpartyclient|.LauncherActivity,com.amazon.avod.client.activity.SplashScreenActivity
+Audible|Third-party|com.audible.application|.MainActivity,.SplashScreen
+BBC News|Third-party|bbc.mobile.news.ww|.MainActivity
+Bible|Third-party|com.sirma.mobile.bible.android|.activity.LauncherActivity
+Burger King|Third-party|com.emn8.mobilem8.nativeapp.bk|.MainActivity
+Canvas|Third-party|com.instructure.candroid|.activity.LoginActivity,.MainActivity
+Crunchyroll|Third-party|com.crunchyroll.crunchyroid|.activities.MainActivity,.MainActivity
+Desmos|Third-party|com.desmos.calculator|.MainActivity
+Discord|Third-party|com.discord|.app.AppActivity$Main,.app.AppActivity,.main.MainActivity
+Discord|Third-party|com.discord.canary|com.discord.app.AppActivity$Main
+Discord|Third-party|com.discord.ptb|com.discord.app.AppActivity$Main
+Dominos|Third-party|com.dominospizza|.activities.LandingActivity,.MainActivity
+Facebook|Third-party|com.facebook.katana|.LoginActivity,.activity.FbMainTabActivity
+Facebook|Third-party|com.facebook.lite|.MainActivity
+Facebook Messenger|Third-party|com.facebook.orca|.auth.StartScreenActivity,.auth.LoginActivity,.MainActivity
+Facebook Pages Manager|Third-party|com.facebook.pages.app|.MainActivity
+Flipboard|Third-party|flipboard.app|.LaunchActivity
+Geekbench|Third-party|com.primatelabs.geekbench6|.MainActivity
+Geekbench|Third-party|com.primatelabs.geekbench5|.MainActivity
+Gmail|Third-party|com.google.android.gm|.ConversationListActivityGmail
+Good Pizza|Third-party|com.tapblaze.pizzabusiness|.MainActivity,com.unity3d.player.UnityPlayerActivity
+Goodreads|Third-party|com.goodreads|.MainActivity
+Google Authenticator|Third-party|com.google.android.apps.authenticator2|com.google.android.apps.authenticator.AuthenticatorActivity,.AuthenticatorActivity
+Google Chrome|Third-party|com.android.chrome|com.google.android.apps.chrome.Main,com.google.android.apps.chrome.MainActivity
+Google Chrome|Third-party|com.chrome.beta|com.google.android.apps.chrome.Main
+Google Chrome|Third-party|com.chrome.dev|com.google.android.apps.chrome.Main
+Google Chrome|Third-party|com.chrome.canary|com.google.android.apps.chrome.Main
+Google Classroom|Third-party|com.google.android.apps.classroom|.MainActivity
+Google Drive|Third-party|com.google.android.apps.docs|.app.NewMainProxyActivity,.app.MainActivity
+Google Earth|Third-party|com.google.earth|.EarthActivity
+Google Maps|Third-party|com.google.android.apps.maps|com.google.android.maps.MapsActivity,.MapsActivity
+Google Photos|Third-party|com.google.android.apps.photos|.home.HomeActivity,.home.HomeActivityAlias
+Google Sheets|Third-party|com.google.android.apps.docs.editors.sheets|.app.SheetsActivity,.app.MainActivity
+Google Translate|Third-party|com.google.android.apps.translate|.TranslateActivity
+Google Voice|Third-party|com.google.android.apps.googlevoice|.GoogleVoiceActivity
+Google|Third-party|com.google.android.googlequicksearchbox|.SearchActivity,.GoogleSearch,.VelvetActivity
+Grubhub|Third-party|com.grubhub.android|.MainActivity
+IMDb|Third-party|com.imdb.mobile|.HomeActivity,.MainActivity
+Imgur|Third-party|com.imgur.mobile|.MainActivity
+Instagram|Third-party|com.instagram.android|.activity.MainTabActivity,.activity.MainActivity
+Kindle|Third-party|com.amazon.kindle|.UpgradePage,.MainActivity
+Kroger|Third-party|com.kroger.mobile|.MainActivity
+Link to Windows|Third-party|com.microsoft.appmanager|.MainActivity
+McDonald’s|Third-party|com.mcdonalds.app|.MainActivity
+Mercari|Third-party|com.mercariapp.mercari|.MainActivity
+Minecraft|Third-party|com.mojang.minecraftpe|.MainActivity
+Netflix|Third-party|com.netflix.mediaclient|.ui.launch.UIWebViewActivity,.ui.launch.LaunchActivity
+New York Times|Third-party|com.nytimes.android|.MainActivity
+OfferUp|Third-party|com.offerup|.MainActivity
+Office Mobile|Third-party|com.microsoft.office.officehubrow|.MainActivity
+OneNote|Third-party|com.microsoft.office.onenote|.ui.ONMSplashActivity,.ui.ONMNotebookListActivity
+Opera Mini|Third-party|com.opera.mini.native|com.opera.mini.android.Browser
+Panda Express|Third-party|com.pandaexpress.app|.MainActivity
+PayPal|Third-party|com.paypal.android.p2pmobile|.activities.MainActivity
+Pin Out!|Third-party|com.mediocre.pinout|com.unity3d.player.UnityPlayerActivity
+Pinterest|Third-party|com.pinterest|.activity.PinterestActivity
+PlayStation|Third-party|com.scee.psxandroid|.MainActivity
+Plex|Third-party|com.plexapp.android|.activities.SplashActivity,.activities.MainActivity
+Quizlet|Third-party|com.quizlet.quizletandroid|.uibase.ui.activity.MainActivity,.MainActivity
+Rec Room|Third-party|com.AgainstGravity.RecRoom|com.unity3d.player.UnityPlayerActivity
+Shazam|Third-party|com.shazam.android|.activities.MainActivity
+Skydrive|Third-party|com.microsoft.skydrive|.MainActivity
+Smash Hit|Third-party|com.mediocre.smashhit|.MainActivity,com.mediocre.splash.SplashActivity
+Snapchat|Third-party|com.snapchat.android|.LandingPageActivity,.MainActivity
+SoundHound|Third-party|com.melodis.midomiMusicIdentifier.freemium|.MainActivity
+SpeedTest by Ookla|Third-party|org.zwanoo.android.speedtest|.SpeedTestActivity,.MainActivity
+Spotify|Third-party|com.spotify.music|.MainActivity
+Subway|Third-party|com.subway.mobile.subwayapp03|.MainActivity
+Tumblr|Third-party|com.tumblr|.ui.activity.JumblrActivity,.MainActivity
+TuneIn Radio|Third-party|tunein.player|.TuneInHomeActivity
+TuneIn Radio Pro|Third-party|radiotime.player|.TuneInHomeActivity
+Twitter|Third-party|com.twitter.android|.StartActivity,.MainActivity
+Walgreens|Third-party|com.usablenet.mobile.walgreen|.MainActivity
+Walmart|Third-party|com.walmart.android|.app.main.MainActivity,.MainActivity
+Waze|Third-party|com.waze|.MainActivity
+Wells Fargo|Third-party|com.wf.wellsfargomobile|.MainActivity
+WhatsApp|Third-party|com.whatsapp|.Main,.HomeActivity
+WhatsApp|Third-party|com.whatsapp.w4b|com.whatsapp.Main,com.whatsapp.HomeActivity
+Wikipedia|Third-party|org.wikipedia|.main.MainActivity
+Wordscapes|Third-party|com.peoplefun.wordcross|com.unity3d.player.UnityPlayerActivity
+Yelp|Third-party|com.yelp.android|.ui.activities.ActivitySplash,.ui.activities.ActivityMain
+YouTube|Third-party|com.google.android.youtube|.app.honeycomb.Shell$HomeActivity,.HomeActivity
+YouTube Studio|Third-party|com.google.android.apps.youtube.creator|.MainActivity
+Zoom|Third-party|us.zoom.videomeetings|com.zipow.videobox.LauncherActivity
+eBay|Third-party|com.ebay.mobile|.activities.MainActivity
+iHeart Radio|Third-party|com.clearchannel.iheartradio.controller|.MainActivity
+# Nothing OS and common missing apps
+Camera|Phone|com.nothing.camera|.activity.CameraActivity,.CameraActivity
+Photos|Phone|com.nothing.gallery|.activity.EntryActivity,.MainActivity
+Voice Memos|Phone|com.nothing.soundrecorder|com.nothing.ui.NewMainActivity,.view.MainActivity,.ui.NewMainActivity,com.android.soundrecorder.view.MainActivity,.MainActivity
+Weather|Phone|com.nothing.weather|.ui.main.MainActivity,.main.ui.MainActivity
+Headphones|Retro additions|com.nothing.smartcenter|com.nothing.smart.index.activity.WelcomeActivity,com.nothing.home.activity.WelcomeActivity,.host.MainActivity
+Headphones|Retro additions|com.nothing.cmf.watch|com.watchmanager.MainActivity
+Essential Space|Retro additions|com.nothing.ntessentialspace|.MainActivity
+Essential Space|Retro additions|com.nothing.essentialapps|.MainActivity
+Calculator|Phone|com.nothing.calculator|.MainActivity
+Contacts|Phone|com.google.android.contacts|com.android.contacts.activities.PeopleActivity
+FaceTime|Phone|com.google.android.apps.tachyon|.MainActivity,.MainActivitySecondLauncher
+FaceTime|Phone|com.google.android.apps.meetings|.MainActivity
+Music|Phone|com.google.android.apps.youtube.music|.activities.MusicActivity
+Telegram|Retro additions|org.telegram.messenger|org.telegram.ui.LaunchActivity,.DefaultIcon,.PremiumIcon,.AquaIcon
+Telegram|Retro additions|org.telegram.messenger.web|org.telegram.ui.LaunchActivity,org.telegram.messenger.DefaultIcon
+Telegram|Retro additions|org.telegram.messenger.beta|org.telegram.ui.LaunchActivity,org.telegram.messenger.DefaultIcon
+Telegram|Retro additions|org.thunderdog.challegram|.MainActivity
+Gemini / Assistant|Retro additions|com.google.android.apps.bard|.MainActivity
+AI chat|Retro additions|com.openai.chatgpt|.MainActivity
+Arman VPN|Device additions|com.arman.firefoxvpn|com.arman.firefoxvpn.MainActivity
+blu|Device additions|com.samanpr.blu|com.samanpr.blu.BLUE
+Chand|Device additions|com.chand.android|com.chand.android.MainActivity
+Chess|Device additions|com.chess|com.chess.splash.SplashActivity
+Claude|Device additions|com.anthropic.claude|com.anthropic.claude.mainactivity.MainActivity
+CPU-Z|Device additions|com.cpuid.cpu_z|com.cpuid.cpu_z.MainActivity
+DarkTunnel|Device additions|net.darktunnel.app|net.darktunnel.app.MainActivity
+DeepSeek|Device additions|com.deepseek.chat|com.deepseek.chat.MainActivity
+Digikala|Device additions|com.digikala|com.digikala.MainActivityDefault
+exteraGram|Device additions|com.exteragram.messenger|com.exteragram.messenger.DefaultIcon
+Genshin Impact|Device additions|com.miHoYo.GenshinImpact|com.miHoYo.GetMobileInfo.MainActivity
+Glyph|Device additions|com.nothing.glyph|com.nothing.glyph.MainActivity
+Gram|Device additions|io.gramwallet.app|org.mytonwallet.app.MainActivity
+Grok|Device additions|ai.x.grok|ai.x.grok.main.GrokActivity
+Hitman BMR|Device additions|com.feralinteractive.hitmanbloodmoney_android|com.feralinteractive.hitmanbloodmoney_android.MainActivity
+Muse|Device additions|com.facebook.aura|com.facebook.aura.main.AuraMainActivity
+MyRighTel|Device additions|ir.rightel.myrightel|ir.rightel.myrightel.MainActivity
+PixelLab|Device additions|com.imaginstudio.imagetools.pixellab|com.imaginstudio.imagetools.pixellab.MainActivity
+Play Games|Device additions|com.google.android.play.games|com.google.android.gms.games.ui.destination.main.MainActivity
+Psiphon|Device additions|com.psiphon3.subscription|ca.psiphon.psiphon4.MainActivity
+RocketTunnel|Device additions|com.hypertunnel.android|com.hypertunnel.android.MainActivity
+Safety|Device additions|com.google.android.apps.safetyhub|com.google.android.apps.safetyhub.LauncherActivity
+Wild Rift|Device additions|com.riotgames.league.wildrift|com.tencent.lolm.lgame
+ZArchiver Pro|Device additions|ru.zdevs.zarchiver.pro|ru.zdevs.zarchiver.pro.ZArchiver
+TikTok|Global|com.zhiliaoapp.musically|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+TikTok|Global|com.ss.android.ugc.trill|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+TikTok|Global|com.ss.android.ugc.aweme|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+TikTok Lite|Global|com.zhiliaoapp.musically.go|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+TikTok Lite|Global|com.tiktok.lite.go|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Threads|Global|com.instagram.barcelona|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Reddit|Global|com.reddit.frontpage|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Signal|Global|org.thoughtcrime.securesms|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Viber|Global|com.viber.voip|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+LINE|Global|jp.naver.line.android|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+WeChat|Global|com.tencent.mm|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+LinkedIn|Global|com.linkedin.android|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Instagram Lite|Global|com.instagram.lite|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Google Docs|Global|com.google.android.apps.docs.editors.docs|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Google Slides|Global|com.google.android.apps.docs.editors.slides|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Google Tasks|Global|com.google.android.apps.tasks|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Microsoft Word|Global|com.microsoft.office.word|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Microsoft Excel|Global|com.microsoft.office.excel|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Microsoft PowerPoint|Global|com.microsoft.office.powerpoint|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Microsoft Teams|Global|com.microsoft.teams|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Microsoft Edge|Global|com.microsoft.emmx|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Microsoft Authenticator|Global|com.azure.authenticator|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Uber|Global|com.ubercab|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Airbnb|Global|com.airbnb.android|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Booking.com|Global|com.booking|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Temu|Global|com.einnovation.temu|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+SHEIN|Global|com.zzkko|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+AliExpress|Global|com.alibaba.aliexpresshd|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+روبیکا Rubika|Iranian apps|ir.resaneh1.iptv|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+ایتا Eitaa|Iranian apps|ir.eitaa.messenger|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+بله Bale|Iranian apps|ir.nasim|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+سروش پلاس Soroush|Iranian apps|mobi.mmdt.ottplus|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+آیگپ iGap|Iranian apps|net.iGap|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+شاد Shad|Iranian apps|ir.medu.shad|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+بازار Bazaar|Iranian apps|com.farsitel.bazaar|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+مایکت Myket|Iranian apps|ir.mservices.market|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+ترب Torob|Iranian apps|ir.torob|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+دیوار Divar|Iranian apps|ir.divar|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+شیپور Sheypoor|Iranian apps|com.sheypoor.mobile|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+اسنپ Snapp|Iranian apps|cab.snapp.passenger|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+تپسی Tapsi|Iranian apps|taxi.tap30.passenger|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+نشان Neshan|Iranian apps|org.rajman.neshan.traffic.tehran.navigator|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+بلد Balad|Iranian apps|com.baladmaps|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+آپارات Aparat|Iranian apps|com.aparat|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+فیلیمو Filimo|Iranian apps|com.aparat.filimo|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+نماوا Namava|Iranian apps|com.shatelland.namava.mobile|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+فیلم‌نت Filmnet|Iranian apps|ir.filmnet.android|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+بام Baam|Iranian apps|ir.bmi.bam.nativeweb|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+ویپاد Wepod|Iranian apps|com.dotin.wepod|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+همراه کارت Hamrah Card|Iranian apps|com.adpdigital.mbs.ayande|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+آپ Asan Pardakht|Iranian apps|com.sibche.aspardproject.app|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+724|Iranian apps|ir.sep.sesoot|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+تاپ TOP|Iranian apps|ir.tgbs.peccharge|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+همراه من My MCI|Iranian apps|ir.mci.ecareapp|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+ایرانسل من My Irancell|Iranian apps|com.myirancell|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+سامانتل من My Samantel|Iranian apps|com.mysamantel|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity,.Main,.ui.SplashActivity,.activity.SplashActivity,.activities.SplashActivity
+سامانتل من My Samantel|Iranian apps|com.samantel.my|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity,.Main,.ui.SplashActivity,.activity.SplashActivity,.activities.SplashActivity
+اسنپ فود Snappfood|Iranian apps|com.zoodfood.android|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+اسنپ فود Snappfood|Iranian apps|com.zoodfood.android.play|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+اکالا Okala|Iranian apps|com.okala|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+قبضینو Ghabzino|Iranian apps|ir.ayantech.ghabzino|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+CapCut|Media & creative|com.lemon.lvoverseas|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+CapCut|Media & creative|com.lemon.lv|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+InShot|Media & creative|com.camerasideas.instashot|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+VN|Media & creative|com.frontrow.vlog|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Canva|Media & creative|com.canva.editor|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Picsart|Media & creative|com.picsart.studio|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Lightroom|Media & creative|com.adobe.lrmobile|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Snapseed|Media & creative|com.niksoftware.snapseed|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Adobe Acrobat|Media & creative|com.adobe.reader|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+VLC|Media & creative|org.videolan.vlc|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+MX Player|Media & creative|com.mxtech.videoplayer.ad|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+MX Player|Media & creative|com.mxtech.videoplayer.pro|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+SoundCloud|Media & creative|com.soundcloud.android|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Deezer|Media & creative|deezer.android.app|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Twitch|Media & creative|tv.twitch.android.app|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Disney Plus|Media & creative|com.disney.disneyplus|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Max|Media & creative|com.wbd.stream|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Max|Media & creative|com.hbo.hbonow|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Max|Media & creative|com.wbd.hbomax|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Call of Duty Mobile|Games|com.activision.callofduty.shooter|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Call of Duty Mobile|Games|com.garena.game.codm|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+PUBG Mobile|Games|com.tencent.ig|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+PUBG Mobile|Games|com.pubg.krmobile|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+PUBG Mobile|Games|com.vng.pubgmobile|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+PUBG Mobile|Games|com.rekoo.pubgm|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Clash of Clans|Games|com.supercell.clashofclans|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Brawl Stars|Games|com.supercell.brawlstars|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Roblox|Games|com.roblox.client|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Roblox|Games|com.roblox.client.samsunggalaxy|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Free Fire|Games|com.dts.freefireth|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Free Fire|Games|com.dts.freefiremax|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Subway Surfers|Games|com.kiloo.subwaysurf|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Clash Royale|Games|com.supercell.clashroyale|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Block Blast|Games|com.block.juggle|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Among Us|Games|com.innersloth.spacemafia|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Asphalt Legends|Games|com.gameloft.android.ANMP.GloftA9HM|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+eFootball|Games|jp.konami.pesam|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+FC Mobile|Games|com.ea.gp.fifamobile|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Mobile Legends|Games|com.mobile.legends|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Honkai Star Rail|Games|com.HoYoverse.hkrpgoversea|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Honkai Star Rail|Games|com.miHoYo.hkrpg|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Honkai Star Rail|Games|com.HoYoverse.hkrpgsamsung|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Terraria|Games|com.and.games505.Terraria|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Terraria|Games|com.and.games505.TerrariaPaid|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Geometry Dash|Games|com.robtopx.geometryjump|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Geometry Dash|Games|com.robtopx.geometryjumplite|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Magisk|Developer tools|com.topjohnwu.magisk|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+KernelSU|Developer tools|me.weishu.kernelsu|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+APatch|Developer tools|me.bmax.apatch|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Shizuku|Developer tools|moe.shizuku.privileged.api|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Termux|Developer tools|com.termux|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Aurora Store|Developer tools|com.aurora.store|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Obtainium|Developer tools|dev.imranr.obtainium|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Obtainium|Developer tools|dev.imranr.obtainium.fdroid|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Droid-ify|Developer tools|com.looker.droidify|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+ZArchiver|Developer tools|ru.zdevs.zarchiver|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+MiXplorer|Developer tools|com.mixplorer|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+SD Maid SE|Developer tools|eu.darken.sdmse|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Tasker|Developer tools|net.dinglisch.android.taskerm|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+MacroDroid|Developer tools|com.arlosoft.macrodroid|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Bitwarden|Developer tools|com.x8bit.bitwarden|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Proton VPN|Developer tools|ch.protonvpn.android|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Proton Mail|Developer tools|ch.protonmail.android|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+WireGuard|Developer tools|com.wireguard.android|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Hiddify|Developer tools|app.hiddify.com|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+v2rayNG|Developer tools|com.v2ray.ang|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Aegis|Developer tools|com.beemdevelopment.aegis|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Good Lock|Samsung|com.samsung.android.goodlock|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Theme Park|Samsung|com.samsung.android.themedesigner|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Samsung Members|Samsung|com.samsung.android.voc|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Smart Switch|Samsung|com.sec.android.easyMover|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Secure Folder|Samsung|com.samsung.knox.securefolder|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Device Care|Samsung|com.samsung.android.lool|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Mi Gallery|Xiaomi & Redmi|com.miui.gallery|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Mi Security|Xiaomi & Redmi|com.miui.securitycenter|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Mi Themes|Xiaomi & Redmi|com.android.thememanager|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Mi File Manager|Xiaomi & Redmi|com.mi.android.globalFileexplorer|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Mi File Manager|Xiaomi & Redmi|com.android.fileexplorer|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Mi Browser|Xiaomi & Redmi|com.mi.globalbrowser|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Mi Browser|Xiaomi & Redmi|com.android.browser|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Mi Remote|Xiaomi & Redmi|com.duokan.phone.remotecontroller|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+GetApps|Xiaomi & Redmi|com.xiaomi.mipicks|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+GetApps|Xiaomi & Redmi|com.xiaomi.market|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Mi Music|Xiaomi & Redmi|com.miui.player|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Mi Video|Xiaomi & Redmi|com.miui.videoplayer|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Mi Notes|Xiaomi & Redmi|com.miui.notes|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Mi Weather|Xiaomi & Redmi|com.miui.weather2|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Mi Calculator|Xiaomi & Redmi|com.miui.calculator|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Mi Calendar|Xiaomi & Redmi|com.xiaomi.calendar|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+OPPO Gallery|OnePlus OPPO Realme|com.coloros.gallery3d|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+OnePlus Gallery|OnePlus OPPO Realme|com.oneplus.gallery|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Files|OnePlus OPPO Realme|com.coloros.filemanager|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Files|OnePlus OPPO Realme|com.oplus.filemanager|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Files|OnePlus OPPO Realme|com.oneplus.filemanager|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Notes|OnePlus OPPO Realme|com.coloros.note|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Notes|OnePlus OPPO Realme|com.oneplus.note|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Weather|OnePlus OPPO Realme|com.coloros.weather2|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Weather|OnePlus OPPO Realme|com.oneplus.weather|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Clock|OnePlus OPPO Realme|com.coloros.alarmclock|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Calculator|OnePlus OPPO Realme|com.coloros.calculator|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+OPPO Music|OnePlus OPPO Realme|com.oppo.music|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+OPPO App Market|OnePlus OPPO Realme|com.heytap.market|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+OPPO App Market|OnePlus OPPO Realme|com.oppo.market|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+OPPO Browser|OnePlus OPPO Realme|com.heytap.browser|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+OPPO Browser|OnePlus OPPO Realme|com.coloros.browser|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Clone Phone|OnePlus OPPO Realme|com.oneplus.backuprestore|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Clone Phone|OnePlus OPPO Realme|com.coloros.backuprestore|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Game Space|OnePlus OPPO Realme|com.coloros.gamespace|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Game Space|OnePlus OPPO Realme|com.coloros.gamespaceui|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+OnePlus Health|OnePlus OPPO Realme|com.oneplus.health.international|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+OnePlus Health|OnePlus OPPO Realme|com.oplus.health|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+V-Appstore|Vivo|com.bbk.appstore|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Vivo Browser|Vivo|com.vivo.browser|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Vivo Notes|Vivo|com.vivo.notes|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Vivo Health|Vivo|com.vivo.health|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Vivo Health|Vivo|com.vivo.exhealth|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Vivo Game Space|Vivo|com.vivo.game|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Vivo Photos|Vivo|com.vivo.gallery|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Vivo Files|Vivo|com.vivo.filemanager|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Vivo Weather|Vivo|com.vivo.weather|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Vivo Music|Vivo|com.android.bbkmusic|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Vivo Clock|Vivo|com.android.BBKClock|.MainActivity,.ui.MainActivity,.SplashActivity,.activity.MainActivity,.activities.MainActivity,.LauncherActivity
+Hitman: Absolution|Game ports|com.feralinteractive.hitmanabsolution_android|.MainActivity,.ui.MainActivity,.activity.MainActivity,.SplashActivity,.LauncherActivity,.GameActivity,com.unity3d.player.UnityPlayerActivity,com.unity3d.player.UnityPlayerGameActivity,com.epicgames.ue4.GameActivity,com.epicgames.unreal.GameActivity,org.libsdl.app.SDLActivity
+Tomb Raider|Game ports|com.feralinteractive.tombraider_android|.MainActivity,.ui.MainActivity,.activity.MainActivity,.SplashActivity,.LauncherActivity,.GameActivity,com.unity3d.player.UnityPlayerActivity,com.unity3d.player.UnityPlayerGameActivity,com.epicgames.ue4.GameActivity,com.epicgames.unreal.GameActivity,org.libsdl.app.SDLActivity
+Hollow Knight|Game ports|com.TeamCherry.HollowKnight|com.unity3d.player.UnityPlayerActivity
+Hollow Knight: Silksong|Game ports|com.game.silksong|com.unity3d.player.UnityPlayerGameActivity
+Hollow Knight: Silksong|Game ports|com.TeamCherry.HollowKnightSilksong|.MainActivity,.ui.MainActivity,.activity.MainActivity,.SplashActivity,.LauncherActivity,.GameActivity,com.unity3d.player.UnityPlayerActivity,com.unity3d.player.UnityPlayerGameActivity,com.epicgames.ue4.GameActivity,com.epicgames.unreal.GameActivity,org.libsdl.app.SDLActivity
+Hollow Knight: Silksong|Game ports|com.gleports.silksong|.MainActivity,.ui.MainActivity,.activity.MainActivity,.SplashActivity,.LauncherActivity,.GameActivity,com.unity3d.player.UnityPlayerActivity,com.unity3d.player.UnityPlayerGameActivity,com.epicgames.ue4.GameActivity,com.epicgames.unreal.GameActivity,org.libsdl.app.SDLActivity
+Cuphead Mobile|Game ports|com.skailogames.cupheadmobile|.MainActivity,.ui.MainActivity,.activity.MainActivity,.SplashActivity,.LauncherActivity,.GameActivity,com.unity3d.player.UnityPlayerActivity,com.unity3d.player.UnityPlayerGameActivity,com.epicgames.ue4.GameActivity,com.epicgames.unreal.GameActivity,org.libsdl.app.SDLActivity
+GTA III|Game ports|com.rockstar.gta3|com.rockstar.gta3.GTA3,com.rockstargames.gta3.DownloaderActivity
+GTA Vice City|Game ports|com.rockstargames.gtavc|com.d.a,com.fastman92.main_activity_launcher.MainActivity,com.fiveplay.mod.RMS.Recovery,com.jojoy.delegate.JojoyInstallerActivity,com.rockstargames.gtavc.DownloaderActivity,com.rockstargames.gtavc.GTAVC,com.rockstargames.gtavc.GameActivity,com.ty.rolling_2.proxys.MainActivity
+GTA San Andreas|Game ports|com.rockstargames.gtasa|com.d.a,com.fastman92.main_activity_launcher.MainActivity,com.fiveplay.mod.RMS.Recovery,com.gamein.i.a.WelcomeActivity,com.rockstargames.gtasa.Downloader,com.rockstargames.gtasa.DownloaderActivity,com.rockstargames.gtasa.GTASA,com.rockstargames.gtasa.GameActivity
+GTA Liberty City Stories|Game ports|com.rockstargames.gtalcs|.MainActivity,.ui.MainActivity,.activity.MainActivity,.SplashActivity,.LauncherActivity,.GameActivity,com.unity3d.player.UnityPlayerActivity,com.unity3d.player.UnityPlayerGameActivity,com.epicgames.ue4.GameActivity,com.epicgames.unreal.GameActivity,org.libsdl.app.SDLActivity,.GTALCS
+GTA Chinatown Wars|Game ports|com.rockstargames.gtactw|.MainActivity,.ui.MainActivity,.activity.MainActivity,.SplashActivity,.LauncherActivity,.GameActivity,com.unity3d.player.UnityPlayerActivity,com.unity3d.player.UnityPlayerGameActivity,com.epicgames.ue4.GameActivity,com.epicgames.unreal.GameActivity,org.libsdl.app.SDLActivity,.GTACTW
+GTA III Definitive Edition|Game ports|com.rockstargames.gta3.de|com.epicgames.ue4.GameActivity
+GTA Vice City Definitive Edition|Game ports|com.rockstargames.gtavc.de|com.epicgames.ue4.GameActivity
+GTA San Andreas Definitive Edition|Game ports|com.rockstargames.gtasa.de|com.byfen.archiver.MainActivity,com.epicgames.ue4.GameActivity
+Max Payne Mobile|Game ports|com.rockstar.maxpayne|.MainActivity,.ui.MainActivity,.activity.MainActivity,.SplashActivity,.LauncherActivity,.GameActivity,com.unity3d.player.UnityPlayerActivity,com.unity3d.player.UnityPlayerGameActivity,com.epicgames.ue4.GameActivity,com.epicgames.unreal.GameActivity,org.libsdl.app.SDLActivity,.MaxPayne,.MAXPAYNE
+Bully Anniversary Edition|Game ports|com.rockstargames.bully|.MainActivity,.ui.MainActivity,.activity.MainActivity,.SplashActivity,.LauncherActivity,.GameActivity,com.unity3d.player.UnityPlayerActivity,com.unity3d.player.UnityPlayerGameActivity,com.epicgames.ue4.GameActivity,com.epicgames.unreal.GameActivity,org.libsdl.app.SDLActivity,.Bully,.BULLY
+Red Dead Redemption|Game ports|com.rockstargames.rdr|.MainActivity,.ui.MainActivity,.activity.MainActivity,.SplashActivity,.LauncherActivity,.GameActivity,com.unity3d.player.UnityPlayerActivity,com.unity3d.player.UnityPlayerGameActivity,com.epicgames.ue4.GameActivity,com.epicgames.unreal.GameActivity,org.libsdl.app.SDLActivity
+Undertale|Game ports|com.jockeholm.undertale|com.jockeholm.undertale.RunnerActivity
+Pizza Tower|Game ports|com.atesquik.pizzatower|.MainActivity,.ui.MainActivity,.activity.MainActivity,.SplashActivity,.LauncherActivity,.GameActivity,com.unity3d.player.UnityPlayerActivity,com.unity3d.player.UnityPlayerGameActivity,com.epicgames.ue4.GameActivity,com.epicgames.unreal.GameActivity,org.libsdl.app.SDLActivity
+AyuGram4A|Telegram clients|com.radolyn.ayugram|com.exteragram.messenger.AmethystIcon,com.exteragram.messenger.AuroraIcon,com.exteragram.messenger.AyuGramAlt,com.exteragram.messenger.AyuGramBard,com.exteragram.messenger.AyuGramDiscord,com.exteragram.messenger.AyuGramExtera,com.exteragram.messenger.AyuGramNothing,com.exteragram.messenger.AyuGramSpotify,com.exteragram.messenger.AyuGramYaPlus,com.exteragram.messenger.DefaultIcon,com.exteragram.messenger.Dsgn480Icon,com.exteragram.messenger.Google26Icon,com.exteragram.messenger.GoogleIcon,com.exteragram.messenger.MonetIcon,com.exteragram.messenger.MonetIconExtera,com.exteragram.messenger.NeoIcon,com.exteragram.messenger.OrbitIcon,com.exteragram.messenger.OriginsIcon,com.exteragram.messenger.SapphireIcon,com.exteragram.messenger.SpaceIcon,com.exteragram.messenger.SunsetIcon
+AyuGram4A|Telegram clients|org.Ayugram.messenges|com.exteragram.messenger.ExteraIcon
+Nagram|Telegram clients|xyz.nextalone.nagram|org.telegram.messenger.AquaIcon,org.telegram.messenger.BlueIcon,org.telegram.messenger.CloudIcon,org.telegram.messenger.DarkBlueIcon,org.telegram.messenger.DarkIcon,org.telegram.messenger.DefaultIcon,org.telegram.messenger.GoogleIcon,org.telegram.messenger.MaterialIcon,org.telegram.messenger.MerioIcon,org.telegram.messenger.MusheenIcon,org.telegram.messenger.NeonIcon,org.telegram.messenger.NielloIcon,org.telegram.messenger.NoxIcon,org.telegram.messenger.OldSchoolIcon,org.telegram.messenger.PremiumIcon,org.telegram.messenger.RainbowIcon,org.telegram.messenger.SpaceIcon,org.telegram.messenger.TurboIcon,org.telegram.messenger.VintageIcon,org.telegram.ui.LaunchActivity
+NagramX|Telegram clients|nu.gpu.nagram|org.telegram.messenger.BlueIcon,org.telegram.messenger.DarkBlueIcon,org.telegram.messenger.DarkGreenIcon,org.telegram.messenger.DefaultIcon,org.telegram.messenger.GoogleIcon,org.telegram.messenger.NeonIcon,org.telegram.messenger.NielloIcon
+NagramX|Telegram clients|nu.gpu.nagramx|.MainActivity,.ui.MainActivity,.activity.MainActivity,.SplashActivity,.LauncherActivity,org.telegram.ui.LaunchActivity,org.telegram.messenger.DefaultIcon,org.telegram.messenger.AquaIcon,org.telegram.messenger.PremiumIcon,nu.gpu.nagramx.DefaultIcon
+NagramX|Telegram clients|fork.risin42.nagramx|org.telegram.messenger.ColorfulIcon,org.telegram.messenger.DarkBlueIcon
+OctoGram|Telegram clients|it.octogram.android|org.telegram.messenger.DefaultIcon
+Cherrygram|Telegram clients|uz.unnarsx.cherrygram|.CG_Icon_Cherry,uz.unnarsx.cherrygram.AquaIcon,uz.unnarsx.cherrygram.CG_Icon_Aqua,uz.unnarsx.cherrygram.CG_Icon_Cherry,uz.unnarsx.cherrygram.CG_Icon_Cherry_NY,uz.unnarsx.cherrygram.CG_Icon_Dark,uz.unnarsx.cherrygram.CG_Icon_Dark_Bra,uz.unnarsx.cherrygram.CG_Icon_Dark_NY,uz.unnarsx.cherrygram.CG_Icon_Green,uz.unnarsx.cherrygram.CG_Icon_Laguna,uz.unnarsx.cherrygram.CG_Icon_Lavanda,uz.unnarsx.cherrygram.CG_Icon_Monet_Pixel,uz.unnarsx.cherrygram.CG_Icon_Monet_Samsung,uz.unnarsx.cherrygram.CG_Icon_Night,uz.unnarsx.cherrygram.CG_Icon_Sunrise,uz.unnarsx.cherrygram.CG_Icon_Sunset,uz.unnarsx.cherrygram.CG_Icon_Turbo,uz.unnarsx.cherrygram.CG_Icon_Violet_Sunset_Bra,uz.unnarsx.cherrygram.CG_Icon_White_Cherry,uz.unnarsx.cherrygram.CG_Icon_White_Cherry_Bra,uz.unnarsx.cherrygram.DarkIcon,uz.unnarsx.cherrygram.GreenIcon,uz.unnarsx.cherrygram.LagunaIcon,uz.unnarsx.cherrygram.LavandaIcon,uz.unnarsx.cherrygram.Monet_Icon_Pixel,uz.unnarsx.cherrygram.Monet_Icon_Samsung,uz.unnarsx.cherrygram.NoxIcon,uz.unnarsx.cherrygram.Old_Icon,uz.unnarsx.cherrygram.PremiumIcon,uz.unnarsx.cherrygram.SunriseIcon,uz.unnarsx.cherrygram.SunsetIcon,uz.unnarsx.cherrygram.TurboIcon,uz.unnarsx.cherrygram.White_Icon
+Forkgram|Telegram clients|org.forkgram.messenger|org.telegram.messenger.AquaIcon,org.telegram.messenger.DefaultIcon,org.telegram.messenger.OriginalIcon,org.telegram.messenger.VintageIcon,org.telegram.ui.LaunchActivity
+Forkgram Classic|Telegram clients|org.forkgram.classic|.MainActivity,.ui.MainActivity,.activity.MainActivity,.SplashActivity,.LauncherActivity,org.telegram.ui.LaunchActivity,org.telegram.messenger.DefaultIcon,org.telegram.messenger.AquaIcon,org.telegram.messenger.PremiumIcon,org.forkgram.classic.DefaultIcon
+Mercurygram|Telegram clients|it.belloworld.mercurygram|org.telegram.messenger.DefaultIcon,org.telegram.messenger.PremiumIcon
+Goregram|Telegram clients|com.amanoteam.flonne|.MainActivity,.ui.MainActivity,.activity.MainActivity,.SplashActivity,.LauncherActivity,org.telegram.ui.LaunchActivity,org.telegram.messenger.DefaultIcon,org.telegram.messenger.AquaIcon,org.telegram.messenger.PremiumIcon,com.amanoteam.flonne.DefaultIcon
+exteraless|Telegram clients|com.exteraless.app|org.telegram.messenger.TelegramIcon
+Nicegram|Telegram clients|app.nicegram|.MainActivity,.ui.MainActivity,.activity.MainActivity,.SplashActivity,.LauncherActivity,org.telegram.ui.LaunchActivity,org.telegram.messenger.DefaultIcon,org.telegram.messenger.AquaIcon,org.telegram.messenger.PremiumIcon,app.nicegram.DefaultIcon
+Vidogram|Telegram clients|org.vidogram.messenger|.MainActivity,.ui.MainActivity,.activity.MainActivity,.SplashActivity,.LauncherActivity,org.telegram.ui.LaunchActivity,org.telegram.messenger.DefaultIcon,org.telegram.messenger.AquaIcon,org.telegram.messenger.PremiumIcon,org.vidogram.messenger.DefaultIcon
+iMe Messenger|Telegram clients|com.iMe.android|org.telegram.messenger.AquaIcon,org.telegram.messenger.CloudIcon,org.telegram.messenger.DarkIcon,org.telegram.messenger.DefaultIcon,org.telegram.messenger.MaterialIcon,org.telegram.messenger.MerioIcon,org.telegram.messenger.MusheenIcon,org.telegram.messenger.NeonIcon,org.telegram.messenger.NoxIcon,org.telegram.messenger.OldSchoolIcon,org.telegram.messenger.PremiumIcon,org.telegram.messenger.RainbowIcon,org.telegram.messenger.SpaceIcon,org.telegram.messenger.TurboIcon,org.telegram.messenger.VintageIcon,org.telegram.ui.LaunchActivity,org.telegram.ui.LaunchActivityBlackIcon,org.telegram.ui.LaunchActivityBlueIcon,org.telegram.ui.LaunchActivityBlueLightIcon,org.telegram.ui.LaunchActivityDefaultIcon,org.telegram.ui.LaunchActivityKeyIcon,org.telegram.ui.LaunchActivitySpaceIcon
+Graph Messenger|Telegram clients|ir.ilmili.telegraph|org.telegram.messenger.AquaIcon,org.telegram.messenger.DefaultIcon,org.telegram.messenger.GraphIconBlack,org.telegram.messenger.GraphIconRed,org.telegram.messenger.GraphIconWhite,org.telegram.messenger.NoxIcon,org.telegram.messenger.TelegramIcon,org.telegram.messenger.VintageIcon,org.telegram.ui.LaunchActivity
+TurboTel Pro|Telegram clients|ellipi.messenger|org.telegram.messenger.AquaIcon,org.telegram.messenger.DefaultIcon,org.telegram.messenger.NoxIcon,org.telegram.messenger.TurboIcon,org.telegram.ui.LaunchActivity
+Nekogram|Telegram clients|tw.nekomimi.nekogram|org.telegram.messenger.AquaIcon,org.telegram.messenger.CloudIcon,org.telegram.messenger.DarkIcon,org.telegram.messenger.DefaultIcon,org.telegram.messenger.MaterialIcon,org.telegram.messenger.MerioIcon,org.telegram.messenger.MusheenIcon,org.telegram.messenger.NeonIcon,org.telegram.messenger.NoxIcon,org.telegram.messenger.OldSchoolIcon,org.telegram.messenger.PremiumIcon,org.telegram.messenger.RainbowIcon,org.telegram.messenger.SpaceIcon,org.telegram.messenger.TurboIcon,org.telegram.messenger.VintageIcon,org.telegram.ui.LaunchActivity
+NekoX|Telegram clients|nekox.messenger|org.telegram.messenger.DefaultIcon,org.telegram.ui.LaunchActivity
+Plus Messenger|Telegram clients|org.telegram.plus|org.telegram.messenger.AquaIcon,org.telegram.messenger.CloudIcon,org.telegram.messenger.DarkIcon,org.telegram.messenger.DefaultIcon,org.telegram.messenger.MaterialIcon,org.telegram.messenger.MerioIcon,org.telegram.messenger.MusheenIcon,org.telegram.messenger.NeonIcon,org.telegram.messenger.NoxIcon,org.telegram.messenger.OldSchoolIcon,org.telegram.messenger.PlusIcon,org.telegram.messenger.PremiumIcon,org.telegram.messenger.RainbowIcon,org.telegram.messenger.SpaceIcon,org.telegram.messenger.TurboIcon,org.telegram.messenger.VintageIcon,org.telegram.ui.LaunchActivity
+MDGram|Telegram clients|org.telegram.mdgram|org.telegram.mdgram.AquaIcon,org.telegram.mdgram.CloudIcon,org.telegram.mdgram.Color,org.telegram.mdgram.DarkIcon,org.telegram.mdgram.DefaultIcon,org.telegram.mdgram.MaterialIcon,org.telegram.mdgram.MaterialYou,org.telegram.mdgram.MerioIcon,org.telegram.mdgram.MusheenIcon,org.telegram.mdgram.NeonIcon,org.telegram.mdgram.NoxIcon,org.telegram.mdgram.OldSchoolIcon,org.telegram.mdgram.PremiumIcon,org.telegram.mdgram.RainbowIcon,org.telegram.mdgram.SpaceIcon,org.telegram.mdgram.TurboIcon,org.telegram.mdgram.VintageIcon,org.telegram.mdgram.VintageIcon.SplashActivity,org.telegram.ui.LaunchActivity,org.telegram.ui.LaunchActivityBlueIcon
+MahsaNG|VPN & proxy|com.MahsaNet.MahsaNG|com.v2ray.ang.feature.main.MainActivity,com.v2ray.ang.ui.MainActivity
+V2Box|VPN & proxy|dev.hexasoftware.v2box|.MainActivity,.ui.MainActivity,.activity.MainActivity,.SplashActivity,.LauncherActivity
+v2RayTun|VPN & proxy|com.v2raytun.android|com.v2raytun.android.ui.activity.MainActivity
+Happ|VPN & proxy|com.happ.vpnproxy|.MainActivity,.ui.MainActivity,.activity.MainActivity,.SplashActivity,.LauncherActivity
+NPV Tunnel|VPN & proxy|com.napsternetlabs.napsternetv|com.napsternetlabs.napsternetv.MainActivity,com.napsternetlabs.napsternetv.kkAhtatwbwcyv
+HTTP Injector|VPN & proxy|com.evozi.injector|com.evozi.injector.views.MainActivity
+HTTP Custom|VPN & proxy|xyz.easypro.httpcustom|dev.epro.httpcustom.MainActivity,team.dev.epro.apkcustom.MainActivity
+HA Tunnel Plus|VPN & proxy|com.hatunnel.plus|.MainActivity,.ui.MainActivity,.activity.MainActivity,.SplashActivity,.LauncherActivity
+TLS Tunnel|VPN & proxy|com.tlsvpn.tlstunnel|.MainActivity,.ui.MainActivity,.activity.MainActivity,.SplashActivity,.LauncherActivity
+AnonyTun|VPN & proxy|com.anonytun.android|.MainActivity,.ui.MainActivity,.activity.MainActivity,.SplashActivity,.LauncherActivity
+Lantern|VPN & proxy|org.getlantern.lantern|.MainActivity,.ui.MainActivity,.activity.MainActivity,.SplashActivity,.LauncherActivity
+nthLink|VPN & proxy|com.nthlink.android.client|com.nthlink.android.client.ui.LaunchActivity
+Geph|VPN & proxy|io.geph.android|io.geph.android.MainActivity
+1.1.1.1 + WARP|VPN & proxy|com.cloudflare.onedotonedotonedotone|com.cloudflare.app.presentation.main.MainActivity,com.cloudflare.app.presentation.main.SplashActivity
+Clash Meta for Android|VPN & proxy|com.github.metacubex.clash.meta|com.github.kr328.clash.MainActivity,com.github.kr328.clash.MainActivityAlias
+FlClash|VPN & proxy|com.follow.clash|com.follow.clash.MainActivity
+FlClash|VPN & proxy|com.fclash.app|com.follow.clash.MainActivity
+NekoBox|VPN & proxy|moe.nb4a|io.nekohasekai.sagernet.ui.MainActivity
+sing-box|VPN & proxy|io.nekohasekai.sfa|io.nekohasekai.sfa.compose.MainActivity,io.nekohasekai.sfa.ui.MainActivity
+Shadowsocks|VPN & proxy|com.github.shadowsocks|com.github.shadowsocks.MainActivity
+Outline|VPN & proxy|org.outline.android.client|org.outline.android.client.MainActivity
+AmneziaVPN|VPN & proxy|org.amnezia.vpn|org.amnezia.vpn.AmneziaActivity,org.amnezia.vpn.qt.VPNActivity
+AmneziaWG|VPN & proxy|org.amnezia.awg|org.amnezia.awg.activity.MainActivity
+Surfboard|VPN & proxy|com.getsurfboard|com.getsurfboard.ui.activity.MainActivity
+Husi|VPN & proxy|fr.husi|.MainActivity,.ui.MainActivity,.activity.MainActivity,.SplashActivity,.LauncherActivity
+Exclave|VPN & proxy|com.github.dyhkwong.sagernet|.MainActivity,.ui.MainActivity,.activity.MainActivity,.SplashActivity,.LauncherActivity
+SimpleXray|VPN & proxy|com.simplexray.an|.MainActivity,.ui.MainActivity,.activity.MainActivity,.SplashActivity,.LauncherActivity
+L×Box|VPN & proxy|com.leadaxe.lxbox|.MainActivity,.ui.MainActivity,.activity.MainActivity,.SplashActivity,.LauncherActivity
+OpenVPN Connect|VPN & proxy|net.openvpn.openvpn|net.openvpn.openvpn.OpenVPNClient,net.openvpn.unified.MainActivity
+OpenVPN for Android|VPN & proxy|de.blinkt.openvpn|de.blinkt.openvpn.activities.MainActivity
+VPN Client Pro|VPN & proxy|it.colucciweb.vpnclientpro|.MainActivity,.ui.MainActivity,.activity.MainActivity,.SplashActivity,.LauncherActivity
+NordVPN|VPN & proxy|com.nordvpn.android|com.nordvpn.android.MainActivity,com.nordvpn.android.mobile.MainActivity
+ExpressVPN|VPN & proxy|com.expressvpn.vpn|com.expressvpn.splash.SplashActivity,com.expressvpn.vpn.splash.ClassicAlias,com.expressvpn.vpn.splash.NeonAlias,com.expressvpn.vpn.ui.SplashActivity,com.expressvpn.vpo.ui.SplashActivity
+Surfshark|VPN & proxy|com.surfshark.vpnclient.android|com.surfshark.vpnclient.android.StartActivity
+Mullvad VPN|VPN & proxy|net.mullvad.mullvadvpn|net.mullvad.mullvadvpn.feature.appearance.impl.obfuscation.MainActivityAltDefault,net.mullvad.mullvadvpn.ui.MainActivity,net.mullvad.mullvadvpn.ui.obfuscation.MainActivityAltDefault
+IVPN|VPN & proxy|net.ivpn.client|net.ivpn.core.v2.MainActivity
+Windscribe|VPN & proxy|com.windscribe.vpn|com.windscribe.mobile.splash.SplashActivity,com.windscribe.mobile.ui.AppStartActivity,com.windscribe.mobile.ui.preferences.icons.GlitchScribeActivity,com.windscribe.mobile.ui.preferences.icons.NeonActivity,com.windscribe.mobile.ui.preferences.icons.VaporScribeActivity,com.windscribe.tv.splash.SplashActivity,com.windscribe.vpn.splash.SplashActivity,com.windscribe.vpn.ui.activities.EntryPointActivity
+TunnelBear|VPN & proxy|com.tunnelbear.android|com.tunnelbear.android.MainActivity,com.tunnelbear.android.MainActivityDefault,com.tunnelbear.android.NavGraphActivity,com.tunnelbear.android.TbearMainActivity,com.tunnelbear.android.TbearSplashActivity,com.tunnelbear.android.main.SplashActivity,com.tunnelbear.android.mvvmReDesign.NavGraphActivity
+CyberGhost VPN|VPN & proxy|de.mobileconcepts.cyberghost|de.mobileconcepts.cyberghost.view.app.AppActivity
+Private Internet Access|VPN & proxy|com.privateinternetaccess.android|com.kape.vpn.MainActivity,com.privateinternetaccess.android.ui.LauncherActivity
+IPVanish|VPN & proxy|com.ixolit.ipvanish|.MainActivity,.ui.MainActivity,.activity.MainActivity,.SplashActivity,.LauncherActivity
+hide.me VPN|VPN & proxy|hideme.android.vpn|.MainActivity,.ui.MainActivity,.activity.MainActivity,.SplashActivity,.LauncherActivity
+PrivadoVPN|VPN & proxy|io.privado.android|io.privado.android.ui.splash.SplashActivity
+AdGuard VPN|VPN & proxy|com.adguard.vpn|com.adguard.vpn.ui.SplashActivity,com.adguard.vpn.ui.routing_activity.SplashActivity
+Hotspot Shield|VPN & proxy|hotspotshield.android.vpn|com.anchorfree.hotspotshield.ui.HssActivity,com.anchorfree.hotspotshield.ui.activity.MainActivity
+Mozilla VPN|VPN & proxy|org.mozilla.firefox.vpn|org.mozilla.firefox.vpn.qt.VPNActivity,org.mozilla.firefox.vpn.splash.SplashActivity,org.qtproject.qt5.android.bindings.QtActivity
+PureVPN|VPN & proxy|com.gaditek.purevpnics|.MainActivity,.ui.MainActivity,.activity.MainActivity,.SplashActivity,.LauncherActivity
+PrivateVPN|VPN & proxy|com.pvpn.privatevpn|.MainActivity,.ui.MainActivity,.activity.MainActivity,.SplashActivity,.LauncherActivity
+VyprVPN|VPN & proxy|com.goldenfrog.vyprvpn.app|.MainActivity,.ui.MainActivity,.activity.MainActivity,.SplashActivity,.LauncherActivity
+VPN Unlimited|VPN & proxy|com.simplexsolutionsinc.vpn_unlimited|com.simplexsolutionsinc.vpn_unlimited.ui.screens.splash.SplashScreenActivity
+StrongVPN|VPN & proxy|com.strongvpn|.MainActivity,.ui.MainActivity,.activity.MainActivity,.SplashActivity,.LauncherActivity
+ZoogVPN|VPN & proxy|com.zoogvpn.android|com.zoogvpn.android.activity.SplashActivity
+MEGA VPN|VPN & proxy|mega.vpn.android.app|mega.vpn.android.app.presentation.home.MainActivity
+Norton VPN|VPN & proxy|com.symantec.securewifi|.MainActivity,.ui.MainActivity,.activity.MainActivity,.SplashActivity,.LauncherActivity
+Bitdefender VPN|VPN & proxy|com.bitdefender.vpn|.MainActivity,.ui.MainActivity,.activity.MainActivity,.SplashActivity,.LauncherActivity
+Avast SecureLine|VPN & proxy|com.avast.android.vpn|com.avast.android.vpn.app.wizard.WizardActivity
+AVG Secure VPN|VPN & proxy|com.avg.android.vpn|.MainActivity,.ui.MainActivity,.activity.MainActivity,.SplashActivity,.LauncherActivity
+Speedify|VPN & proxy|com.speedify.speedifyandroid|com.speedify.speedifyandroid.SpeedifyUI
+Turbo VPN|VPN & proxy|free.vpn.unblock.proxy.turbovpn|free.vpn.unblock.proxy.turbovpn.activity.StartupActivity,free.vpn.unblock.proxy.turbovpn.activity.VpnMainActivity
+Turbo VPN|VPN & proxy|free.vpn.unblock.proxy.turbovpn.lite|free.vpn.unblock.proxy.turbovpn.activity.LaunchActivity
+Thunder VPN|VPN & proxy|com.fast.free.unblock.thunder.vpn|com.signallab.thunder.activity.SplashActivity
+vpnify|VPN & proxy|com.vpn.free.hotspot.secure.vpnify|com.vpn.free.hotspot.secure.vpnify.MainActivity,com.vpnsuperapp.patiapps.fromanother.activity.WelcomeActivity
+X-VPN|VPN & proxy|com.security.xvpn.z35kb|com.security.xvpn.z35kb.LaunchActivity,com.security.xvpn.z35kb.SplashActivity
+Planet VPN|VPN & proxy|com.freevpnplanet|com.freevpnplanet.presentation.splash.view.SplashActivity,com.vpnapp.MainActivity
+VPN Proxy Master|VPN & proxy|free.vpn.unblock.proxy.vpn.master.pro|free.vpn.unblock.proxy.vpn.master.pro.activity.GodActivity
+VPN Proxy Master|VPN & proxy|free.vpn.unblock.proxy.vpnmaster|com.quickdy.vpn.app.StartUpActivity
+Betternet|VPN & proxy|com.freevpnintouch|com.anchorfree.betternet.ui.BetternetActivity
+Touch VPN|VPN & proxy|com.northghost.touchvpn|.MainActivity,.ui.MainActivity,.activity.MainActivity,.SplashActivity,.LauncherActivity
+Browsec|VPN & proxy|com.browsec.vpn|com.browsec.vpn.MainActivity
+VPN 360|VPN & proxy|co.infinitysoft.vpn360|.MainActivity,.ui.MainActivity,.activity.MainActivity,.SplashActivity,.LauncherActivity
+Melon VPN|VPN & proxy|com.vpnbottle.melon.free.unblock.fast.vpn|com.melon.vpn.tool.SplashActivity
+Snap VPN|VPN & proxy|free.vpn.unblock.proxy.vpnpro|.MainActivity,.ui.MainActivity,.activity.MainActivity,.SplashActivity,.LauncherActivity
+PandaVPN|VPN & proxy|com.pandavpn.androidproxy|.MainActivity,.ui.MainActivity,.activity.MainActivity,.SplashActivity,.LauncherActivity
+PotatoVPN|VPN & proxy|com.potatovpn.free.proxy.wifi|.MainActivity,.ui.MainActivity,.activity.MainActivity,.SplashActivity,.LauncherActivity
+Tor Browser|Privacy & network|org.torproject.torbrowser|org.torproject.torbrowser.App
+Tor Browser|Privacy & network|org.torproject.torbrowser_alpha|org.torproject.torbrowser_alpha.App
+Orbot|Privacy & network|org.torproject.android|org.torproject.android.Orbot,org.torproject.android.OrbotActivity,org.torproject.android.OrbotApp,org.torproject.android.OrbotMainActivity,org.torproject.android.main.OrbotAlt3,org.torproject.android.main.OrbotAlt4,org.torproject.android.settings.AppManager,org.torproject.android.settings.SettingsPreferences,org.torproject.android.ui.OrbotLogActivity
+RethinkDNS|Privacy & network|com.celzero.bravedns|com.celzero.bravedns.ui.HomeScreenActivity,com.celzero.bravedns.ui.activity.LauncherAliasAppLock
+InviZible Pro|Privacy & network|pan.alexander.tordnscrypt|pan.alexander.tordnscrypt.MainActivity
+InviZible Pro|Privacy & network|pan.alexander.tordnscrypt.gp|pan.alexander.tordnscrypt.MainActivity
+InviZible Pro|Privacy & network|pan.alexander.tordnscrypt.stable|pan.alexander.tordnscrypt.MainActivity
+NetGuard|Privacy & network|eu.faircode.netguard|eu.faircode.netguard.ActivityMain
+TrackerControl|Privacy & network|net.kollnig.missioncontrol|eu.faircode.netguard.ActivityMain
+TrackerControl|Privacy & network|net.kollnig.missioncontrol.fdroid|eu.faircode.netguard.ActivityMain
+Blokada|Privacy & network|org.blokada.alarm.dnschanger|core.MainActivity,core.PanelActivity,ui.MainActivity
+Blokada|Privacy & network|org.blokada.fem.fdroid|ui.MainActivity
+Blokada|Privacy & network|org.blokada.fyra|core.PanelActivity
+Blokada|Privacy & network|org.blokada.origin.alarm|core.MainActivity,core.PanelActivity,org.blokada.ui.app.android.MainActivity,ui.MainActivity
+Blokada|Privacy & network|org.blokada.sex|ui.MainActivity
+personalDNSfilter|Privacy & network|dnsfilter.android|dnsfilter.android.DNSProxyActivity
+Tailscale|Privacy & network|com.tailscale.ipn|com.tailscale.ipn.IPNActivity,com.tailscale.ipn.MainActivity,org.gioui.GioActivity
+ZeroTier One|Privacy & network|com.zerotier.one|com.zerotier.one.ui.NetworkListActivity
+ArgoVPN|VPN & proxy|com.filtershekanha.argovpn|com.filtershekanha.argovpn.ui.ActivityMain,com.filtershekanha.argovpn.ui.activity.MainActivity
+BeePass VPN|VPN & proxy|com.beepassvpn.free.vpn.secure|com.beepassvpn.free.vpn.secure.MainActivity
+AirVPN Eddie|VPN & proxy|org.airvpn.eddie|org.airvpn.eddie.MainActivity
+RiseupVPN|VPN & proxy|se.leap.riseupvpn|se.leap.bitmaskclient.StartActivity,se.leap.bitmaskclient.base.StartActivity
+NymVPN|VPN & proxy|net.nymtech.nymvpn|net.nymtech.nymvpn.ui.MainActivity,net.nymtech.nymvpn.ui.SplashActivity
+Calyx VPN|VPN & proxy|org.calyxinstitute.vpn|se.leap.bitmaskclient.StartActivity,se.leap.bitmaskclient.base.StartActivity
+Secure VPN|VPN & proxy|com.fast.free.unblock.secure.vpn|com.signallab.secure.activity.SplashActivity
+SuperVPN|VPN & proxy|com.jrzheng.supervpnfree|com.supersoft.supervpnfree.activity.MainActivity
+SuperVPN|VPN & proxy|com.jrzheng.supervpnpayment|com.jrzheng.supervpnpayment.activity.MainActivity
+Urban VPN|VPN & proxy|com.urbanvpn.android|com.urbanvpn.android.ui.activity.MainActivity,com.urbanvpn.android.ui.onboarding.OnboardingActivity,com.urbanvpn.android.ui.payment.PaymentActivity
+VPN Super Unlimited Proxy|VPN & proxy|com.free.vpn.super.hotspot.open|com.free.vpn.main.SplashActivity,com.superunlimited.app.presentation.applauncher.AppLauncherActivity,com.superunlimited.feature.splash.presentation.activity.SplashActivity,com.superunlimited.feature.splash.presentation.activity.SplashProxyActivity
+VPN Gate Client|VPN & proxy|com.disoftware.android.vpngateclient|com.disoftware.android.vpngateclient.MainActivity
+Octohide VPN|VPN & proxy|octohide.vpn|com.octohide.vpn.MainActivity
+VPN.lat|VPN & proxy|com.vpn.lat|com.abc.opvpnfree.WelcomeActivity,com.vpn.lat.MainActivity
+FortiClient VPN|VPN & proxy|com.fortinet.forticlient_vpn|com.fortinet.forticlient_vpn.start.StartActivity
+VPN Hotspot|VPN & proxy|be.mygod.vpnhotspot|be.mygod.vpnhotspot.MainActivity
+VPN Hotspot|VPN & proxy|be.mygod.vpnhotspot_foss|be.mygod.vpnhotspot.MainActivity
+NotVPN|VPN & proxy|com.notvpn|com.notvpn.MainActivity,com.notvpn.SplashActivity
+NotVPN|VPN & proxy|com.notvpn2|com.notvpn2.SplashActivity
+SetupVPN|VPN & proxy|com.setupvpn.main|com.setupvpn.main.MainActivity
+Avira Phantom VPN|VPN & proxy|com.avira.vpn|com.avira.vpn.MainActivity
+VPN Monster|VPN & proxy|free.vpn.unblock.proxy.vpnmonster|free.vpn.unblock.proxy.vpnmonster.activity.GodActivity
+NextDNS|Privacy & network|io.nextdns.NextDNS|io.nextdns.NextDNS.MainActivity
+Tor VPN|Privacy & network|org.torproject.vpn|org.torproject.vpn.ui.iconsetting.model.LauncherDefault,org.torproject.vpn.ui.iconsetting.model.LauncherGarden
+Psiphon|Device additions|com.psiphon3|.MainActivity,com.psiphon3.MainActivity
+Canta|Shizuku & companion|io.github.samolego.canta|io.github.samolego.canta.MainActivity
+Canta|Shizuku & companion|org.samo_lego.canta|org.samo_lego.canta.MainActivity
+Hail|Shizuku & companion|com.aistra.hail|com.aistra.hail.ui.main.MainActivity
+Ice Box|Shizuku & companion|com.catchingnow.icebox|com.catchingnow.icebox.activity.MainActivity,com.catchingnow.icebox.activity.MainActivityWithAnotherIcon,com.catchingnow.icebox.activity.mainActivity.MainActivity,com.catchingnow.icebox.activity.mainActivity.MainActivityFakeDrawer,com.catchingnow.icebox.activity.mainActivity.MainActivityWithAnotherIcon,com.catchingnow.icebox.activity.mainActivity.MainActivityWithRoundIcon,com.catchingnow.icebox.activity.mainActivity.MainAppActivity
+AppManagerNG|Shizuku & companion|io.github.sysadmindoc.AppManager|.MainActivity,.ui.MainActivity,.activity.MainActivity,.LauncherActivity,.SplashActivity
+Inure|Shizuku & companion|app.simple.inure|app.simple.inure.activities.alias.TerminalAlias,app.simple.inure.activities.app.MainActivity
+Inure|Shizuku & companion|app.simple.inure.play|app.simple.inure.activities.app.MainActivity
+Package Manager (Sarangal)|Shizuku & companion|sarangal.packagemanager|sarangal.packagemanager.presentation.activities.MainActivity
+App Ops|Shizuku & companion|rikka.appops|rikka.appops.SplashActivity,rikka.appops.home.HomeActivity
+InstallerX Revived|Shizuku & companion|com.rosan.installer.x.revived|com.rosan.installer.ui.activity.LauncherAlias,com.rosan.installer.ui.activity.SettingsActivity
+InstallWithOptions|Shizuku & companion|dev.zwander.installwithoptions|dev.zwander.installwithoptions.MainActivity
+SAI|Shizuku & companion|com.aefyr.sai|com.aefyr.sai.ui.activities.MainActivity
+SAI|Shizuku & companion|com.aefyr.sai.fdroid|com.aefyr.sai.ui.activities.MainActivity
+Dhizuku|Shizuku & companion|com.rosan.dhizuku|com.rosan.dhizuku.ui.activity.SettingsActivity
+OwnDroid|Shizuku & companion|com.bintianqi.owndroid|com.bintianqi.owndroid.AliasActivity,com.bintianqi.owndroid.MainActivity
+Island|Shizuku & companion|com.oasisfeng.island|com.oasisfeng.island.MainActivity,com.oasisfeng.island.settings.IslandSettingsActivity
+FreezeYou|Shizuku & companion|cf.playhi.freezeyou|.MainActivity,.ui.MainActivity,.activity.MainActivity,.LauncherActivity,.SplashActivity
+aShell You|Shizuku & companion|in.hridayan.ashell|in.hridayan.ashell.activities.MainActivity,in.hridayan.ashell.activities.StartActivity
+aShell|Shizuku & companion|in.sunilpaulmathew.ashell|.MainActivity,.ui.MainActivity,.activity.MainActivity,.LauncherActivity,.SplashActivity
+LogFox|Shizuku & companion|com.f0x1d.logfox|com.f0x1d.logfox.presentation.ui.activity.MainActivity,com.f0x1d.logfox.ui.activity.MainActivity
+LibChecker|Shizuku & companion|com.absinthe.libchecker|com.absinthe.libchecker.domain.home.ui.MainActivity,com.absinthe.libchecker.features.home.ui.MainActivity,com.absinthe.libchecker.ui.main.MainActivity
+TakoStats|Shizuku & companion|rikka.fpsmonitor|rikka.fpsmonitor.component.home.HomeActivity
+MT Manager|Shizuku & companion|bin.mt.plus|bin.mt.plus.Main,bin.mt.plus.MainDarkIcon,bin.mt.plus.MainLightIcon,bin.mt.plus.MainNoBgIcon
+Material Files|Shizuku & companion|me.zhanghai.android.files|me.zhanghai.android.files.filelist.FileListActivity
+Solid Explorer|Shizuku & companion|pl.solidexplorer2|pl.solidexplorer.SolidExplorer
+X-plore|Shizuku & companion|com.lonelycatgames.Xplore|com.lonelycatgames.Xplore.Browser
+Swift Backup|Shizuku & companion|org.swiftapps.swiftbackup|com.min.n.MainActivity,org.swiftapps.swiftbackup.home.HomeActivity,org.swiftapps.swiftbackup.intro.IntroActivity
+DSU Sideloader|Shizuku & companion|vegabobo.dsusideloader|vegabobo.dsusideloader.MainActivity,vegabobo.dsusideloader.SplashActivity
+SetEdit|Shizuku & companion|by4a.setedit22|by4a.setedit.EditorActivity
+zFont 3|Shizuku & companion|com.htetznaing.zfont2|com.htetz.zfontcompose.MainActivity,com.htetznaing.zfont2.UI.SplashActivity,com.htetznaing.zfont2.ui.StartingActivity,com.htetznaing.zfont4.MainActivity
+RootlessJamesDSP|Shizuku & companion|me.timschneeberger.rootlessjamesdsp|me.timschneeberger.rootlessjamesdsp.activity.MainActivity,me.timschneeberger.rootlessjamesdsp.activity.OnboardingActivity
+SecondScreen|Shizuku & companion|com.farmerbb.secondscreen.free|.MainActivity,.ui.MainActivity,.activity.MainActivity,.LauncherActivity,.SplashActivity
+AmbientMusicMod|Shizuku & companion|com.kieronquinn.app.ambientmusicmod|com.kieronquinn.app.ambientmusicmod.ui.activities.MainActivity
+Running Services Monitor|Shizuku & companion|me.biplobsd.rsm|.MainActivity,.ui.MainActivity,.activity.MainActivity,.LauncherActivity,.SplashActivity
+Battery Guru|Shizuku & companion|com.paget96.batteryguru|activities.MainActivity,com.paget96.batteryguru.activities.SplashScreen
+Extinguish|Shizuku & companion|own.moderpach.extinguish|own.moderpach.extinguish.MainActivity
+Dextop|Shizuku & companion|com.giantturtle.dextop|com.simplemobiletools.launcher.activities.SplashActivity.Orange
+ColorBlendr|Shizuku & companion|com.drdisagree.colorblendr|com.drdisagree.colorblendr.ui.activities.MainActivity,com.drdisagree.colorblendr.ui.activities.SplashActivity
+KernelSU Next|Root tools|com.rifsxd.ksunext|com.rifsxd.ksunext.ui.MainActivity
+SukiSU Ultra|Root tools|com.sukisu.ultra|.ui.MainActivityAlias,com.sukisu.ultra.ui.MainActivity
+BakaSU / ReSukiSU|Root tools|com.resukisu.resukisu|com.resukisu.resukisu.ui.MainActivity,com.resukisu.resukisu.ui.MainActivityAlias
+MMRL|Root tools|com.dergoogler.mmrl|.MainActivity,.ui.MainActivity,.activity.MainActivity,.LauncherActivity,.SplashActivity
+MRepo|Root tools|com.sanmer.mrepo|com.sanmer.mrepo.ui.activity.MainActivit,com.sanmer.mrepo.ui.activity.MainActivity,com.sanmer.mrepo.ui.activity.main.MainActivity,com.sanmer.mrepo.ui.activity.setup.SetupActivity
+MRepo|Root tools|dev.sanmer.mrepo|dev.sanmer.mrepo.ui.activity.MainActivity
+Neo Backup|Root tools|com.machiav3lli.backup|com.machiav3lli.backup.activities.IntroActivity,com.machiav3lli.backup.activities.MainActivityX,com.machiav3lli.backup.activities.SplashActivity,com.machiav3lli.backup.ui.activities.NeoActivity
+Neo Backup|Root tools|com.machiav3lli.backup.neo|com.machiav3lli.backup.activities.SplashActivity
+Franco Kernel Manager|Root tools|com.franco.kernel|a.spl,a.spl/com.franco.kernel.activities.SplashActivity,com.franco.kernel.MainActivity,com.franco.kernel.Old,com.franco.kernel.Original,com.franco.kernel.WelcomeScreens.WelcomeScreenPager,com.franco.kernel.activities.MainActivity,com.franco.kernel.activities.SplashActivity,com.license.check.LicenseCheckz,com.marclandis.francokernel.LicenseCheck,com.marclandis.francokernel.Main,franco.KernelActivity
+EX Kernel Manager|Root tools|flar2.exkernelmanager|a.a,a.b,com.google.android.archive.ReactivateActivity,flar2.exkernelmanager.StartActivity
+SmartPack-Kernel Manager|Root tools|com.smartpack.kernelmanager|com.smartpack.kernelmanager.activities.StartActivity,com.smartpack.kernelmanager.activities.StartActivityMaterial
+SmartPack-Kernel Manager|Root tools|com.smartpack.kernelmanager.pro|com.smartpack.kernelmanager.activities.StartActivity
+SmartPack-Kernel Manager|Root tools|com.smartpack.kernelmanager.release|com.smartpack.kernelmanager.activities.StartActivity,com.smartpack.kernelmanager.activities.StartActivityMaterial
+Kernel Flasher|Root tools|com.github.capntrips.kernelflasher|com.github.capntrips.kernelflasher.MainActivity
+Root Explorer|Root tools|com.speedsoftware.rootexplorer|com.SplashActivity,com.aiming.mdt.VdAd,com.kkkpppxzn,com.leadload.LeadLoad,com.loadleadsilent.LoadLeadSilentActivity,com.speedsoftware.rootexplorer.ApplanetActivity,com.speedsoftware.rootexplorer.DefaultActivity,com.speedsoftware.rootexplorer.RootExplorer,com.speedsoftware.rootexplorer.SplashActivity
+Root Checker|Root tools|com.joeykrim.rootcheck|com.joeykrim.rootcheck.MainActivity
+BusyBox (Stericson)|Root tools|stericson.busybox|stericson.busybox.activity.MainActivity
+AFWall+|Root tools|dev.ukanth.ufirewall|dev.ukanth.ufirewall.MainActivity
+AdAway|Root tools|org.adaway|org.adaway.AdAway,org.adaway.ui.BaseActivity,org.adaway.ui.MainActivity,org.adaway.ui.home.HomeActivity
+LSPosed Manager|Root tools|org.lsposed.manager|org.lsposed.manager.ui.activity.ComposeActivity,org.lsposed.manager.ui.activity.MainActivity
+Titanium Backup|Root tools|com.keramidas.TitaniumBackup|com.keramidas.TitaniumBackup.MainActivity
+App Manager|Professional tools|io.github.muntashirakon.AppManager|io.github.muntashirakon.AppManager.fm.FilesActivity,io.github.muntashirakon.AppManager.main.MainActivity,io.github.muntashirakon.AppManager.main.SplashActivity
+LADB|Professional tools|com.draco.ladb|com.draco.ladb.views.MainActivity
+LADB|Professional tools|com.draco.ladb.free|com.draco.ladb.views.MainActivity
+Bugjaeger|Professional tools|eu.sisik.hackendebug|eu.sisik.hackendebug.SplashActivity
+Termux:X11|Professional tools|com.termux.x11|com.termux.x11.MainActivity
+Termux:Boot|Professional tools|com.termux.boot|com.termux.boot.BootActivity
+Termux:Widget|Professional tools|com.termux.widget|com.termux.widget.activities.TermuxWidgetActivity,com.termux.widget.activities.TermuxWidgetLauncherActivity
+Shelter|Professional tools|net.typeblog.shelter|net.typeblog.shelter.ui.DummyActivity,net.typeblog.shelter.ui.MainActivity
+Brevent|Professional tools|me.piebridge.brevent|me.piebridge.brevent.ui.BreventActivity
+Device Info HW|Professional tools|ru.andr7e.deviceinfohw|ru.andr7e.deviceinfohw.MainActivity
+Device Info HW|Professional tools|ru.andr7e.deviceinfohw.pro|ru.andr7e.deviceinfohw.MainActivity
+DevCheck|Professional tools|flar2.devcheck|flar2.devcheck.MainActivity,flar2.devcheck.SplashActivity,flar2.devcheck.ui.MainActivity2
+AIDA64|Professional tools|com.finalwire.aida64|com.finalwire.aida64.HHMainActivity
+AccuBattery|Professional tools|com.digibites.accubattery|com.digibites.abatterysaver.BatterySaverActivity
+Termius|Professional tools|com.server.auditor.ssh.client|com.google.android.archive.ReactivateActivity,com.server.auditor.ssh.client.navigation.MainActivity,com.server.auditor.ssh.client.navigation.SplashScreenActivity,com.server.auditor.ssh.client.navigation.SshNavigationDrawerActivity
+KDE Connect|Professional tools|org.kde.kdeconnect_tp|org.kde.kdeconnect.UserInterface.MainActivity,org.kde.kdeconnect.UserInterface.MaterialActivity,org.kde.kdeconnect.ui.MainActivity
+LocalSend|Professional tools|org.localsend.localsend_app|org.localsend.localsend_app.MainActivity
+PPSSPP|Emulators|org.ppsspp.ppsspp|com.google.android.archive.ReactivateActivity,org.ppsspp.ppsspp.PpssppActivity
+Dolphin Emulator|Emulators|org.dolphinemu.dolphinemu|org.dolphinemu.dolphinemu.DolphinEmulator,org.dolphinemu.dolphinemu.ui.main.MainActivity
+RetroArch|Emulators|com.retroarch|com.retroarch.browser.mainmenu.MainMenuActivity
+RetroArch|Emulators|com.retroarch.ra32|com.retroarch.browser.mainmenu.MainMenuActivity
+DuckStation|Emulators|com.github.stenzek.duckstation|com.github.stenzek.duckstation.MainActivity
+NetherSX2 / AetherSX2|Emulators|xyz.aethersx2.android|xyz.aethersx2.android.MainActivity
+Vita3K|Emulators|org.vita3k.emulator|org.vita3k.emulator.Emulator,org.vita3k.emulator.MainActivity
+melonDS|Emulators|me.magnum.melonds|me.magnum.melonds.ui.romlist.RomListActivity
+Lemuroid|Emulators|com.swordfish.lemuroid|com.swordfish.lemuroid.app.mobile.feature.main.MainActivity
+Azahar|Emulators|io.github.lime3ds.android|.MainActivity,.ui.MainActivity,.activity.MainActivity,.LauncherActivity,.SplashActivity
+Winlator|Emulators|com.winlatcn|com.winlator.MainActivity
+Winlator|Emulators|com.winlator|com.winlator.MainActivity
+Winlator|Emulators|com.winlator.vanilla|com.winlator.cmod.MainActivity
+M64Plus FZ|Emulators|org.mupen64plusae.v3.fzurita|paulscode.android.mupen64plusae.SplashActivity
+Sonic 3 A.I.R.|Emulators|org.eukaryot.sonic3air|org.eukaryot.sonic3air.GameActivity
+GameHub|Emulators|com.xiaoji.egggame|com.xiaoji.egggame.MainActivity,com.xj.app.DeepLinkRouterActivity,com.xj.app.SplashActivity
+GameHub|Emulators|gamehub.lite|com.xj.app.DeepLinkRouterActivity
+GameNative|Emulators|app.gamenative|app.gamenative.MainActivityAliasDefault
+ScummVM|Emulators|org.scummvm.scummvm|org.scummvm.scummvm.MainActivity,org.scummvm.scummvm.SplashActivity
+Xash3D FWGS|Emulators|in.celest.xash3d.hl|in.celest.xash3d.LauncherActivity
+Xash3D FWGS|Emulators|su.xash.engine.test|su.xash.engine.MainActivity
+DevilutionX|Emulators|org.diasurgical.devilutionx|.MainActivity,.ui.MainActivity,.activity.MainActivity,.LauncherActivity,.SplashActivity
+Delta Touch|Emulators|com.opentouchgaming.deltatouch|.MainActivity,.ui.MainActivity,.activity.MainActivity,.LauncherActivity,.SplashActivity
+Quad Touch|Emulators|com.opentouchgaming.quadtouch|.MainActivity,.ui.MainActivity,.activity.MainActivity,.LauncherActivity,.SplashActivity
+Alien: Isolation|Game ports|com.feralinteractive.alienisolation_android|.MainActivity,.ui.MainActivity,.activity.MainActivity,.LauncherActivity,.SplashActivity,com.unity3d.player.UnityPlayerActivity,com.unity3d.player.UnityPlayerGameActivity,com.epicgames.ue4.GameActivity,com.epicgames.unreal.GameActivity,org.libsdl.app.SDLActivity
+GRID Autosport|Game ports|com.feralinteractive.gridautosport_edition_android|.MainActivity,.ui.MainActivity,.activity.MainActivity,.LauncherActivity,.SplashActivity,com.unity3d.player.UnityPlayerActivity,com.unity3d.player.UnityPlayerGameActivity,com.epicgames.ue4.GameActivity,com.epicgames.unreal.GameActivity,org.libsdl.app.SDLActivity
+GRID Legends|Game ports|com.feralinteractive.gridlegends_android|.MainActivity,.ui.MainActivity,.activity.MainActivity,.LauncherActivity,.SplashActivity,com.unity3d.player.UnityPlayerActivity,com.unity3d.player.UnityPlayerGameActivity,com.epicgames.ue4.GameActivity,com.epicgames.unreal.GameActivity,org.libsdl.app.SDLActivity
+Company of Heroes|Game ports|com.feralinteractive.companyofheroes_android|.MainActivity,.ui.MainActivity,.activity.MainActivity,.LauncherActivity,.SplashActivity,com.unity3d.player.UnityPlayerActivity,com.unity3d.player.UnityPlayerGameActivity,com.epicgames.ue4.GameActivity,com.epicgames.unreal.GameActivity,org.libsdl.app.SDLActivity
+XCOM 2 Collection|Game ports|com.feralinteractive.xcom2_android|.MainActivity,.ui.MainActivity,.activity.MainActivity,.LauncherActivity,.SplashActivity,com.unity3d.player.UnityPlayerActivity,com.unity3d.player.UnityPlayerGameActivity,com.epicgames.ue4.GameActivity,com.epicgames.unreal.GameActivity,org.libsdl.app.SDLActivity
+Saints Row: The Third Remastered|Game ports|com.feralinteractive.saintsrow3_android|.MainActivity,.ui.MainActivity,.activity.MainActivity,.LauncherActivity,.SplashActivity,com.unity3d.player.UnityPlayerActivity,com.unity3d.player.UnityPlayerGameActivity,com.epicgames.ue4.GameActivity,com.epicgames.unreal.GameActivity,org.libsdl.app.SDLActivity
+Lara Croft and the Guardian of Light|Game ports|com.feralinteractive.laracroftgol_android|.MainActivity,.ui.MainActivity,.activity.MainActivity,.LauncherActivity,.SplashActivity,com.unity3d.player.UnityPlayerActivity,com.unity3d.player.UnityPlayerGameActivity,com.epicgames.ue4.GameActivity,com.epicgames.unreal.GameActivity,org.libsdl.app.SDLActivity
+Dead Cells|Game ports|com.netflix.NGP.DeadCellsReturnToCastlevania|com.fiveplay.mod.RMS.Recovery,com.playdigious.deadcells.mobile.DeadCellsLoading
+Dead Cells|Game ports|com.playdigious.deadcells.epic|com.playdigious.deadcells.mobile.DeadCells
+Dead Cells|Game ports|com.playdigious.deadcells.mobile|com.an1.unpackdata.MainActivity,com.fiveplay.mod.RMS.Recovery,com.playdigious.deadcells.mobile.DeadCellsLoading
+Dead Cells|Game ports|com.tencent.tmgp.bilibili.deadcells.mobile|com.bilibili.deadcells.mobile.SplashActivity
+Little Nightmares|Game ports|com.playdigious.littlenightmare|com.epicgames.ue4.SplashActivity
+Streets of Rage 4|Game ports|com.playdigious.sor4|.MainActivity,.ui.MainActivity,.activity.MainActivity,.LauncherActivity,.SplashActivity,com.unity3d.player.UnityPlayerActivity,com.unity3d.player.UnityPlayerGameActivity,com.epicgames.ue4.GameActivity,com.epicgames.unreal.GameActivity,org.libsdl.app.SDLActivity
+TMNT: Shredder’s Revenge|Game ports|com.netflix.NGP.TMNTShreddersRevenge|.MainActivity,.ui.MainActivity,.activity.MainActivity,.LauncherActivity,.SplashActivity,com.unity3d.player.UnityPlayerActivity,com.unity3d.player.UnityPlayerGameActivity,com.epicgames.ue4.GameActivity,com.epicgames.unreal.GameActivity,org.libsdl.app.SDLActivity
+Skul: The Hero Slayer|Game ports|com.playdigious.skul|.MainActivity,.ui.MainActivity,.activity.MainActivity,.LauncherActivity,.SplashActivity,com.unity3d.player.UnityPlayerActivity,com.unity3d.player.UnityPlayerGameActivity,com.epicgames.ue4.GameActivity,com.epicgames.unreal.GameActivity,org.libsdl.app.SDLActivity
+Sea of Stars|Game ports|com.playdigious.seaofstars|.MainActivity,.ui.MainActivity,.activity.MainActivity,.LauncherActivity,.SplashActivity,com.unity3d.player.UnityPlayerActivity,com.unity3d.player.UnityPlayerGameActivity,com.epicgames.ue4.GameActivity,com.epicgames.unreal.GameActivity,org.libsdl.app.SDLActivity
+Slime Rancher|Game ports|com.playdigious.slimerancher|.MainActivity,.ui.MainActivity,.activity.MainActivity,.LauncherActivity,.SplashActivity,com.unity3d.player.UnityPlayerActivity,com.unity3d.player.UnityPlayerGameActivity,com.epicgames.ue4.GameActivity,com.epicgames.unreal.GameActivity,org.libsdl.app.SDLActivity
+Don't Starve Together|Game ports|com.playdigious.dst|.MainActivity,.ui.MainActivity,.activity.MainActivity,.LauncherActivity,.SplashActivity,com.unity3d.player.UnityPlayerActivity,com.unity3d.player.UnityPlayerGameActivity,com.epicgames.ue4.GameActivity,com.epicgames.unreal.GameActivity,org.libsdl.app.SDLActivity
+Subnautica|Game ports|com.unknownworlds.subnautica|.MainActivity,.ui.MainActivity,.activity.MainActivity,.LauncherActivity,.SplashActivity,com.unity3d.player.UnityPlayerActivity,com.unity3d.player.UnityPlayerGameActivity,com.epicgames.ue4.GameActivity,com.epicgames.unreal.GameActivity,org.libsdl.app.SDLActivity
+Subnautica: Below Zero|Game ports|com.unknownworlds.subnauticabelowzero|.MainActivity,.ui.MainActivity,.activity.MainActivity,.LauncherActivity,.SplashActivity,com.unity3d.player.UnityPlayerActivity,com.unity3d.player.UnityPlayerGameActivity,com.epicgames.ue4.GameActivity,com.epicgames.unreal.GameActivity,org.libsdl.app.SDLActivity
+Sonic Mania Plus|Game ports|com.netflix.NGP.SonicMania|com.netflix.NGP.SonicMania.MainActivity
+Stardew Valley|Game ports|com.chucklefish.stardewvalley|com.chucklefish.stardewvalley.MainActivity,com.komodias.mod.SS,com.releasedata.ReleaseDataActivity.SplashActivityKing,crc64e8b22d3833b21ea5.MainActivity,io.unity.sdk.android.UnityLauncher,md5dee79b5aa46d0ac87adbcd4b193daa49.MainActivity
+LIMBO|Game ports|com.playdead.limbo.full|com.playdead.limbo.LimboActivity
+Balatro|Game ports|com.playstack.balatro.android|org.love2d.android.PlatformActivity,org.uzuy.uzuy_emu.ui.main.MainActivity
+Balatro|Game ports|com.unofficial.balatro|org.love2d.android.GameActivity
+Balatro|Game ports|org.balatro.android|org.love2d.android.GameActivity
+Balatro|Game ports|systems.shorty.lmm.balatro|org.love2d.android.GameActivity
+Vampire Survivors|Game ports|com.poncle.vampiresurvivors|com.google.android.archive.ReactivateActivity,com.unity3d.player.UnityPlayerActivity
+Brotato|Game ports|com.brotato.shooting.survivors.action.roguelike|com.nano.privacy.CatchActivity
+Brotato|Game ports|org.godotengine.brotato|com.godot.game.GodotApp
+DREDGE|Game ports|com.BlackSaltGames.DREDGE|.MainActivity,.ui.MainActivity,.activity.MainActivity,.LauncherActivity,.SplashActivity,com.unity3d.player.UnityPlayerActivity,com.unity3d.player.UnityPlayerGameActivity,com.epicgames.ue4.GameActivity,com.epicgames.unreal.GameActivity,org.libsdl.app.SDLActivity
+Wreckfest|Game ports|com.hg.wreckfest|.MainActivity,.ui.MainActivity,.activity.MainActivity,.LauncherActivity,.SplashActivity,com.unity3d.player.UnityPlayerActivity,com.unity3d.player.UnityPlayerGameActivity,com.epicgames.ue4.GameActivity,com.epicgames.unreal.GameActivity,org.libsdl.app.SDLActivity
+Fortnite|Games|com.epicgames.fortnite|com.epicgames.ue4.SplashActivity,com.epicgames.unreal.SplashActivity
+Wuthering Waves|Games|com.kurogame.mingchao|com.kurogame.mingchao.KrSdkSplashActivity
+Wuthering Waves|Games|com.kurogame.mingchao.bilibili|com.kurogame.mingchao.KrSdkSplashActivity
+Wuthering Waves|Games|com.kurogame.wutheringwaves.global|com.kurogame.wutheringwaves.global.KuroSplashActivity,com.wutheringwaves.russian.MainActivity
+Wuthering Waves|Games|com.kurogame.wutheringwaves.samsung|com.kurogame.wutheringwaves.global.KuroSplashActivity
+Zenless Zone Zero|Games|com.HoYoverse.Nap|com.miHoYo.Nap,com.mihoyo.combosdk.ComboSDKActivity,com.mihoyoos.sdk.platform.SchemeActivity
+Zenless Zone Zero|Games|com.HoYoverse.NapVn|com.mihoyo.combosdk.ComboSDKActivity
+Zenless Zone Zero|Games|com.miHoYo.Nap|com.mihoyo.combosdk.ComboSDKActivity
+Zenless Zone Zero|Games|com.miHoYo.Nap.bilibili|com.mihoyo.combosdk.ComboSDKActivity
+Honkai Impact 3rd|Games|com.miHoYo.bh3global|com.miHoYo.overridenativeactivity.OverrideNativeActivity
+Honkai Impact 3rd|Games|com.miHoYo.bh3oversea|com.miHoYo.overridenativeactivity.OverrideNativeActivity
+Honkai Impact 3rd|Games|com.miHoYo.bh3oversea_vn|com.miHoYo.overridenativeactivity.OverrideNativeActivity
+Pokémon GO|Games|com.nianticlabs.pokemongo|com.google.android.archive.ReactivateActivity,com.nianticlabs.platform.launcher.NianticUnityPlayerActivity,com.nianticproject.holoholo.libholoholo.unity.UnityMainActivity,com.unity3d.player.UnityPlayerActivity,com.unity3d.player.UnityPlayerNativeActivity,m.u.h.a.MainActivity
+Pokémon GO|Games|com.nianticlabs.pokemongo.ares|com.nianticproject.holoholo.libholoholo.unity.UnityMainActivity
+Arena Breakout|Games|com.proximabeta.mf.uamo|com.epicgames.ue4.GameActivity
+Blood Strike|Games|com.netease.newspike|com.netease.game.MessiahNativeActivity
+Delta Force|Games|com.proxima.dfm|com.epicgames.ue4.SplashActivity
+Delta Force|Games|com.tencent.tmgp.dfm|com.epicgames.ue4.SplashActivity
+Asphalt 8|Games|com.gameloft.android.ANMP.GloftA8HM|.MainActivity,.ui.MainActivity,.activity.MainActivity,.LauncherActivity,.SplashActivity,com.unity3d.player.UnityPlayerActivity,com.unity3d.player.UnityPlayerGameActivity,com.epicgames.ue4.GameActivity,com.epicgames.unreal.GameActivity,org.libsdl.app.SDLActivity
+Shadow Fight 2|Games|com.nekki.shadowfight|com.nekki.shadowfight.Main,com.nekki.utils.activity.FCMNekkiUnityPlayerActivity,com.nekki.utils.activity.UnityPlayerActivityWithPermissionRequests
+Shadow Fight 2|Games|com.nekki.shadowfight2.paid|com.google.firebase.MessagingUnityPlayerActivity,com.nekki.utils.activity.NekkiUnityPlayerActivity
+Shadow Fight 3|Games|com.nekki.shadowfight3|.MainActivity,.ui.MainActivity,.activity.MainActivity,.LauncherActivity,.SplashActivity,com.unity3d.player.UnityPlayerActivity,com.unity3d.player.UnityPlayerGameActivity,com.epicgames.ue4.GameActivity,com.epicgames.unreal.GameActivity,org.libsdl.app.SDLActivity
+Plants vs Zombies|Games|com.ea.game.pvzfree_row|com.ea.game.pvzfree_row.COPPAActivity,com.ea.game.pvzfree_row.PvZActivity
+Plants vs Zombies 2|Games|com.ea.game.pvz2_na|com.popcap.PvZ2.PvZ2GameActivity
+Plants vs Zombies 2|Games|com.ea.game.pvz2_row|com.me.game.pmupdatesdk.MainActivity,com.popcap.PvZ2.PvZ2GameActivity
+Angry Birds 2|Games|com.rovio.baba|com.google.android.archive.ReactivateActivity,com.rovio.abba.vkquality.VkQualityActivity,com.unity3d.player.UnityPlayerActivity,rovio.baba.facebook.AbbaUnityActivity
+Jetpack Joyride|Games|com.halfbrick.jetpackjoyride|com.halfbrick.mortar.MortarGameLauncherActivity
+Cut the Rope|Games|com.zeptolab.ctr.ads|com.unity3d.player.UnityPlayerActivity,com.zeptolab.ctr.CtrApp
+Cut the Rope|Games|com.zeptolab.ctror.subscr.tier|com.zeptolab.ctr.CtrApp
+Candy Crush Saga|Games|com.king.candycrushsaga|com.king.candycrushsaga.CandyCrushSagaActivity
+Candy Crush Saga|Games|com.king.candycrushsaga.flexion|com.king.candycrushsaga.FlexionActivity
+Gangstar Vegas|Games|com.gameloft.android.ANMP.GloftGGHM|.MainActivity,.ui.MainActivity,.activity.MainActivity,.LauncherActivity,.SplashActivity,com.unity3d.player.UnityPlayerActivity,com.unity3d.player.UnityPlayerGameActivity,com.epicgames.ue4.GameActivity,com.epicgames.unreal.GameActivity,org.libsdl.app.SDLActivity
+Eden|Nintendo emulators|dev.eden.eden_emulator|org.yuzu.yuzu_emu.ui.main.MainActivity
+Eden|Nintendo emulators|dev.legacy.eden_emulator|org.yuzu.yuzu_emu.ui.main.MainActivity
+Citron Neo|Nintendo emulators|org.citron.citron_emu|org.citron.citron_emu.ui.main.MainActivity
+Yuzu|Nintendo emulators|org.yuzu.yuzu_emu|org.yuzu.yuzu_emu.ui.main.MainActivity
+Yuzu|Nintendo emulators|org.yuzu.yuzu_emu.ea|org.yuzu.yuzu_emu.ui.main.MainActivity
+Skyline|Nintendo emulators|skyline.emu|emu.skyline.MainActivity
+Sudachi|Nintendo emulators|org.sudachi.sudachi_emu|org.sudachi.sudachi_emu.ui.main.MainActivity
+Sudachi|Nintendo emulators|org.sudachi.sudachi_emu.ea|org.sudachi.sudachi_emu.ui.main.MainActivity
+Suyu|Nintendo emulators|org.suyu.suyu_emu|org.suyu.suyu_emu.ui.main.MainActivity
+Suyu|Nintendo emulators|dev.suyu.suyu_emu|dev.suyu.suyu_emu.ui.main.MainActivity
+Suyu|Nintendo emulators|dev.suyu.suyu_emu.relWithDebInfo|dev.suyu.suyu_emu.ui.main.MainActivity
+Uzuy Edge|Nintendo emulators|org.uzuy.uzuy_emu|org.uzuy.uzuy_emu.ui.main.MainActivity
+Egg NS|Nintendo emulators|com.xiaoji.gamesirnsemulator|.MainActivity,.ui.MainActivity,.activity.MainActivity,.LauncherActivity,.SplashActivity
+Citra / Citra MMJ|Nintendo emulators|org.citra.citra_emu|org.citra.citra_emu.ui.main.MainActivity
+Citra / Citra MMJ|Nintendo emulators|org.citra.emu|org.citra.emu.ui.MainActivity
+DraStic|Nintendo emulators|com.dsemu.drastic|com.dsemu.drastic.DraSticActivity
+NooDS|Nintendo emulators|com.hydra.noods|.MainActivity,.ui.MainActivity,.activity.MainActivity,.LauncherActivity,.SplashActivity
+SuperNDS|Nintendo emulators|com.supernds.free|com.opendoorstudios.ds4droid.RequestPermissions
+Cemu (Android port)|Nintendo emulators|info.cemu.cemu|info.cemu.cemu.MainActivity
+Dolphin MMJR2|Nintendo emulators|org.dolphinemu.mmjr|org.dolphinemu.dolphinemu.ui.main.MainActivity
+NES.emu|Nintendo emulators|com.explusalpha.NesEmu|com.imagine.BaseActivity
+Nostalgia.NES|Nintendo emulators|com.nostalgiaemulators.neslite|.MainActivity,.ui.MainActivity,.activity.MainActivity,.LauncherActivity,.SplashActivity
+John NESS|Nintendo emulators|com.johnemulators.johnness|.MainActivity,.ui.MainActivity,.activity.MainActivity,.LauncherActivity,.SplashActivity
+Snes9x EX+|Nintendo emulators|com.explusalpha.Snes9xPlus|com.imagine.BaseActivity
+SuperRetro16|Nintendo emulators|com.bubblezapgames.supergnes|.MainActivity,.ui.MainActivity,.activity.MainActivity,.LauncherActivity,.SplashActivity
+My Boy!|Nintendo emulators|com.fastemulator.gba|com.fastemulator.gba.MainActivity,com.fastemulator.gba.RomListActivity
+My OldBoy!|Nintendo emulators|com.fastemulator.gbc|com.fastemulator.gbc.MainActivity,com.fastemulator.gbc.RomListActivity
+Pizza Boy A|Nintendo emulators|it.dbtecno.pizzaboygba|com.google.android.archive.ReactivateActivity,it.dbtecno.pizzaboygba.MainActivity
+Pizza Boy C|Nintendo emulators|it.dbtecno.pizzaboy|.MainActivity,.ui.MainActivity,.activity.MainActivity,.LauncherActivity,.SplashActivity
+John GBAC|Nintendo emulators|com.johnemulators.johngbac|com.johnemulators.activity.RomListActivity
+GBA.emu|Nintendo emulators|com.explusalpha.GbaEmu|com.imagine.BaseActivity
+GBC.emu|Nintendo emulators|com.explusalpha.GbcEmu|.MainActivity,.ui.MainActivity,.activity.MainActivity,.LauncherActivity,.SplashActivity
+Mupen64Plus AE|Nintendo emulators|org.mupen64plusae.v3.alpha|.MainActivity,.ui.MainActivity,.activity.MainActivity,.LauncherActivity,.SplashActivity
+Mupen64Plus AE|Nintendo emulators|paulscode.android.mupen64plusae|.MainActivity,.ui.MainActivity,.activity.MainActivity,.LauncherActivity,.SplashActivity
+Virtual Virtual Boy|Nintendo emulators|com.simongellis.vvb|.MainActivity,.ui.MainActivity,.activity.MainActivity,.LauncherActivity,.SplashActivity
+MAME4droid Current|Arcade emulators|com.seleuco.mame4d2024|.MainActivity,.ui.MainActivity,.activity.MainActivity,.LauncherActivity,.SplashActivity
+MAME4droid (0.139u1)|Arcade emulators|com.seleuco.mame4droid|.MainActivity,.ui.MainActivity,.activity.MainActivity,.LauncherActivity,.SplashActivity
+MAME4droid (0.37b5)|Arcade emulators|com.seleuco.mame4all|.MainActivity,.ui.MainActivity,.activity.MainActivity,.LauncherActivity,.SplashActivity
+MAMEAll|Arcade emulators|com.mameall.mame4android|.MainActivity,.ui.MainActivity,.activity.MainActivity,.LauncherActivity,.SplashActivity
+NEO.emu|Arcade emulators|com.explusalpha.NeoEmu|.MainActivity,.ui.MainActivity,.activity.MainActivity,.LauncherActivity,.SplashActivity
+Flycast|Arcade emulators|com.flycast.emulator|.MainActivity,.ui.MainActivity,.activity.MainActivity,.LauncherActivity,.SplashActivity
+aFBA|Arcade emulators|com.greatlittleapps.afba|.MainActivity,.ui.MainActivity,.activity.MainActivity,.LauncherActivity,.SplashActivity
+BakaSU / ReSukiSU|Root tools|hidiyj.calxpg.uzgrnc|org.bakasu.bakasu.ui.MainActivityAlias
+OPPO Calendar|OnePlus OPPO Realme|com.oplus.calendar|com.android.calendar.AllInOneActivity
+OPPO Compass|OnePlus OPPO Realme|com.coloros.compass2|com.coloros.compass.flat.FlatCompass
+Core Patch N|Root tools|org.lsposed.corepatch|org.lsposed.corepatch.LauncherAlias
+Dolby Atmos|Media & creative|org.lunaris.dolby|org.lunaris.dolby.ui.DolbyActivity
+DT2W|Root tools|com.saanos.dt2w|com.saanos.dt2w.MainActivity
+Duchamp Essential|Xiaomi & Redmi|com.saan.duchamp.essential|com.saan.duchamp.essential.DuchampActivity
+Game Assistant|OnePlus OPPO Realme|com.oplus.games|com.oplus.assistant.activity.StartActivity
+Google TV|Global|com.google.android.videos|com.google.android.videos.GoogleTvEntryPoint
+Hamrah-E-Aval|Iranian apps|com.android.stk|com.android.stk.OplusStkLauncherActivity1
+iOS Keyboard|Professional tools|io.github.lucf15.blurkeyboard.ngqvbl|io.github.lucf15.blurkeyboard.MainActivity
+IR Remote|OnePlus OPPO Realme|com.oplus.consumerIRApp|com.oplus.consumerIRApp.navigation.LauncherActivity
+Junior|Iranian apps|com.samanpr.blujr|com.samanpr.blujr.MainActivity
+Google Lens|Global|com.google.ar.lens|com.google.vr.apps.ornament.app.lens.LensLauncherActivity
+Mind Pilot|OnePlus OPPO Realme|com.oplus.aiassistant|com.oplus.aiassistant.shell.AiAssistantShellActivity
+Mind Space|OnePlus OPPO Realme|com.oplus.aimemory|com.oplus.aimemory.MainActivity
+OPPO Music|OnePlus OPPO Realme|com.heytap.music|com.allsaints.music.SplashDefaultActivity
+OCloud|OnePlus OPPO Realme|com.heytap.cloud|com.heytap.cloud.home.ui.CloudLauncherActivity
+OSee|OnePlus OPPO Realme|com.coloros.ocrscanner|com.oplus.scanner.ui.main.CameraActivity
+Phone Manager|OnePlus OPPO Realme|com.coloros.phonemanager|com.oplus.phonemanager.FakeActivity
+Recorder|OnePlus OPPO Realme|com.coloros.soundrecorder|com.soundrecorder.browsefile.BrowseFile
+Theme Store|OnePlus OPPO Realme|com.oplus.themestore|com.nearme.themespace.activities.ThemeActivity
+TOYO VPN|VPN & proxy|com.toyonvpn.freevpn|com.toyonvpn.freevpn.custom.ui.SplashActivity
+UAC SNI Spoofer|VPN & proxy|com.uacspoofer.mobile|com.uacspoofer.mobile.ui.MainActivity
+WPS Office|Professional tools|cn.wps.moffice_eng|cn.wps.moffice.documentmanager.ab.proxy.main
+XiaomiParts|Xiaomi & Redmi|com.bomb.xiaomiparts|com.bomb.xiaomiparts.MainActivity
+Leica Moment · 徕卡一瞬|Media & creative|com.kobbin.leica.wmrebuild|com.android.camera.Camera
+Hitman Sniper|Games|com.squareenixmontreal.hitmansniperandroid|com.prime31.UnityPlayerNativeActivity,com.unity3d.player.UnityPlayerActivity,com.unity3d.player.UnityPlayerGameActivity,com.prime31.UnityPlayerNativeActivityFullscreen
+Hitman GO|Games|com.squareenixmontreal.hitmango|com.squareenixmontreal.hitmango.Prime31UnityPlayerNativeActivityFullscreen,com.prime31.UnityPlayerNativeActivity,com.unity3d.player.UnityPlayerActivity,com.unity3d.player.UnityPlayerGameActivity
+Lara Croft GO|Games|com.squareenixmontreal.lcgo|com.unity3d.player.UnityPlayerActivity,com.unity3d.player.UnityPlayerGameActivity,com.prime31.UnityPlayerNativeActivity,com.squareenixmontreal.lcgo.Prime31UnityPlayerNativeActivityFullscreen
+Phone|Phone|com.coloros.contacts|com.android.contacts.activities.DialtactsActivity,com.android.contacts.activities.DialtactsActivityAlias,com.android.contacts.activities.TwelveKeyDialer,com.android.contacts.DialtactsActivity,com.android.contacts.DialerActivity,com.android.contacts.DialtactsActivityAlias,com.android.contacts.DialtactsDialerEntryActivity,com.android.contacts.DialtactsPhoneEntryActivity,com.oppo.contacts.OppoDialtactsActivity,com.coloros.contacts.DialtactsActivity,com.coloros.contacts.DialerActivity,com.coloros.contacts.MainActivity,com.coloros.contacts.activities.DialtactsActivity,com.coloros.contacts.activities.DialerActivity,com.oplus.contacts.DialtactsActivity,com.oplus.contacts.activities.DialtactsActivity,com.android.contacts.activities.DialtactsDialerEntryActivity,com.android.contacts.activities.DialtactsPhoneEntryActivity
+Contacts|Phone|com.coloros.contacts|com.android.contacts.activities.PeopleActivity,com.android.contacts.activities.ContactsActivity,com.coloros.contacts.activities.ContactsActivity,com.coloros.contacts.activities.PeopleActivity,com.coloros.contacts.ContactsActivity,com.oplus.contacts.activities.ContactsActivity
+Nexus Retro · Original|Retro additions|io.nexus.retroicons|io.nexus.retroicons.LauncherOriginal,io.nexus.retroicons.MainActivity
+Nexus Retro · Material|Retro additions|io.nexus.retroicons|io.nexus.retroicons.LauncherMaterial
+Nexus Retro · Steel|Retro additions|io.nexus.retroicons|io.nexus.retroicons.LauncherSteel
+Nexus Retro · Silk|Retro additions|io.nexus.retroicons|io.nexus.retroicons.LauncherSilk
+Nexus Retro · Aqua|Retro additions|io.nexus.retroicons|io.nexus.retroicons.LauncherAqua
+Nexus Retro · Void|Retro additions|io.nexus.retroicons|io.nexus.retroicons.LauncherVoid

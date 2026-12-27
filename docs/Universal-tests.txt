@@ -1,0 +1,45 @@
+PASS settings routing and era cache guards 26 ['about', 'academy', 'appearance', 'apply', 'backup', 'brand', 'changelog', 'collections', 'composer', 'diagnostics', 'editor', 'homepreview', 'identity', 'installed', 'mapping', 'migration', 'performance', 'prism', 'prismdemo', 'privacy', 'profiles', 'rescue', 'scheduler', 'styles', 'time', 'vault']
+==== profiles
+PASS 168 profile round trips and invalid era fallback
+==== theme
+PASS: 7 theme IDs, 1.8 migration, ten light/dark palettes, semantic text contrast >= 4.5:1, OLED option.
+==== dock
+PASS: 48868 dock positions incl. RTL, edges, text scaling
+==== prism
+PASS 315792 Prism combinations
+==== compose-contrast
+PASS: 30,192 rendered-role contrast checks; minimum 4.500:1, 7:1 where physically possible.
+PASS: all custom Compose surfaces declare their own content color; global content color and fixed headers.
+==== localization-device
+PASS: 17 OEM/model cases + fresh/install upgrade/manual override policy.
+Catalog presentation: 497 Persian and 415 Russian labels differ from originals, across 1500 entries; proper names deliberately preserved.
+PASS: active translator, localized stock labels/variants, Cyrillic plurals, diagnostics, Persian search, brand preservation.
+==== backup
+nothing 1444
+Verified raw image ZIP 41905120 bytes
+samsung 1448
+xiaomi 1458
+Verified raw image ZIP 42497434 bytes
+oneplus 1462
+oppo 1464
+realme 1464
+vivo 1452
+pixel 1442
+motorola 1442
+sony 1442
+huawei 1442
+honor 1442
+asus 1442
+hmd 1442
+lg 1442
+universal 1442
+all 1500
+PASS: all profile counts, brand detection, ZIP CRC and cancellation
+xiaomi.zip every exported WebP byte-identical
+nothing.zip every exported WebP byte-identical
+==== category
+PASS: 1500 icons; 25 categories; 300 recent additions; favorites exact.
+==== migration
+PASS: migration ZIP byte-for-byte round trip, bounded entries, no traversal, no hidden state, missing/unknown/oversized entries rejected.
+==== vault
+PASS: Vault round-trip, random envelope, incorrect password and tamper rejection

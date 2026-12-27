@@ -1,0 +1,70 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES"/>
+    <uses-permission android:name="android.permission.REQUEST_DELETE_PACKAGES"/>
+    <queries>
+        <package android:name="com.android.thememanager"/>
+        <package android:name="com.miui.home"/>
+        <package android:name="com.mi.android.globallauncher"/>
+        <package android:name="com.miui.miuilite"/>
+        <package android:name="io.nexus.retroicons.era2007"/>
+        <package android:name="io.nexus.retroicons.era2010"/>
+        <package android:name="io.nexus.retroicons.era2012"/>
+        <package android:name="io.nexus.retroicons.era2026"/>
+        <package android:name="io.nexus.retroicons.erahyper"/>
+        <package android:name="io.nexus.retroicons.eramono"/>
+
+        <intent><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.HOME"/></intent>
+        <intent>
+            <action android:name="android.intent.action.MAIN"/>
+            <category android:name="android.intent.category.LAUNCHER"/>
+        </intent>
+    </queries>
+    <application android:theme="@style/AppTheme" android:icon="@mipmap/nexus_original" android:label="@string/nexus_app_label" android:allowBackup="false" android:supportsRtl="true" android:localeConfig="@xml/locales_config">
+        <provider android:name="androidx.core.content.FileProvider" android:authorities="${applicationId}.launcherfiles" android:exported="false" android:grantUriPermissions="true"><meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/launcher_paths"/></provider>
+        <activity android:name=".MainActivity" android:theme="@style/LaunchTheme" android:exported="true">
+            <intent-filter>
+                <action android:name="org.adw.ActivityStarter.THEMES"/>
+                <action android:name="org.adw.launcher.THEMES"/>
+                <action android:name="com.teslacoilsw.launcher.THEME"/>
+                <action android:name="com.novalauncher.THEME"/>
+                <action android:name="com.anddoes.launcher.THEME"/>
+                <action android:name="com.gau.go.launcherex.theme"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="com.teslacoilsw.launcher.THEME"/>
+                <category android:name="com.novalauncher.THEME"/>
+                <category android:name="com.anddoes.launcher.THEME"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.teslacoilsw.launcher.PICK_ICON"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:name=".RenaissanceActivity" android:exported="false" android:theme="@style/AppTheme" android:windowSoftInputMode="adjustResize"/>
+        <activity-alias android:name=".LauncherOriginal" android:targetActivity=".RenaissanceActivity" android:exported="true" android:enabled="true" android:icon="@mipmap/nexus_original">
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+        </activity-alias>
+        <activity-alias android:name=".LauncherMaterial" android:targetActivity=".RenaissanceActivity" android:exported="true" android:enabled="false" android:icon="@mipmap/nexus_material">
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+        </activity-alias>
+        <activity-alias android:name=".LauncherSteel" android:targetActivity=".RenaissanceActivity" android:exported="true" android:enabled="false" android:icon="@mipmap/nexus_steel">
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+        </activity-alias>
+        <activity-alias android:name=".LauncherSilk" android:targetActivity=".RenaissanceActivity" android:exported="true" android:enabled="false" android:icon="@mipmap/nexus_silk">
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+        </activity-alias>
+        <activity-alias android:name=".LauncherAqua" android:targetActivity=".RenaissanceActivity" android:exported="true" android:enabled="false" android:icon="@mipmap/nexus_aqua">
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+        </activity-alias>
+        <activity-alias android:name=".LauncherVoid" android:targetActivity=".RenaissanceActivity" android:exported="true" android:enabled="false" android:icon="@mipmap/nexus_void">
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+        </activity-alias>
+        <service android:name=".NexusRecoveryTile" android:exported="true" android:permission="android.permission.BIND_QUICK_SETTINGS_TILE" android:label="@string/nexus_app_label" android:icon="@drawable/ic_r193_nexus_original">
+            <intent-filter><action android:name="android.service.quicksettings.action.QS_TILE"/></intent-filter>
+        </service>
+        <meta-data android:name="org.adw.launcher.THEMES" android:resource="@xml/appfilter"/>
+    </application>
+</manifest>

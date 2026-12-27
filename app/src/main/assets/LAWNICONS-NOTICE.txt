@@ -1,0 +1,6 @@
+Lawnicons project / Lawnchair Launcher contributors
+https://github.com/LawnchairLauncher/lawnicons
+Source: app/assets/appfilter.xml, develop branch (retrieved 2026-12-17)
+License: Apache License 2.0, accompanying this notice.
+Modified extraction: only package and activity identifiers for this pack's supported apps.
+No Lawnicons artwork, icon resources, code or drawable names are included.

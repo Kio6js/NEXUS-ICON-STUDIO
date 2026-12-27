@@ -1,0 +1,130 @@
+app	package	drawable	status
+PPSSPP Gold	org.ppsspp.ppssppgold	ic_r199_ppsspp_gold	historical component candidates
+RetroArch Plus	com.retroarch.aarch64	ic_r199_retroarch_plus	package suggestion only
+ePSXe	com.epsxe.ePSXe	ic_r199_epsxe	package suggestion only
+FPse	com.emulator.fpse	ic_r199_fpse	historical component candidates
+Redream	io.recompiled.redream	ic_r199_redream	package suggestion only
+DOSBox Turbo	com.fishstix.dosbox	ic_r199_dosbox_turbo	package suggestion only
+OpenTTD	org.openttd.sdl	ic_r199_openttd	package suggestion only
+Mindustry	io.anuke.mindustry	ic_r199_mindustry	package suggestion only
+Unciv	com.unciv.app	ic_r199_unciv	historical component candidate
+Shattered Pixel Dungeon	com.shatteredpixel.shatteredpixeldungeon	ic_r199_shattered_pixel_dungeon	package suggestion only
+Cataclysm DDA	com.cleverraven.cataclysmdda	ic_r199_cataclysm_dda	package suggestion only
+The Battle of Polytopia	air.com.midjiwan.polytopia	ic_r199_the_battle_of_polytopia	package suggestion only
+Mini Metro	nz.co.codepoint.minimetro	ic_r199_mini_metro	package suggestion only
+Super Hexagon	com.distractionware.superhexagon	ic_r199_super_hexagon	package suggestion only
+Threes!	vo.threes.exclaim	ic_r199_threes	package suggestion only
+Baba Is You	org.hempuli.baba	ic_r199_baba_is_you	package suggestion only
+GRIS	com.devolver.grispaid	ic_r199_gris	package suggestion only
+Gorogoa	unity.Annapurna.Gorogoa	ic_r199_gorogoa	package suggestion only
+Donut County	com.annapurnainteractive.DonutCounty	ic_r199_donut_county	package suggestion only
+Florence	com.mountains.feathertop	ic_r199_florence	package suggestion only
+Monument Valley 2	com.ustwo.monumentvalley2	ic_r199_monument_valley_2	package suggestion only
+The Room: Old Sins	com.FireproofStudios.TheRoom4	ic_r199_the_room_old_sins	package suggestion only
+The House of Da Vinci	com.bluebraingames.thehouseofdavinci	ic_r199_the_house_of_da_vinci	package suggestion only
+The House of Da Vinci 2	com.bluebraingames.thehouseofdavinci2	ic_r199_the_house_of_da_vinci_2	package suggestion only
+Botanicula	air.com.amanitadesign.botanicula	ic_r199_botanicula	package suggestion only
+Machinarium	air.net.machinarium.Machinarium.GP	ic_r199_machinarium	package suggestion only
+Samorost 3	amanita_design.samorost3.GP	ic_r199_samorost_3	package suggestion only
+CHUCHEL	air.com.amanitadesign.chuchel.gp	ic_r199_chuchel	package suggestion only
+Reigns	com.devolver.reigns	ic_r199_reigns	package suggestion only
+Reigns: Her Majesty	com.devolver.reigns2	ic_r199_reigns_her_majesty	package suggestion only
+Reigns: Game of Thrones	com.devolver.reignsGot	ic_r199_reigns_game_of_thrones	package suggestion only
+Kingdom Two Crowns	com.rawfury.kingdom2crowns	ic_r199_kingdom_two_crowns	package suggestion only
+Bad North	com.PlausibleConcept.BadNorthFull	ic_r199_bad_north	package suggestion only
+Kingdom Rush	com.ironhidegames.android.kingdomrush	ic_r199_kingdom_rush	package suggestion only
+Kingdom Rush Frontiers	com.ironhidegames.android.kingdomrushfrontiers	ic_r199_kingdom_rush_frontiers	package suggestion only
+Microsoft Defender	com.microsoft.scmx	ic_r199_microsoft_defender	package suggestion only
+Microsoft Lists	com.microsoft.lists.public	ic_r199_microsoft_lists	package suggestion only
+Microsoft Remote Desktop	com.microsoft.rdc.androidx	ic_r199_microsoft_remote_desktop	package suggestion only
+Microsoft SwiftKey Beta	com.touchtype.swiftkey.beta	ic_r199_microsoft_swiftkey_beta	historical component candidates
+Microsoft Power BI	com.microsoft.powerbim	ic_r199_microsoft_power_bi	historical component candidates
+Microsoft Whiteboard	com.microsoft.whiteboard.publicpreview	ic_r199_microsoft_whiteboard	package suggestion only
+Amazon Seller	com.amazon.sellermobile.android	ic_r199_amazon_seller	package suggestion only
+Firefox Focus	org.mozilla.focus	ic_r199_firefox_focus	historical component candidates
+Firefox Klar	org.mozilla.klar	ic_r199_firefox_klar	historical component candidates
+DuckDuckGo	com.duckduckgo.mobile.android	ic_r199_duckduckgo	historical component candidates
+Brave Beta	com.brave.browser_beta	ic_r199_brave_beta	package suggestion only
+Brave Nightly	com.brave.browser_nightly	ic_r199_brave_nightly	package suggestion only
+Bitwarden Authenticator	com.bitwarden.authenticator	ic_r199_bitwarden_authenticator	package suggestion only
+Ente Auth	io.ente.auth	ic_r199_ente_auth	package suggestion only
+2FAS Auth	com.twofasapp	ic_r199_2fas_auth	package suggestion only
+Proton Pass	proton.android.pass	ic_r199_proton_pass	package suggestion only
+Proton Drive	me.proton.android.drive	ic_r199_proton_drive	package suggestion only
+Proton Calendar	me.proton.android.calendar	ic_r199_proton_calendar	package suggestion only
+Standard Notes	com.standardnotes	ic_r199_standard_notes	package suggestion only
+Notesnook	com.streetwriters.notesnook	ic_r199_notesnook	package suggestion only
+Joplin	net.cozic.joplin	ic_r199_joplin	package suggestion only
+Obsidian	md.obsidian	ic_r199_obsidian	package suggestion only
+Logseq	com.logseq.app	ic_r199_logseq	package suggestion only
+AnkiDroid	com.ichi2.anki	ic_r199_ankidroid	package suggestion only
+Mimo	com.getmimo	ic_r199_mimo	package suggestion only
+Sololearn	com.sololearn	ic_r199_sololearn	historical component candidates
+Dcoder	com.paprbit.dcoder	ic_r199_dcoder	package suggestion only
+Code Editor	com.rhmsoft.code	ic_r199_code_editor	package suggestion only
+ConnectBot	org.connectbot	ic_r199_connectbot	historical component candidates
+JuiceSSH	com.sonelli.juicessh	ic_r199_juicessh	historical component candidates
+Hacker's Keyboard	org.pocketworkstation.pckeyboard	ic_r199_hacker_s_keyboard	historical component candidates
+Ampere	com.gombosdev.ampere	ic_r199_ampere	package suggestion only
+Castro	com.itemstudio.castro	ic_r199_castro	package suggestion only
+MiXplorer Silver	com.mixplorer.silver	ic_r199_mixplorer_silver	package suggestion only
+Total Commander	com.ghisler.android.TotalCommander	ic_r199_total_commander	package suggestion only
+FX File Explorer	nextapp.fx	ic_r199_fx_file_explorer	package suggestion only
+RAR	com.rarlab.rar	ic_r199_rar	package suggestion only
+7Zipper	org.joa.zipperplus7	ic_r199_7zipper	package suggestion only
+Syncthing-Fork	com.github.catfriend1.syncthingandroid	ic_r199_syncthing_fork	package suggestion only
+Fing	com.overlook.android.fing	ic_r199_fing	historical component candidates
+Sony Creators App	jp.co.sony.ips.portalapp	ic_r199_sony_creators_app	package suggestion only
+Sony Sound Connect	com.sony.songpal.mdr	ic_r199_sony_sound_connect	package suggestion only
+Sony Imaging Edge Mobile	com.sony.playmemories.mobile	ic_r199_sony_imaging_edge_mobile	historical component candidates
+Sony Music Center	com.sony.songpal	ic_r199_sony_music_center	historical component candidates
+Camera FV-5	com.flavionet.android.camera.pro	ic_r199_camera_fv_5	historical component candidates
+ProShot	com.riseupgames.proshot2	ic_r199_proshot	package suggestion only
+Filmora	com.wondershare.filmorago	ic_r199_filmora	historical component candidates
+KineMaster	com.nexstreaming.app.kinemasterfree	ic_r199_kinemaster	package suggestion only
+Alight Motion	com.alightcreative.motion	ic_r199_alight_motion	package suggestion only
+Polish	photo.editor.photoeditor.photoeditorpro	ic_r199_polish	package suggestion only
+PhotoRoom	com.photoroom.app	ic_r199_photoroom	package suggestion only
+ibis Paint X	jp.ne.ibis.ibispaintx.app	ic_r199_ibis_paint_x	package suggestion only
+Infinite Painter	com.brakefield.painter	ic_r199_infinite_painter	package suggestion only
+Sketchbook	com.adsk.sketchbook	ic_r199_sketchbook	package suggestion only
+Krita	org.krita	ic_r199_krita	package suggestion only
+FL Studio Mobile	com.imageline.FLM	ic_r199_fl_studio_mobile	package suggestion only
+BandLab	com.bandlab.bandlab	ic_r199_bandlab	package suggestion only
+Koala Sampler	com.elf.koalasampler	ic_r199_koala_sampler	package suggestion only
+Musicolet	in.krosbits.musicolet	ic_r199_musicolet	historical component candidates
+AIMP	com.aimp.player	ic_r199_aimp	historical component candidates
+USB Audio Player PRO	com.extreamsd.usbaudioplayerpro	ic_r199_usb_audio_player_pro	historical component candidates
+Symfonium	app.symfonik.music.player	ic_r199_symfonium	package suggestion only
+Plexamp	tv.plex.labs.plexamp	ic_r199_plexamp	package suggestion only
+AntennaPod	de.danoeh.antennapod	ic_r199_antennapod	historical component candidates
+Podcast Addict	com.bambuna.podcastaddict	ic_r199_podcast_addict	historical component candidates
+Google One	com.google.android.apps.subscriptions.red	ic_r199_google_one	package suggestion only
+Google Arts & Culture	com.google.android.apps.cultural	ic_r199_google_arts_culture	package suggestion only
+Google Fit	com.google.android.apps.fitness	ic_r199_google_fit	package suggestion only
+Google Opinion Rewards	com.google.android.apps.paidtasks	ic_r199_google_opinion_rewards	package suggestion only
+Google News	com.google.android.apps.magazines	ic_r199_google_news	package suggestion only
+Google Go	com.google.android.apps.searchlite	ic_r199_google_go	package suggestion only
+Microsoft Family Safety	com.microsoft.familysafety	ic_r199_microsoft_family_safety	package suggestion only
+Amazon Alexa	com.amazon.dee.app	ic_r199_amazon_alexa	historical component candidates
+Amazon Photos	com.amazon.clouddrive.photos	ic_r199_amazon_photos	historical component candidates
+Thunderbird	net.thunderbird.android	ic_r199_thunderbird	package suggestion only
+Vivaldi Snapshot	com.vivaldi.browser.snapshot	ic_r199_vivaldi_snapshot	package suggestion only
+Samsung Internet Beta	com.sec.android.app.sbrowser.beta	ic_r199_samsung_internet_beta	historical component candidates
+Samsung Global Goals	com.samsung.sree	ic_r199_samsung_global_goals	package suggestion only
+LG ThinQ	com.lgeha.nuts	ic_r199_lg_thinq	package suggestion only
+Nothing Community	com.nothing.community	ic_r199_nothing_community	package suggestion only
+Xiaomi Home	com.xiaomi.smarthome	ic_r199_xiaomi_home	historical component candidates
+Zepp Life	com.xiaomi.hm.health	ic_r199_zepp_life	historical component candidates
+Mi Fitness	com.xiaomi.wearable	ic_r199_mi_fitness	package suggestion only
+Huawei Health	com.huawei.health	ic_r199_huawei_health	package suggestion only
+Huawei AI Life	com.huawei.smarthome	ic_r199_huawei_ai_life	package suggestion only
+Garmin Connect	com.garmin.android.apps.connectmobile	ic_r199_garmin_connect	package suggestion only
+Fitbit	com.fitbit.FitbitMobile	ic_r199_fitbit	package suggestion only
+Strava	com.strava	ic_r199_strava	package suggestion only
+Nike Run Club	com.nike.plusone	ic_r199_nike_run_club	package suggestion only
+Adidas Running	com.runtastic.android	ic_r199_adidas_running	package suggestion only
+MyFitnessPal	com.myfitnesspal.android	ic_r199_myfitnesspal	package suggestion only
+YAZIO	com.yazio.android	ic_r199_yazio	historical component candidates
+Komoot	de.komoot.android	ic_r199_komoot	package suggestion only
+AllTrails	com.alltrails.alltrails	ic_r199_alltrails	package suggestion only

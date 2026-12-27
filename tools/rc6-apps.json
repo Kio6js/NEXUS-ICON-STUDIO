@@ -1,0 +1,3357 @@
+[
+ [
+  "Copypus",
+  "com.emilioaugust.copypus",
+  "Professional tools",
+  "copypus",
+  [
+   "com.emilioaugust.copypus.MainActivity"
+  ]
+ ],
+ [
+  "Maglev",
+  "com.maglev",
+  "Professional tools",
+  "maglev",
+  [
+   "com.maglev.MaglevIcon_teal"
+  ]
+ ],
+ [
+  "F-Droid Basic",
+  "org.fdroid.basic",
+  "Privacy & network",
+  "bag",
+  [
+   "org.fdroid.IconActivity",
+   "org.fdroid.MainActivity",
+   "org.fdroid.fdroid.views.main.MainActivity"
+  ]
+ ],
+ [
+  "LibreTube",
+  "com.github.libretube",
+  "Media & creative",
+  "film",
+  [
+   "com.github.libretube.Default",
+   "com.github.libretube.DefaultLight",
+   "com.github.libretube.IconBird",
+   "com.github.libretube.IconFire",
+   "com.github.libretube.IconFlame",
+   "com.github.libretube.IconGradient",
+   "com.github.libretube.IconLegacy",
+   "com.github.libretube.IconShaped",
+   "com.github.libretube.IconTorch",
+   "com.github.libretube.MainActivity",
+   "com.github.libretube.activities.MainActivity",
+   "com.github.libretube.ui.activities.MainActivity"
+  ]
+ ],
+ [
+  "PCAPdroid",
+  "com.emanuelef.remote_capture",
+  "Privacy & network",
+  "shield",
+  [
+   "com.emanuelef.remote_capture.activities.MainActivity",
+   "com.google.android.archive.ReactivateActivity"
+  ]
+ ],
+ [
+  "Pydroid 3",
+  "ru.iiec.pydroid3",
+  "Developer tools",
+  "terminal",
+  [
+   "ru.iiec.pydroid.MainActivity"
+  ]
+ ],
+ [
+  "ReVanced Manager",
+  "com.revanced.net.revancedmanager",
+  "Media & creative",
+  "splice",
+  [
+   "com.revanced.net.revancedmanager.MainActivity"
+  ]
+ ],
+ [
+  "Niagara Launcher",
+  "bitpit.launcher",
+  "Global",
+  "drop",
+  [
+   "bitpit.launcher.Pro",
+   "bitpit.launcher.RecentlyInstalled",
+   "bitpit.launcher.Settings",
+   "bitpit.launcher.ui.HomeActivity"
+  ]
+ ],
+ [
+  "Lawnchair",
+  "ch.deletescape.lawnchair.plah",
+  "Global",
+  "home",
+  [
+   "app.lawnchair.LawnchairLauncher",
+   "ch.deletescape.lawnchair.Launcher",
+   "ch.deletescape.lawnchair.LawnchairLauncher",
+   "ch.deletescape.lawnchair.settings.ui.SettingsLauncherActivity"
+  ]
+ ],
+ [
+  "Neo Store",
+  "com.machiav3lli.fdroid",
+  "Privacy & network",
+  "cart",
+  [
+   "com.machiav3lli.fdroid.NeoActivity",
+   "com.machiav3lli.fdroid.ui.activities.MainActivityX"
+  ]
+ ],
+ [
+  "Aurora Droid",
+  "com.aurora.adroid",
+  "Privacy & network",
+  "planet",
+  [
+   "com.aurora.adroid.MainActivity",
+   "com.aurora.adroid.activity.AuroraActivity",
+   "com.aurora.adroid.ui.activity.AuroraActivity",
+   "com.aurora.adroid.ui.activity.SplashActivity",
+   "com.aurora.adroid.ui.generic.activity.SplashActivity"
+  ]
+ ],
+ [
+  "Kvaesitso",
+  "de.mm20.launcher2.release",
+  "Global",
+  "home",
+  [
+   "de.mm20.launcher2.ui.launcher.LauncherActivity",
+   "de.mm20.launcher2.ui.legacy.activity.LauncherActivity"
+  ]
+ ],
+ [
+  "Fossify Launcher",
+  "org.fossify.home",
+  "Global",
+  "home",
+  [
+   "org.fossify.home.activities.SplashActivity.Cyan",
+   "org.fossify.home.activities.SplashActivity.Green",
+   "org.fossify.home.activities.SplashActivity.Orange"
+  ]
+ ],
+ [
+  "Microsoft Launcher",
+  "com.microsoft.launcher",
+  "Global",
+  "home",
+  [
+   "com.microsoft.launcher.EntryActivity",
+   "com.microsoft.launcher.Launcher"
+  ]
+ ],
+ [
+  "Microsoft Copilot",
+  "com.microsoft.copilot",
+  "Global",
+  "spark",
+  [
+   "com.google.android.archive.ReactivateActivity",
+   "com.microsoft.copilotn.MainActivity",
+   "com.microsoft.copilotn.MainActivityDefault",
+   "com.microsoft.sapphire.app.main.SapphireMainActivity",
+   "com.microsoft.shappire.app.main.ShappireMainActivity"
+  ]
+ ],
+ [
+  "Session",
+  "network.loki.messenger.fdroid",
+  "Global",
+  "thread",
+  [
+   "network.loki.messenger.RoutingActivity"
+  ]
+ ],
+ [
+  "Element X",
+  "io.element.android.x",
+  "Global",
+  "dove",
+  [
+   "com.google.android.archive.ReactivateActivity",
+   "io.element.android.x.MainActivity"
+  ]
+ ],
+ [
+  "Bluesky",
+  "xyz.blueskyweb.app",
+  "Global",
+  "twochat",
+  [
+   "xyz.blueskyweb.app.MainActivity"
+  ]
+ ],
+ [
+  "Slack",
+  "com.Slack",
+  "Global",
+  "chat",
+  [
+   "com.Slack.app.login.FSlackTryLogin",
+   "com.Slack.ui.HomeActivity",
+   "slack.app.HomeActivity",
+   "slack.app.ui.HomeActivity",
+   "slack.features.home.HomeActivity"
+  ]
+ ],
+ [
+  "Duolingo",
+  "com.duolingo",
+  "Global",
+  "leaf",
+  [
+   "com.duolingo.app.BackgroundedLauncher",
+   "com.duolingo.app.BackgroundedLauncherBrokenHeart",
+   "com.duolingo.app.FixedRetentionChallengeLauncher",
+   "com.duolingo.app.InactiveDarkLauncherLightBulb",
+   "com.duolingo.app.InactiveHorrorLauncher",
+   "com.duolingo.app.InactiveRockLauncher",
+   "com.duolingo.app.InactiveScreamLauncher",
+   "com.duolingo.app.LaunchActivity",
+   "com.duolingo.app.LoginActivity",
+   "com.duolingo.app.PreStreakSaver1Launcher",
+   "com.duolingo.app.PreStreakSaver2Launcher",
+   "com.duolingo.app.PreStreakSaver3Launcher",
+   "com.duolingo.app.PreStreakSaver4Launcher",
+   "com.duolingo.app.PreStreakSaver5Launcher",
+   "com.duolingo.app.PreStreakSaver6Launcher",
+   "com.duolingo.app.PreStreakSaver7Launcher",
+   "com.duolingo.app.PreStreakSaver8Launcher",
+   "com.duolingo.app.PreStreakSaver9Launcher",
+   "com.duolingo.app.SeasonalLauncher1",
+   "com.duolingo.app.SeasonalLauncher2",
+   "com.duolingo.app.SeasonalLauncher3",
+   "com.duolingo.app.SeasonalLauncher4",
+   "com.duolingo.app.SeasonalLauncher5",
+   "com.duolingo.app.SeasonalLauncher8",
+   "com.duolingo.app.StreakFrozenLauncher1",
+   "com.duolingo.app.StreakFrozenLauncher1ExclamationMarks",
+   "com.duolingo.app.StreakFrozenLauncher1Siren",
+   "com.duolingo.app.StreakFrozenLauncher2",
+   "com.duolingo.app.StreakFrozenLauncher2ExclamationMarks",
+   "com.duolingo.app.StreakFrozenLauncher2FrozenFace",
+   "com.duolingo.app.StreakFrozenLauncher2IceCube",
+   "com.duolingo.app.StreakFrozenLauncher2Snowflake",
+   "com.duolingo.app.StreakFrozenLauncher3",
+   "com.duolingo.app.StreakFrozenLauncher3FrozenFace",
+   "com.duolingo.app.StreakFrozenLauncher3Siren",
+   "com.duolingo.app.StreakSaverLauncher",
+   "com.duolingo.app.StreakSaverLauncher2",
+   "com.duolingo.app.StreakSaverLauncher2AlarmClock",
+   "com.duolingo.app.StreakSaverLauncher2EmojiQuestionMark",
+   "com.duolingo.app.StreakSaverLauncher2Siren",
+   "com.duolingo.app.StreakSaverLauncher3",
+   "com.duolingo.app.StreakSaverLauncher3AlarmClock",
+   "com.duolingo.app.StreakSaverLauncher3Eyes",
+   "com.duolingo.app.StreakSaverLauncher3Hourglass",
+   "com.duolingo.app.StreakSaverLauncher3Siren",
+   "com.duolingo.app.StreakSaverLauncher4AlarmClock",
+   "com.duolingo.app.StreakSaverLauncher4EmojiQuestionMark",
+   "com.duolingo.app.StreakSaverLauncher4Hourglass",
+   "com.duolingo.app.StreakSaverLauncher5Interrobang",
+   "com.duolingo.app.StreakSaverLauncher6",
+   "com.duolingo.app.StreakSaverLauncher6ExclamationMarksPrefix",
+   "com.duolingo.app.StreakSaverLauncher7Siren",
+   "com.duolingo.app.StreakSaverLauncherAlarmClock",
+   "com.duolingo.app.StreakSaverLauncherEmojiQuestionMark",
+   "com.duolingo.app.StreakSaverLauncherEyes",
+   "com.duolingo.app.StreakSaverLauncherHourglass",
+   "com.duolingo.app.StreakSaverLauncherInterrobang",
+   "com.duolingo.app.StreakSocietyLauncher",
+   "com.duolingo.app.UnhingedCryLauncher",
+   "com.duolingo.app.UnhingedSickLauncher",
+   "com.duolingo.app.UnhingedStuffLauncher",
+   "com.google.android.archive.ReactivateActivity"
+  ]
+ ],
+ [
+  "YouTube Create",
+  "com.google.android.apps.youtube.producer",
+  "Media & creative",
+  "film",
+  [
+   "com.google.android.apps.youtube.producer.application.MainActivity"
+  ]
+ ],
+ [
+  "Mihon",
+  "app.mihon",
+  "Global",
+  "book",
+  [
+   "eu.kanade.tachiyomi.ui.main.MainActivity"
+  ]
+ ],
+ [
+  "Aniyomi",
+  "xyz.jmir.tachiyomi.mi",
+  "Global",
+  "book",
+  [
+   "eu.kanade.tachiyomi.ui.main.MainActivity"
+  ]
+ ],
+ [
+  "Stremio",
+  "com.stremio.one",
+  "Media & creative",
+  "film",
+  [
+   "com.stremio.MainActivity",
+   "com.stremio.android.MainActivity",
+   "com.stremio.tv.MainActivity"
+  ]
+ ],
+ [
+  "Grayjay",
+  "com.futo.platformplayer.playstore",
+  "Media & creative",
+  "film",
+  [
+   "com.futo.platformplayer.activities.MainActivity"
+  ]
+ ],
+ [
+  "RiMusic",
+  "it.fast4x.rimusic",
+  "Media & creative",
+  "headphones",
+  [
+   "it.fast4x.rimusic.MainActivity",
+   "it.vfsfitvnm.vimusic.MainActivity"
+  ]
+ ],
+ [
+  "ViMusic",
+  "it.vfsfitvnm.vimusic",
+  "Media & creative",
+  "disc",
+  [
+   "it.vfsfitvnm.vimusic.MainActivity"
+  ]
+ ],
+ [
+  "Spotube",
+  "oss.krtirtho.spotube",
+  "Media & creative",
+  "notes",
+  [
+   "com.ryanheise.audioservice.AudioServiceActivity"
+  ]
+ ],
+ [
+  "Opera GX",
+  "com.opera.gx",
+  "Privacy & network",
+  "flame",
+  [
+   "com.opera.gx.MainActivity"
+  ]
+ ],
+ [
+  "Accrescent",
+  "app.accrescent.client",
+  "Privacy & network",
+  "bag",
+  [
+   "app.accrescent.client.ui.MainActivity"
+  ]
+ ],
+ [
+  "Waterfox",
+  "net.waterfox.android.release",
+  "Privacy & network",
+  "globe",
+  [
+   "net.waterfox.android.release.App",
+   "net.waterfox.android.release.AppGradientSunset",
+   "net.waterfox.android.release.AppMomo"
+  ]
+ ],
+ [
+  "Yubico Authenticator",
+  "com.yubico.yubioath",
+  "Privacy & network",
+  "lock",
+  [
+   "com.yubico.authenticator.MainActivity",
+   "com.yubico.yubioath.ui.main.MainActivity"
+  ]
+ ],
+ [
+  "Proton Authenticator",
+  "proton.android.authenticator",
+  "Privacy & network",
+  "lock",
+  [
+   "proton.android.authenticator.app.ui.MainActivity"
+  ]
+ ],
+ [
+  "1Password",
+  "com.agilebits.onepassword",
+  "Privacy & network",
+  "lock",
+  [
+   "com.agilebits.onepassword.activity.LoginActivity"
+  ]
+ ],
+ [
+  "KWGT",
+  "org.kustom.widget",
+  "Global",
+  "home",
+  [
+   "com.duapps.ad.DuAd",
+   "org.kustom.app.OnBoardingActivity",
+   "org.kustom.widget.picker.WidgetPicker"
+  ]
+ ],
+ [
+  "KLWP",
+  "org.kustom.wallpaper",
+  "Global",
+  "home",
+  [
+   "org.kustom.app.OnBoardingActivity",
+   "org.kustom.lib.editor.WpAdvancedEditorActivity",
+   "org.kustom.lib.settings.SettingsActivity",
+   "org.kustom.lib.settings.WpSettingsActivity"
+  ]
+ ],
+ [
+  "Olauncher",
+  "app.olauncher",
+  "Global",
+  "home",
+  [
+   "app.olauncher.MainActivity"
+  ]
+ ],
+ [
+  "Wallpaper Engine",
+  "io.wallpaperengine.weclient",
+  "Media & creative",
+  "galleryart",
+  [
+   "com.google.android.archive.ReactivateActivity",
+   "io.wallpaperengine.weclient.BrowseActivity"
+  ]
+ ],
+ [
+  "K-9 Mail",
+  "com.fsck.k9",
+  "Global",
+  "mail",
+  [
+   "com.fsck.k9.activity.Accounts",
+   "com.fsck.k9.activity.MainActivity",
+   "com.fsck.k9.activity.MessageCompose",
+   "com.fsck.k9.activity.MessageList",
+   "net.thunderbird.app.common.MainActivity"
+  ]
+ ],
+ [
+  "FairEmail",
+  "eu.faircode.email",
+  "Global",
+  "mail",
+  [
+   "eu.faircode.email.ActivityMain"
+  ]
+ ],
+ [
+  "Tubular",
+  "org.polymorphicshade.tubular",
+  "Media & creative",
+  "film",
+  [
+   "org.schabi.newpipe.MainActivity"
+  ]
+ ],
+ [
+  "PipePipe",
+  "InfinityLoop1309.NewPipeEnhanced",
+  "Media & creative",
+  "film",
+  [
+   "org.schabi.newpipe.MainActivity"
+  ]
+ ],
+ [
+  "Super Mario Run",
+  "com.nintendo.zara",
+  "Games",
+  "star",
+  [
+   "com.snslinkage.dena.snslinkageunityplugin.SnsLinkageSafeUnityPlayerNativeActivity",
+   "com.unity3d.player.UnityPlayerActivity"
+  ]
+ ],
+ [
+  "Monument Valley",
+  "com.ustwo.monumentvalley",
+  "Games",
+  "tower",
+  [
+   "com.fiveplay.mod.RMS.Recovery",
+   "com.unity3d.player.UnityPlayerActivity",
+   "com.ustwo.deviceutil.MainActivity"
+  ]
+ ],
+ [
+  "Adobe Capture",
+  "com.adobe.creativeapps.gather",
+  "Professional tools",
+  "lens",
+  [
+   "com.adobe.creativeapps.gather.activity.GatherSplashScreenActivity"
+  ]
+ ],
+ [
+  "Adobe Scan",
+  "com.adobe.scan.android",
+  "Professional tools",
+  "doc",
+  [
+   "com.adobe.scan.android.SplashActivity",
+   "sample.example.dhruv.sample_apk.MainActivity"
+  ]
+ ],
+ [
+  "Fossify File Manager",
+  "org.fossify.filemanager",
+  "Professional tools",
+  "folder",
+  [
+   "org.fossify.filemanager.activities.SplashActivity.Amber",
+   "org.fossify.filemanager.activities.SplashActivity.Blue",
+   "org.fossify.filemanager.activities.SplashActivity.Blue_grey",
+   "org.fossify.filemanager.activities.SplashActivity.Brown",
+   "org.fossify.filemanager.activities.SplashActivity.Cyan",
+   "org.fossify.filemanager.activities.SplashActivity.Deep_orange",
+   "org.fossify.filemanager.activities.SplashActivity.Deep_purple",
+   "org.fossify.filemanager.activities.SplashActivity.Green",
+   "org.fossify.filemanager.activities.SplashActivity.Grey_black",
+   "org.fossify.filemanager.activities.SplashActivity.Indigo",
+   "org.fossify.filemanager.activities.SplashActivity.Light_blue",
+   "org.fossify.filemanager.activities.SplashActivity.Light_green",
+   "org.fossify.filemanager.activities.SplashActivity.Lime",
+   "org.fossify.filemanager.activities.SplashActivity.Orange",
+   "org.fossify.filemanager.activities.SplashActivity.Pink",
+   "org.fossify.filemanager.activities.SplashActivity.Purple",
+   "org.fossify.filemanager.activities.SplashActivity.Red",
+   "org.fossify.filemanager.activities.SplashActivity.Teal",
+   "org.fossify.filemanager.activities.SplashActivity.Yellow"
+  ]
+ ],
+ [
+  "Key Mapper",
+  "io.github.sds100.keymapper",
+  "Professional tools",
+  "key",
+  [
+   "io.github.sds100.keymapper.MainActivity",
+   "io.github.sds100.keymapper.SplashActivity",
+   "io.github.sds100.keymapper.mappings.assistant.DeviceAssistantActivity"
+  ]
+ ],
+ [
+  "FUTO Keyboard",
+  "org.futo.inputmethod.latin.playstore",
+  "Professional tools",
+  "keyboard",
+  [
+   "org.futo.inputmethod.latin.uix.settings.SettingsActivity"
+  ]
+ ],
+ [
+  "Microsoft Planner",
+  "com.microsoft.planner",
+  "Professional tools",
+  "check",
+  [
+   "com.microsoft.planner.login.ConnectActivity"
+  ]
+ ],
+ [
+  "Godot",
+  "org.godotengine.editor.v4",
+  "Developer tools",
+  "cube",
+  [
+   "org.godotengine.editor.GodotEditor",
+   "org.godotengine.editor.GodotProjectManager",
+   "org.godotengine.editor.ProjectManager"
+  ]
+ ],
+ [
+  "Google Cloud",
+  "com.google.android.apps.cloudconsole",
+  "Developer tools",
+  "cloud",
+  [
+   "com.google.android.apps.cloudconsole.MainContainerActivity",
+   "com.google.android.apps.cloudconsole.common.ExternalMainContainerActivity",
+   "com.google.android.apps.cloudconsole.common.MainContainerActivity"
+  ]
+ ],
+ [
+  "Magisk Alpha",
+  "io.github.vvb2060.magisk",
+  "Root tools",
+  "mask",
+  [
+   "com.topjohnwu.magisk.ui.MainActivity"
+  ]
+ ],
+ [
+  "andOTP",
+  "org.shadowice.flocke.andotp",
+  "Privacy & network",
+  "lock",
+  [
+   "org.shadowice.flocke.andotp.Activities.MainActivity"
+  ]
+ ],
+ [
+  "Malwarebytes",
+  "org.malwarebytes.antimalware",
+  "Privacy & network",
+  "shield",
+  [
+   "org.malwarebytes.antimalware.common.activity.PreScreeningActivity",
+   "org.malwarebytes.antimalware.common.activity.SplashActivity",
+   "org.malwarebytes.antimalware.ui.MainActivity",
+   "org.malwarebytes.antimalware.ui.RoutingActivity"
+  ]
+ ],
+ [
+  "Cromite",
+  "org.cromite.cromite",
+  "Privacy & network",
+  "globe",
+  [
+   "com.google.android.apps.chrome.Main"
+  ]
+ ],
+ [
+  "LibreTorrent",
+  "org.proninyaroslav.libretorrent",
+  "Privacy & network",
+  "transfer",
+  [
+   "com.google.android.archive.ReactivateActivity",
+   "lorg.proninyaroslav.ibretorrent.MainActivity",
+   "org.proninyaroslav.libretorrent.MainActivity",
+   "org.proninyaroslav.libretorrent.ui.main.MainActivity"
+  ]
+ ],
+ [
+  "ByeByeDPI",
+  "io.github.romanvht.byedpi",
+  "VPN & proxy",
+  "tunnel",
+  [
+   "io.github.dovecoteescapee.byedpi.activities.MainActivity",
+   "io.github.romanvht.byedpi.activities.MainActivity"
+  ]
+ ],
+ [
+  "BGram",
+  "org.telegram.BifToGram",
+  "Telegram clients",
+  "twochat",
+  [
+   "org.telegram.messenger.DefaultIcon",
+   "org.telegram.messenger.PremiumIcon",
+   "org.telegram.ui.LaunchActivity"
+  ]
+ ],
+ [
+  "Azahar Emulator",
+  "org.azahar_emu.azahar",
+  "Emulators",
+  "handheld",
+  [
+   "org.citra.citra_emu.ui.main.MainActivity"
+  ]
+ ],
+ [
+  "Crazy Taxi Classic",
+  "com.sega.CrazyTaxiplayhaven",
+  "Games",
+  "car",
+  [
+   "com.sega.f2fdownloader.f2fDownloaderActivity"
+  ]
+ ],
+ [
+  "EA SPORTS FC",
+  "com.ea.gp.fifaultimate",
+  "Games",
+  "ball",
+  [
+   "com.ea.gp.fifaultimate.MainActivity"
+  ]
+ ],
+ [
+  "Boom Beach",
+  "com.supercell.boombeach",
+  "Games",
+  "castle",
+  [
+   "com.supercell.boombeach.GameApp"
+  ]
+ ],
+ [
+  "Bejeweled Classic",
+  "com.ea.gp.bej3",
+  "Games",
+  "blocks",
+  [
+   "com.ea.game.bejeweled3.Bejeweled3Activity"
+  ]
+ ],
+ [
+  "Minion Rush",
+  "com.gameloft.android.ANMP.GloftDMHM",
+  "Games",
+  "controller",
+  [
+   "com.gameloft.android.ANMP.GloftDMHM.MainActivity",
+   "com.gameloft.android.ANMP.GloftDMHM.MinionRushUnity"
+  ]
+ ],
+ [
+  "Adobe Photoshop",
+  "com.adobe.photoshop.retail",
+  "Media & creative",
+  "palette",
+  [
+   "com.adobe.photoshop.LoadingActivity"
+  ]
+ ],
+ [
+  "Adobe Premiere Rush",
+  "com.adobe.premiererush.videoeditor",
+  "Media & creative",
+  "film",
+  [
+   "com.adobe.rush.splashscreen.controllers.SplashScreenActivity"
+  ]
+ ],
+ [
+  "Fossify Music Player",
+  "org.fossify.musicplayer",
+  "Media & creative",
+  "notes",
+  [
+   "org.fossify.musicplayer.activities.SplashActivity.Amber",
+   "org.fossify.musicplayer.activities.SplashActivity.Blue",
+   "org.fossify.musicplayer.activities.SplashActivity.Blue_grey",
+   "org.fossify.musicplayer.activities.SplashActivity.Brown",
+   "org.fossify.musicplayer.activities.SplashActivity.Cyan",
+   "org.fossify.musicplayer.activities.SplashActivity.Deep_orange",
+   "org.fossify.musicplayer.activities.SplashActivity.Deep_purple",
+   "org.fossify.musicplayer.activities.SplashActivity.Green",
+   "org.fossify.musicplayer.activities.SplashActivity.Grey_black",
+   "org.fossify.musicplayer.activities.SplashActivity.Indigo",
+   "org.fossify.musicplayer.activities.SplashActivity.Light_blue",
+   "org.fossify.musicplayer.activities.SplashActivity.Light_green",
+   "org.fossify.musicplayer.activities.SplashActivity.Lime",
+   "org.fossify.musicplayer.activities.SplashActivity.Orange",
+   "org.fossify.musicplayer.activities.SplashActivity.Pink",
+   "org.fossify.musicplayer.activities.SplashActivity.Purple",
+   "org.fossify.musicplayer.activities.SplashActivity.Red",
+   "org.fossify.musicplayer.activities.SplashActivity.Teal",
+   "org.fossify.musicplayer.activities.SplashActivity.Yellow"
+  ]
+ ],
+ [
+  "Fossify Gallery",
+  "org.fossify.gallery",
+  "Media & creative",
+  "galleryart",
+  [
+   "org.fossify.gallery.activities.MainActivity",
+   "org.fossify.gallery.activities.SplashActivity.Amber",
+   "org.fossify.gallery.activities.SplashActivity.Blue",
+   "org.fossify.gallery.activities.SplashActivity.Blue_grey",
+   "org.fossify.gallery.activities.SplashActivity.Brown",
+   "org.fossify.gallery.activities.SplashActivity.Cyan",
+   "org.fossify.gallery.activities.SplashActivity.Deep_orange",
+   "org.fossify.gallery.activities.SplashActivity.Deep_purple",
+   "org.fossify.gallery.activities.SplashActivity.Green",
+   "org.fossify.gallery.activities.SplashActivity.Grey_black",
+   "org.fossify.gallery.activities.SplashActivity.Indigo",
+   "org.fossify.gallery.activities.SplashActivity.Light_blue",
+   "org.fossify.gallery.activities.SplashActivity.Light_green",
+   "org.fossify.gallery.activities.SplashActivity.Lime",
+   "org.fossify.gallery.activities.SplashActivity.Orange",
+   "org.fossify.gallery.activities.SplashActivity.Pink",
+   "org.fossify.gallery.activities.SplashActivity.Purple",
+   "org.fossify.gallery.activities.SplashActivity.Red",
+   "org.fossify.gallery.activities.SplashActivity.Teal",
+   "org.fossify.gallery.activities.SplashActivity.Yellow"
+  ]
+ ],
+ [
+  "Briar",
+  "org.briarproject.briar.android",
+  "Global",
+  "twochat",
+  [
+   "org.briarproject.briar.android.splash.SplashScreenActivity"
+  ]
+ ],
+ [
+  "Khan Academy",
+  "org.khanacademy.android",
+  "Global",
+  "book",
+  [
+   "icon.black",
+   "icon.darker",
+   "icon.rainbow",
+   "org.khanacademy.android.ui.library.MainActivity"
+  ]
+ ],
+ [
+  "Google Street View",
+  "com.google.android.street",
+  "Global",
+  "globe",
+  [
+   "com.google.android.apps.dragonfly.activities.main.LauncherActivity",
+   "com.google.android.apps.dragonfly.activities.main.MainActivity",
+   "com.google.android.libraries.streetview.main.StreetViewActivity",
+   "com.google.android.street.Street"
+  ]
+ ],
+ [
+  "Fossify Camera",
+  "org.fossify.camera",
+  "Professional tools",
+  "camera",
+  [
+   "org.fossify.camera.activities.SplashActivity.Amber",
+   "org.fossify.camera.activities.SplashActivity.Blue",
+   "org.fossify.camera.activities.SplashActivity.Blue_grey",
+   "org.fossify.camera.activities.SplashActivity.Brown",
+   "org.fossify.camera.activities.SplashActivity.Cyan",
+   "org.fossify.camera.activities.SplashActivity.Deep_orange",
+   "org.fossify.camera.activities.SplashActivity.Deep_purple",
+   "org.fossify.camera.activities.SplashActivity.Green",
+   "org.fossify.camera.activities.SplashActivity.Grey_black",
+   "org.fossify.camera.activities.SplashActivity.Indigo",
+   "org.fossify.camera.activities.SplashActivity.Light_blue",
+   "org.fossify.camera.activities.SplashActivity.Light_green",
+   "org.fossify.camera.activities.SplashActivity.Lime",
+   "org.fossify.camera.activities.SplashActivity.Orange",
+   "org.fossify.camera.activities.SplashActivity.Pink",
+   "org.fossify.camera.activities.SplashActivity.Purple",
+   "org.fossify.camera.activities.SplashActivity.Red",
+   "org.fossify.camera.activities.SplashActivity.Teal",
+   "org.fossify.camera.activities.SplashActivity.Yellow"
+  ]
+ ],
+ [
+  "Simple File Manager Pro",
+  "com.simplemobiletools.filemanager.pro",
+  "Professional tools",
+  "folder",
+  [
+   "com.simplemobiletools.filemanager.pro.activities.SplashActivity.Amber",
+   "com.simplemobiletools.filemanager.pro.activities.SplashActivity.Blue",
+   "com.simplemobiletools.filemanager.pro.activities.SplashActivity.Blue_grey",
+   "com.simplemobiletools.filemanager.pro.activities.SplashActivity.Brown",
+   "com.simplemobiletools.filemanager.pro.activities.SplashActivity.Cyan",
+   "com.simplemobiletools.filemanager.pro.activities.SplashActivity.Deep_orange",
+   "com.simplemobiletools.filemanager.pro.activities.SplashActivity.Deep_purple",
+   "com.simplemobiletools.filemanager.pro.activities.SplashActivity.Green",
+   "com.simplemobiletools.filemanager.pro.activities.SplashActivity.Grey_black",
+   "com.simplemobiletools.filemanager.pro.activities.SplashActivity.Indigo",
+   "com.simplemobiletools.filemanager.pro.activities.SplashActivity.Light_blue",
+   "com.simplemobiletools.filemanager.pro.activities.SplashActivity.Light_green",
+   "com.simplemobiletools.filemanager.pro.activities.SplashActivity.Lime",
+   "com.simplemobiletools.filemanager.pro.activities.SplashActivity.Orange",
+   "com.simplemobiletools.filemanager.pro.activities.SplashActivity.Pink",
+   "com.simplemobiletools.filemanager.pro.activities.SplashActivity.Purple",
+   "com.simplemobiletools.filemanager.pro.activities.SplashActivity.Red",
+   "com.simplemobiletools.filemanager.pro.activities.SplashActivity.Teal",
+   "com.simplemobiletools.filemanager.pro.activities.SplashActivity.Yellow"
+  ]
+ ],
+ [
+  "Google Admin",
+  "com.google.android.apps.enterprise.cpanel",
+  "Professional tools",
+  "gear",
+  [
+   "com.google.android.apps.enterprise.cpanel.activities.EntryPointActivity",
+   "com.google.android.apps.workspace.admin.AdminActivity"
+  ]
+ ],
+ [
+  "Fossify Keyboard",
+  "org.fossify.keyboard",
+  "Professional tools",
+  "keyboard",
+  [
+   "org.fossify.keyboard.activities.SplashActivity.Amber",
+   "org.fossify.keyboard.activities.SplashActivity.Blue",
+   "org.fossify.keyboard.activities.SplashActivity.Blue_grey",
+   "org.fossify.keyboard.activities.SplashActivity.Brown",
+   "org.fossify.keyboard.activities.SplashActivity.Cyan",
+   "org.fossify.keyboard.activities.SplashActivity.Deep_orange",
+   "org.fossify.keyboard.activities.SplashActivity.Deep_purple",
+   "org.fossify.keyboard.activities.SplashActivity.Green",
+   "org.fossify.keyboard.activities.SplashActivity.Grey_black",
+   "org.fossify.keyboard.activities.SplashActivity.Indigo",
+   "org.fossify.keyboard.activities.SplashActivity.Light_blue",
+   "org.fossify.keyboard.activities.SplashActivity.Light_green",
+   "org.fossify.keyboard.activities.SplashActivity.Lime",
+   "org.fossify.keyboard.activities.SplashActivity.Orange",
+   "org.fossify.keyboard.activities.SplashActivity.Pink",
+   "org.fossify.keyboard.activities.SplashActivity.Purple",
+   "org.fossify.keyboard.activities.SplashActivity.Red",
+   "org.fossify.keyboard.activities.SplashActivity.Teal",
+   "org.fossify.keyboard.activities.SplashActivity.Yellow"
+  ]
+ ],
+ [
+  "Microsoft To Do",
+  "com.microsoft.todos",
+  "Professional tools",
+  "check",
+  [
+   "com.microsoft.todos.ui.LaunchActivity",
+   "com.microsoft.todoss"
+  ]
+ ],
+ [
+  "Battery Tool",
+  "io.github.domi04151309.batterytool",
+  "Professional tools",
+  "chip",
+  [
+   "io.github.domi04151309.batterytool.activities.SplashActivity"
+  ]
+ ],
+ [
+  "GitNex",
+  "org.mian.gitnex",
+  "Developer tools",
+  "code",
+  [
+   "org.mian.gitnex.activities.MainActivity"
+  ]
+ ],
+ [
+  "Microsoft Azure",
+  "com.microsoft.azure",
+  "Developer tools",
+  "cloud",
+  [
+   "crc6431cd41aa6ada328a.SplashScreenActivity"
+  ]
+ ],
+ [
+  "Magisk Delta",
+  "io.github.huskydg.magisk",
+  "Root tools",
+  "mask",
+  [
+   "com.topjohnwu.magisk.ui.MainActivity"
+  ]
+ ],
+ [
+  "FreeOTP Authenticator",
+  "org.fedorahosted.freeotp",
+  "Privacy & network",
+  "lock",
+  [
+   "org.fedorahosted.freeotp.MainActivity",
+   "org.fedorahosted.freeotp.PasswordActivity"
+  ]
+ ],
+ [
+  "Hypatia",
+  "us.spotco.malwarescanner",
+  "Privacy & network",
+  "shield",
+  [
+   "us.spotco.malwarescanner.MainActivity"
+  ]
+ ],
+ [
+  "Bromite",
+  "org.bromite.bromite",
+  "Privacy & network",
+  "globe",
+  [
+   "com.google.android.apps.chrome.Main",
+   "org.chromium.chrome.browser.ChromeTabbedActivity"
+  ]
+ ],
+ [
+  "OnionShare",
+  "org.onionshare.android.fdroid",
+  "Privacy & network",
+  "onion",
+  [
+   "org.onionshare.android.ui.MainActivity"
+  ]
+ ],
+ [
+  "ByeDPI",
+  "io.github.dovecoteescapee.byedpi",
+  "VPN & proxy",
+  "tunnel",
+  [
+   "io.github.dovecoteescapee.byedpi.activities.Main",
+   "io.github.dovecoteescapee.byedpi.activities.MainActivity"
+  ]
+ ],
+ [
+  "Catogram",
+  "org.nift4.catox",
+  "Telegram clients",
+  "twochat",
+  [
+   "org.telegram.messenger.CG_Icon_Old",
+   "org.telegram.messenger.CX_Black_Reg",
+   "org.telegram.messenger.CX_Blue_Reg",
+   "org.telegram.messenger.CX_Monet"
+  ]
+ ],
+ [
+  "Kenji-NX",
+  "org.kenjinx.android",
+  "Emulators",
+  "handheld",
+  [
+   "org.kenjinx.android.MainActivity"
+  ]
+ ],
+ [
+  "Real Racing 3",
+  "com.ea.games.r3_row",
+  "Games",
+  "car",
+  [
+   "com.byfen.archiver.MainActivity",
+   "com.firemint.realracing.UnpackAssetsActivity",
+   "com.fiveplay.mod.RMS.Recovery"
+  ]
+ ],
+ [
+  "Hay Day",
+  "com.supercell.hayday",
+  "Games",
+  "leaf",
+  [
+   "com.supercell.hayday.GameApp"
+  ]
+ ],
+ [
+  "2048 (Privacy Friendly)",
+  "org.secuso.privacyfriendly2048",
+  "Games",
+  "blocks",
+  [
+   "org.secuso.privacyfriendly2048.activities.SplashActivity"
+  ]
+ ],
+ [
+  "Sonic Dash",
+  "com.sega.sonicdash",
+  "Games",
+  "bolt",
+  [
+   "com.hardlightstudio.dev.sonicdash.downloader.StartupActivity",
+   "com.hardlightstudio.dev.sonicdash.plugin.DashActivity",
+   "com.sega.gamelib.ActivityGame"
+  ]
+ ],
+ [
+  "Standoff 2",
+  "com.axlebolt.standoff2",
+  "Games",
+  "target",
+  [
+   "com.google.firebase.MessagingUnityPlayerActivity"
+  ]
+ ],
+ [
+  "Adobe Express",
+  "com.adobe.spark.post",
+  "Media & creative",
+  "pencil",
+  [
+   "com.adobe.express.app.view.RoutingActivity",
+   "com.adobe.spark.view.main.SplashActivity"
+  ]
+ ],
+ [
+  "Open Video Editor",
+  "io.github.devhyper.openvideoeditor",
+  "Media & creative",
+  "film",
+  [
+   "io.github.devhyper.openvideoeditor.main.MainActivity"
+  ]
+ ],
+ [
+  "Gramophone",
+  "org.akanework.gramophone",
+  "Media & creative",
+  "headphones",
+  [
+   "org.akanework.gramophone.MainActivity",
+   "org.akanework.gramophone.ui.MainActivity"
+  ]
+ ],
+ [
+  "Simple Gallery Pro",
+  "com.simplemobiletools.gallery.pro",
+  "Media & creative",
+  "galleryart",
+  [
+   ".activities.SplashActivity.Orange",
+   "com.simplemobiletools.gallery.pro.activities.SplashActivity.Amber",
+   "com.simplemobiletools.gallery.pro.activities.SplashActivity.Blue",
+   "com.simplemobiletools.gallery.pro.activities.SplashActivity.Blue_grey",
+   "com.simplemobiletools.gallery.pro.activities.SplashActivity.Brown",
+   "com.simplemobiletools.gallery.pro.activities.SplashActivity.Cyan",
+   "com.simplemobiletools.gallery.pro.activities.SplashActivity.Deep_orange",
+   "com.simplemobiletools.gallery.pro.activities.SplashActivity.Deep_purple",
+   "com.simplemobiletools.gallery.pro.activities.SplashActivity.Green",
+   "com.simplemobiletools.gallery.pro.activities.SplashActivity.Grey_black",
+   "com.simplemobiletools.gallery.pro.activities.SplashActivity.Indigo",
+   "com.simplemobiletools.gallery.pro.activities.SplashActivity.Light_blue",
+   "com.simplemobiletools.gallery.pro.activities.SplashActivity.Light_green",
+   "com.simplemobiletools.gallery.pro.activities.SplashActivity.Lime",
+   "com.simplemobiletools.gallery.pro.activities.SplashActivity.Orange",
+   "com.simplemobiletools.gallery.pro.activities.SplashActivity.Pink",
+   "com.simplemobiletools.gallery.pro.activities.SplashActivity.Primary",
+   "com.simplemobiletools.gallery.pro.activities.SplashActivity.Purple",
+   "com.simplemobiletools.gallery.pro.activities.SplashActivity.Red",
+   "com.simplemobiletools.gallery.pro.activities.SplashActivity.Teal",
+   "com.simplemobiletools.gallery.pro.activities.SplashActivity.Yellow"
+  ]
+ ],
+ [
+  "Mastodon",
+  "org.joinmastodon.android",
+  "Global",
+  "twochat",
+  [
+   "org.joinmastodon.android.MainActivity"
+  ]
+ ],
+ [
+  "Kiwix",
+  "org.kiwix.kiwixmobile",
+  "Global",
+  "globe",
+  [
+   "org.kiwix.kiwixmobile.main.KiwixMainActivity"
+  ]
+ ],
+ [
+  "Google Maps Go",
+  "com.google.android.apps.mapslite",
+  "Global",
+  "pin",
+  [
+   "com.google.androidbrowserhelper.trusted.LauncherActivity",
+   "com.google.maps.lite.twa.MapsLiteTwaLauncherActivity",
+   "org.chromium.webapk.shell_apk.MainActivity"
+  ]
+ ],
+ [
+  "Files Shortcut",
+  "org.aospstudio.files",
+  "Professional tools",
+  "folder",
+  [
+   "com.aospstudio.shortcuts.MainActivity",
+   "org.aospstudio.files.FileManager"
+  ]
+ ],
+ [
+  "Fcitx5 for Android",
+  "org.fcitx.fcitx5.android",
+  "Professional tools",
+  "keyboard",
+  [
+   "org.fcitx.fcitx5.android.ui.main.MainActivity"
+  ]
+ ],
+ [
+  "Loop Habit Tracker",
+  "org.isoron.uhabits",
+  "Professional tools",
+  "check",
+  [
+   "org.isoron.uhabits.MainActivity"
+  ]
+ ],
+ [
+  "Cpu Float",
+  "com.waterdaaan.cpufloat",
+  "Professional tools",
+  "chip",
+  [
+   "com.waterdaaan.cpufloat.MainActivity"
+  ]
+ ],
+ [
+  "GitTouch",
+  "io.github.pd4d10.gittouch",
+  "Developer tools",
+  "code",
+  [
+   "io.github.pd4d10.gittouch.MainActivity"
+  ]
+ ],
+ [
+  "LSPatch",
+  "org.lsposed.lspatch",
+  "Root tools",
+  "layers",
+  [
+   "org.lsposed.lspatch.ui.activity.MainActivity"
+  ]
+ ],
+ [
+  "FreeOTP+",
+  "org.liberty.android.freeotpplus",
+  "Privacy & network",
+  "lock",
+  [
+   "org.fedorahosted.freeotp.ui.MainActivity"
+  ]
+ ],
+ [
+  "Exodus Privacy",
+  "org.eu.exodus_privacy.exodusprivacy",
+  "Privacy & network",
+  "finger",
+  [
+   "org.eu.exodus_privacy.exodusprivacy.MainActivity"
+  ]
+ ],
+ [
+  "Chromium",
+  "org.chromium.chrome.stable",
+  "Privacy & network",
+  "globe",
+  [
+   "com.google.android.apps.chrome.Main"
+  ]
+ ],
+ [
+  "i2pd",
+  "org.purplei2p.i2pd",
+  "VPN & proxy",
+  "tunnel",
+  [
+   "org.purplei2p.i2pd.I2PDPermsAskerActivity"
+  ]
+ ],
+ [
+  "Fork Client",
+  "org.forkclient.messenger.beta",
+  "Telegram clients",
+  "twochat",
+  [
+   "org.telegram.messenger.AquaIcon",
+   "org.telegram.messenger.CloudIcon",
+   "org.telegram.messenger.DarkIcon",
+   "org.telegram.messenger.DefaultIcon",
+   "org.telegram.messenger.MaterialIcon",
+   "org.telegram.messenger.MerioIcon",
+   "org.telegram.messenger.MusheenIcon",
+   "org.telegram.messenger.NeonIcon",
+   "org.telegram.messenger.NoxIcon",
+   "org.telegram.messenger.OldSchoolIcon",
+   "org.telegram.messenger.PremiumIcon",
+   "org.telegram.messenger.RainbowIcon",
+   "org.telegram.messenger.SpaceIcon",
+   "org.telegram.messenger.TurboIcon",
+   "org.telegram.messenger.VintageIcon",
+   "org.telegram.ui.LaunchActivity"
+  ]
+ ],
+ [
+  "EasyRPG Player",
+  "org.easyrpg.player",
+  "Emulators",
+  "handheld",
+  [
+   "org.easyrpg.player.InitActivity",
+   "org.easyrpg.player.MainActivity"
+  ]
+ ],
+ [
+  "Need for Speed No Limits",
+  "com.ea.game.nfs14_row",
+  "Games",
+  "speed",
+  [
+   "com.ea.game.nfs14_row.NFSActivity"
+  ]
+ ],
+ [
+  "8 Ball Pool",
+  "com.miniclip.eightballpool",
+  "Games",
+  "ball",
+  [
+   "com.miniclip.eightballpool.EightBallPoolActivity",
+   "zf235d911.x76eca624.k16362b0b.k7549afdc"
+  ]
+ ],
+ [
+  "Fallout Shelter",
+  "com.bethsoft.falloutshelter",
+  "Games",
+  "castle",
+  [
+   "com.bhvr.MainActivity",
+   "com.bhvr.Prime31MainActivityWithMemoryWarning"
+  ]
+ ],
+ [
+  "Blockinger",
+  "org.blockinger.game",
+  "Games",
+  "blocks",
+  [
+   "org.blockinger.game.activities.MainActivity"
+  ]
+ ],
+ [
+  "Sonic Forces",
+  "com.sega.sprint",
+  "Games",
+  "speed",
+  [
+   "com.sega.gamelib.ActivityGame"
+  ]
+ ],
+ [
+  "World of Tanks Blitz",
+  "net.wargaming.wot.blitz",
+  "Games",
+  "target",
+  [
+   "com.dava.engine.DavaActivity"
+  ]
+ ],
+ [
+  "Microsoft Designer",
+  "com.microsoft.designer",
+  "Media & creative",
+  "brush",
+  [
+   "com.microsoft.designer.app.home.view.launch.DesignerLoginActivity"
+  ]
+ ],
+ [
+  "NOVA Video Player",
+  "org.courville.nova",
+  "Media & creative",
+  "film",
+  [
+   "org.courville.nova.browser.BrowserActivityVideo"
+  ]
+ ],
+ [
+  "ListenBrainz",
+  "org.listenbrainz.android",
+  "Media & creative",
+  "headphones",
+  [
+   "org.listenbrainz.android.ui.screens.main.MainActivity"
+  ]
+ ],
+ [
+  "Megalodon",
+  "org.joinmastodon.android.sk",
+  "Global",
+  "twochat",
+  [
+   "org.joinmastodon.android.MainActivity"
+  ]
+ ],
+ [
+  "KOReader",
+  "org.koreader.launcher",
+  "Global",
+  "book",
+  [
+   "org.koreader.launcher.MainActivity"
+  ]
+ ],
+ [
+  "LibreOffice Viewer",
+  "org.documentfoundation.libreoffice",
+  "Professional tools",
+  "doc",
+  [
+   "org.libreoffice.ui.LibreOfficeUIActivity"
+  ]
+ ],
+ [
+  "DiskUsage",
+  "com.google.android.diskusage",
+  "Professional tools",
+  "folder",
+  [
+   "com.google.android.diskusage.SelectActivity",
+   "com.google.android.diskusage.ui.SelectActivity"
+  ]
+ ],
+ [
+  "Android Auto",
+  "com.google.android.projection.gearhead",
+  "Professional tools",
+  "gear",
+  [
+   "com.google.android.gearhead.vanagon.VnLaunchPadActivity",
+   "com.google.android.projection.gearhead.companion.AndroidAutoActivity",
+   "com.google.android.projection.gearhead.companion.SplashScreenActivity"
+  ]
+ ],
+ [
+  "OpenBoard",
+  "org.dslul.openboard.inputmethod.latin",
+  "Professional tools",
+  "keyboard",
+  [
+   "org.dslul.openboard.inputmethod.latin.setup.SetupActivity"
+  ]
+ ],
+ [
+  "Microsoft Loop",
+  "com.microsoft.loop",
+  "Professional tools",
+  "check",
+  [
+   "com.microsoft.loop.ui.activities.MainActivity"
+  ]
+ ],
+ [
+  "Inware",
+  "com.evo.inware",
+  "Professional tools",
+  "chip",
+  [
+   "com.evo.inware.MainActivity",
+   "com.evo.inware.ui.activities.SplashActivity",
+   "com.evo.inware.ui.activities.SweetHomeActivity"
+  ]
+ ],
+ [
+  "Emacs",
+  "org.gnu.emacs",
+  "Developer tools",
+  "code",
+  [
+   "org.gnu.emacs.EmacsActivity"
+  ]
+ ],
+ [
+  "Power Apps",
+  "com.microsoft.msapps",
+  "Developer tools",
+  "cloud",
+  [
+   "com.microsoft.msapps.SplashActivity"
+  ]
+ ],
+ [
+  "NPatch",
+  "org.lsposed.npatch",
+  "Root tools",
+  "terminal",
+  [
+   "org.lsposed.lspatch.ui.activity.MainActivity",
+   "org.lsposed.npatch.ui.activity.MainActivity"
+  ]
+ ],
+ [
+  "Cryptomator",
+  "org.cryptomator",
+  "Privacy & network",
+  "lock",
+  [
+   "org.cryptomator.presentation.ui.activity.SplashActivity",
+   "org.cryptomator.presentation.ui.activity.VaultListActivity"
+  ]
+ ],
+ [
+  "Clipboard Cleaner",
+  "io.github.deweyreed.clipboardcleaner",
+  "Privacy & network",
+  "doc",
+  [
+   "io.github.deweyreed.clipboardcleaner.MainActivity"
+  ]
+ ],
+ [
+  "Fennec",
+  "org.mozilla.fennec_fdroid",
+  "Privacy & network",
+  "cat",
+  [
+   "org.mozilla.fennec_fdroid.App",
+   "org.mozilla.fennec_fdroid.AppCool",
+   "org.mozilla.fennec_fdroid.AppFlaming",
+   "org.mozilla.fennec_fdroid.AppGradientBlueHour",
+   "org.mozilla.fennec_fdroid.AppGradientGoldenHour",
+   "org.mozilla.fennec_fdroid.AppGradientMidnight",
+   "org.mozilla.fennec_fdroid.AppGradientNorthernLights",
+   "org.mozilla.fennec_fdroid.AppGradientSunrise",
+   "org.mozilla.fennec_fdroid.AppGradientSunset",
+   "org.mozilla.fennec_fdroid.AppGradientTwilight",
+   "org.mozilla.fennec_fdroid.AppMinimal",
+   "org.mozilla.fennec_fdroid.AppPixelated",
+   "org.mozilla.fennec_fdroid.AppPride",
+   "org.mozilla.fennec_fdroid.AppRetro2004",
+   "org.mozilla.fennec_fdroid.AppSolidBlue",
+   "org.mozilla.fennec_fdroid.AppSolidDark",
+   "org.mozilla.fennec_fdroid.AppSolidGreen",
+   "org.mozilla.fennec_fdroid.AppSolidLight",
+   "org.mozilla.fennec_fdroid.AppSolidPurple",
+   "org.mozilla.fennec_fdroid.AppSolidPurpleDark",
+   "org.mozilla.fennec_fdroid.AppSolidRed"
+  ]
+ ],
+ [
+  "Free Download Manager",
+  "org.freedownloadmanager.fdm",
+  "Privacy & network",
+  "transfer",
+  [
+   "org.freedownloadmanager.fdm.MyActivity"
+  ]
+ ],
+ [
+  "PowerTunnel",
+  "io.github.krlvm.powertunnel.android",
+  "VPN & proxy",
+  "tunnel",
+  [
+   "io.github.krlvm.powertunnel.android.activities.MainActivity",
+   "io.github.krlvm.powertunnel.android.activities.SplashActivity"
+  ]
+ ],
+ [
+  "larpgram",
+  "org.larpgram.cc",
+  "Telegram clients",
+  "twochat",
+  [
+   "org.telegram.messenger.DefaultIcon"
+  ]
+ ],
+ [
+  "CarX Street",
+  "com.carxtech.sr",
+  "Games",
+  "car",
+  [
+   "com.unity3d.player.CarXStreetPlayerActivity",
+   "com.unity3d.player.UnityPlayerActivity"
+  ]
+ ],
+ [
+  "Bloons TD 6",
+  "com.ninjakiwi.bloonstd6",
+  "Games",
+  "target",
+  [
+   "com.fiveplay.mod.RMS.Recovery",
+   "com.google.android.archive.ReactivateActivity",
+   "com.unity3d.player.UnityPlayerActivity"
+  ]
+ ],
+ [
+  "Open Sudoku",
+  "org.moire.opensudoku",
+  "Games",
+  "grid",
+  [
+   "org.moire.opensudoku.gui.TitleScreenActivity",
+   "org.moire.opensudoku.gui.screen.title.TitleScreenActivity"
+  ]
+ ],
+ [
+  "Sonic CD",
+  "com.sega.soniccd.classic",
+  "Games",
+  "disc",
+  [
+   "com.sega.sonicCD.SonicCDActivity"
+  ]
+ ],
+ [
+  "Minecraft Trial",
+  "com.mojang.minecrafttrialpe",
+  "Games",
+  "cube",
+  [
+   "com.mojang.minecraftpe.MainActivity"
+  ]
+ ],
+ [
+  "Fossify Paint",
+  "org.fossify.paint",
+  "Media & creative",
+  "brush",
+  [
+   "org.fossify.paint.activities.SplashActivity.Blue",
+   "org.fossify.paint.activities.SplashActivity.Blue_grey",
+   "org.fossify.paint.activities.SplashActivity.Cyan",
+   "org.fossify.paint.activities.SplashActivity.Green",
+   "org.fossify.paint.activities.SplashActivity.Grey_black",
+   "org.fossify.paint.activities.SplashActivity.Pink"
+  ]
+ ],
+ [
+  "Jellyfin",
+  "org.jellyfin.mobile",
+  "Media & creative",
+  "gem",
+  [
+   "org.jellyfin.mobile.MainActivity",
+   "org.jellyfin.mobile.WebappActivity"
+  ]
+ ],
+ [
+  "Auxio",
+  "org.oxycblt.auxio",
+  "Media & creative",
+  "headphones",
+  [
+   "org.oxycblt.auxio.MainActivity"
+  ]
+ ],
+ [
+  "Google Gallery",
+  "com.google.android.apps.photosgo",
+  "Media & creative",
+  "galleryart",
+  [
+   "com.google.android.apps.photosgo.home.HomeActivity"
+  ]
+ ],
+ [
+  "Moshidon",
+  "org.joinmastodon.android.moshinda",
+  "Global",
+  "thread",
+  [
+   "org.joinmastodon.android.MainActivity"
+  ]
+ ],
+ [
+  "Kotatsu",
+  "org.koitharu.kotatsu",
+  "Global",
+  "book",
+  [
+   "org.koitharu.kotatsu.main.ui.MainActivity"
+  ]
+ ],
+ [
+  "File Manager Plus",
+  "com.alphainventor.filemanager",
+  "Professional tools",
+  "folder",
+  [
+   "com.alphainventor.filemanager.activity.MainActivity"
+  ]
+ ],
+ [
+  "microG Settings",
+  "app.revanced.android.gms",
+  "Professional tools",
+  "gear",
+  [
+   "org.microg.gms.ui.MainSettingsActivity",
+   "org.microg.gms.ui.SettingsActivity",
+   "org.microg.gms.ui.SettingsActivityLauncher"
+  ]
+ ],
+ [
+  "Simple Keyboard",
+  "com.simplemobiletools.keyboard",
+  "Professional tools",
+  "keyboard",
+  [
+   "com.simplemobiletools.keyboard.activities.SplashActivity.Amber",
+   "com.simplemobiletools.keyboard.activities.SplashActivity.Blue",
+   "com.simplemobiletools.keyboard.activities.SplashActivity.Blue_grey",
+   "com.simplemobiletools.keyboard.activities.SplashActivity.Brown",
+   "com.simplemobiletools.keyboard.activities.SplashActivity.Cyan",
+   "com.simplemobiletools.keyboard.activities.SplashActivity.Deep_orange",
+   "com.simplemobiletools.keyboard.activities.SplashActivity.Deep_purple",
+   "com.simplemobiletools.keyboard.activities.SplashActivity.Green",
+   "com.simplemobiletools.keyboard.activities.SplashActivity.Grey_black",
+   "com.simplemobiletools.keyboard.activities.SplashActivity.Indigo",
+   "com.simplemobiletools.keyboard.activities.SplashActivity.Light_blue",
+   "com.simplemobiletools.keyboard.activities.SplashActivity.Light_green",
+   "com.simplemobiletools.keyboard.activities.SplashActivity.Lime",
+   "com.simplemobiletools.keyboard.activities.SplashActivity.Orange",
+   "com.simplemobiletools.keyboard.activities.SplashActivity.Pink",
+   "com.simplemobiletools.keyboard.activities.SplashActivity.Purple",
+   "com.simplemobiletools.keyboard.activities.SplashActivity.Red",
+   "com.simplemobiletools.keyboard.activities.SplashActivity.Teal",
+   "com.simplemobiletools.keyboard.activities.SplashActivity.Yellow",
+   "com.zipoapps.premiumhelper.ui.splash.PHSplashActivity.Orange"
+  ]
+ ],
+ [
+  "Quillpad",
+  "io.github.quillpad",
+  "Professional tools",
+  "check",
+  [
+   "org.qosp.notes.ui.MainActivity",
+   "org.qosp.notes.ui.launcher.LauncherActivity"
+  ]
+ ],
+ [
+  "3DMark",
+  "com.futuremark.dmandroid.application",
+  "Professional tools",
+  "chip",
+  [
+   "com.futuremark.dmandroid.application.activity.MainActivity",
+   "com.futuremark.flamenco.ui.splash.SplashPageActivity"
+  ]
+ ],
+ [
+  "freeCodeCamp",
+  "org.freecodecamp",
+  "Developer tools",
+  "code",
+  [
+   "com.ryanheise.audioservice.AudioServiceActivity"
+  ]
+ ],
+ [
+  "Power Automate",
+  "com.microsoft.flow",
+  "Developer tools",
+  "cloud",
+  [
+   "com.microsoft.flow.MainActivity"
+  ]
+ ],
+ [
+  "ONPatch",
+  "org.lsposed.onpatch",
+  "Root tools",
+  "terminal",
+  [
+   "org.lsposed.lspatch.ui.activity.YSStartActivity"
+  ]
+ ],
+ [
+  "OpenKeychain",
+  "org.sufficientlysecure.keychain",
+  "Privacy & network",
+  "lock",
+  [
+   "org.sufficientlysecure.keychain.ui.KeyListActivity",
+   "org.sufficientlysecure.keychain.ui.MainActivity"
+  ]
+ ],
+ [
+  "Datura Firewall",
+  "org.calyxos.datura",
+  "Privacy & network",
+  "shield",
+  [
+   "org.calyxos.datura.MainActivity",
+   "org.calyxos.datura.main.MainActivity"
+  ]
+ ],
+ [
+  "Firefox Beta",
+  "org.mozilla.firefox_beta",
+  "Privacy & network",
+  "flame",
+  [
+   "org.mozilla.firefox_beta.App",
+   "org.mozilla.firefox_beta.AppCool",
+   "org.mozilla.firefox_beta.AppFlaming",
+   "org.mozilla.firefox_beta.AppGradientBlueHour",
+   "org.mozilla.firefox_beta.AppGradientGoldenHour",
+   "org.mozilla.firefox_beta.AppGradientMidnight",
+   "org.mozilla.firefox_beta.AppGradientNorthernLights",
+   "org.mozilla.firefox_beta.AppGradientSunrise",
+   "org.mozilla.firefox_beta.AppGradientSunset",
+   "org.mozilla.firefox_beta.AppGradientTwilight",
+   "org.mozilla.firefox_beta.AppMinimal",
+   "org.mozilla.firefox_beta.AppPixelated",
+   "org.mozilla.firefox_beta.AppPride",
+   "org.mozilla.firefox_beta.AppRetro2004",
+   "org.mozilla.firefox_beta.AppSolidBlue",
+   "org.mozilla.firefox_beta.AppSolidDark",
+   "org.mozilla.firefox_beta.AppSolidGreen",
+   "org.mozilla.firefox_beta.AppSolidLight",
+   "org.mozilla.firefox_beta.AppSolidPurple",
+   "org.mozilla.firefox_beta.AppSolidPurpleDark",
+   "org.mozilla.firefox_beta.AppSolidRed",
+   "org.mozilla.gecko.BrowserApp",
+   "org.mozilla.search.SearchActivity"
+  ]
+ ],
+ [
+  "Hill Climb Racing",
+  "com.fingersoft.hillclimb",
+  "Games",
+  "speed",
+  [
+   "com.fingersoft.game.MainActivity",
+   "com.spl.com.fingersoft.hillclimb.start"
+  ]
+ ],
+ [
+  "Dream League Soccer",
+  "com.firsttouchgames.dls7",
+  "Games",
+  "ball",
+  [
+   "com.firsttouchgames.dls7.MainActivity",
+   "com.google.android.archive.ReactivateActivity"
+  ]
+ ],
+ [
+  "The Battle Cats",
+  "jp.co.ponos.battlecatsen",
+  "Games",
+  "cat",
+  [
+   "com.releasedata.ReleaseDataActivity.SplashActivityKing",
+   "jp.co.ponos.battlecats.MyActivity",
+   "jp.co.ponos.battlecatsen.MyActivity"
+  ]
+ ],
+ [
+  "Microsoft Solitaire",
+  "com.microsoft.microsoftsolitairecollection",
+  "Games",
+  "card",
+  [
+   "com.microsoft.microsoftsolitairecollection.view.Splash",
+   "com.smokingguninc.engine.framework.SgiLauncherActivity"
+  ]
+ ],
+ [
+  "Temple Run",
+  "com.imangi.templerun",
+  "Games",
+  "controller",
+  [
+   "com.imangi.unityactivity.ImangiUnityActivity",
+   "com.unity3d.player.UnityPlayerProxyActivity"
+  ]
+ ],
+ [
+  "Pocket Paint",
+  "org.catrobat.paintroid",
+  "Media & creative",
+  "brush",
+  [
+   "org.catrobat.paintroid.MainActivity"
+  ]
+ ],
+ [
+  "Kodi",
+  "org.xbmc.kodi",
+  "Media & creative",
+  "film",
+  [
+   "org.xbmc.kodi.Main",
+   "org.xbmc.kodi.Splash"
+  ]
+ ],
+ [
+  "Audio Share",
+  "io.github.mkckr0.audio_share_app",
+  "Media & creative",
+  "notes",
+  [
+   "io.github.mkckr0.audio_share_app.MainActivity",
+   "io.github.mkckr0.audio_share_app.ui.MainActivity"
+  ]
+ ],
+ [
+  "Google Wallpapers",
+  "com.google.android.apps.wallpaper",
+  "Media & creative",
+  "galleryart",
+  [
+   "com.google.android.apps.wallpaper.picker.CategoryPickerActivity"
+  ]
+ ],
+ [
+  "Google Chat",
+  "com.google.android.apps.dynamite",
+  "Global",
+  "chat",
+  [
+   "com.google.android.apps.dynamite.startup.StartUpActivity",
+   "com.google.android.archive.ReactivateActivity"
+  ]
+ ],
+ [
+  "ReadEra",
+  "org.readera",
+  "Global",
+  "book",
+  [
+   "com.readera.MainActivity"
+  ]
+ ],
+ [
+  "Blackmagic Camera",
+  "com.blackmagicdesign.android.blackmagiccam",
+  "Professional tools",
+  "camera",
+  [
+   "com.blackmagicdesign.android.blackmagiccam.ui.MainActivity"
+  ]
+ ],
+ [
+  "FairScan",
+  "org.fairscan.app",
+  "Professional tools",
+  "doc",
+  [
+   "org.fairscan.app.MainActivity"
+  ]
+ ],
+ [
+  "Cx File Explorer",
+  "com.cxinventor.file.explorer",
+  "Professional tools",
+  "folder",
+  [
+   "com.alphainventor.filemanager.activity.MainActivity"
+  ]
+ ],
+ [
+  "Activity Launcher",
+  "de.szalkowski.activitylauncher",
+  "Professional tools",
+  "gear",
+  [
+   "de.szalkowski.activitylauncher.MainActivity",
+   "de.szalkowski.activitylauncher.entrypoint.MainActivity"
+  ]
+ ],
+ [
+  "Gboard",
+  "com.google.android.inputmethod.latin",
+  "Professional tools",
+  "keyboard",
+  [
+   "com.android.inputmethod.latin.setup.SetupActivity",
+   "com.google.android.apps.inputmethod.libs.framework.core.LauncherActivity",
+   "com.google.android.archive.ReactivateActivity",
+   "com.google.android.libraries.inputmethod.launcher.LauncherActivity"
+  ]
+ ],
+ [
+  "Quillnote",
+  "org.qosp.notes",
+  "Professional tools",
+  "check",
+  [
+   "org.qosp.notes.ui.MainActivity"
+  ]
+ ],
+ [
+  "Now in Android",
+  "com.google.samples.apps.nowinandroid",
+  "Developer tools",
+  "code",
+  [
+   "com.google.samples.apps.nowinandroid.MainActivity"
+  ]
+ ],
+ [
+  "Google Analytics",
+  "com.google.android.apps.giant",
+  "Developer tools",
+  "cloud",
+  [
+   "com.google.android.apps.giant.activity.AnalyticsHome",
+   "com.google.android.apps.giant.activity.AnalyticsLaunchActivity",
+   "com.google.android.apps.giant.activity.LauncherActivity",
+   "com.google.android.apps.giant.flutter.HostActivity"
+  ]
+ ],
+ [
+  "KsuWebUI",
+  "io.github.a13e300.ksuwebui",
+  "Root tools",
+  "crown",
+  [
+   "io.github.a13e300.ksuwebui.MainActivity"
+  ]
+ ],
+ [
+  "JKeePass",
+  "org.j_keepass",
+  "Privacy & network",
+  "lock",
+  [
+   "org.j_keepass.list_db.activities.ListDbActivity"
+  ]
+ ],
+ [
+  "Pi-hole client",
+  "io.github.tsutsu3.pi_hole_client",
+  "Privacy & network",
+  "shield",
+  [
+   "io.github.tsutsu3.pi_hole_client.MainActivity"
+  ]
+ ],
+ [
+  "Iceraven",
+  "io.github.forkmaintainers.iceraven",
+  "Privacy & network",
+  "dove",
+  [
+   "io.github.forkmaintainers.iceraven.App"
+  ]
+ ],
+ [
+  "NextPush",
+  "org.unifiedpush.distributor.nextpush",
+  "Privacy & network",
+  "horn",
+  [
+   "org.unifiedpush.distributor.nextpush.activities.MainActivity",
+   "org.unifiedpush.distributor.nextpush.activities.StartActivity"
+  ]
+ ],
+ [
+  "Cloudflare One Agent",
+  "com.cloudflare.cloudflareoneagent",
+  "VPN & proxy",
+  "tunnel",
+  [
+   "com.cloudflare.app.presentation.main.SplashActivity"
+  ]
+ ],
+ [
+  "ShuzaGram",
+  "org.ShuzaGramV2.com.web",
+  "Telegram clients",
+  "twochat",
+  [
+   "org.telegram.messenger.DefaultIcon"
+  ]
+ ],
+ [
+  "Hill Climb Racing 2",
+  "com.fingersoft.hcr2",
+  "Games",
+  "speed",
+  [
+   "com.fingersoft.hcr2.AppActivity"
+  ]
+ ],
+ [
+  "Rocket League Sideswipe",
+  "com.Psyonix.RL2D",
+  "Games",
+  "ball",
+  [
+   "com.epicgames.ue4.SplashActivity",
+   "com.epicgames.unreal.SplashActivity"
+  ]
+ ],
+ [
+  "Lichess",
+  "org.lichess.mobileapp.free",
+  "Games",
+  "crown",
+  [
+   "org.lichess.mobileapp.MainActivity"
+  ]
+ ],
+ [
+  "Temple Run 2",
+  "com.imangi.templerun2",
+  "Games",
+  "controller",
+  [
+   "com.applisto.appcloner.classes.SplashScreenActivity",
+   "com.imangi.unityactivity.ImangiUnityActivity",
+   "com.imangi.unityactivity.ImangiUnityProxyActivity"
+  ]
+ ],
+ [
+  "Logo Maker",
+  "org.contentarcade.apps.logomaker",
+  "Media & creative",
+  "brush",
+  [
+   "com.ca.logomaker.StartingActivity"
+  ]
+ ],
+ [
+  "NewPipe",
+  "org.schabi.newpipe",
+  "Media & creative",
+  "play",
+  [
+   "org.schabi.newpipe.MainActivity",
+   "org.schabi.newpipe.VideoItemListActivity"
+  ]
+ ],
+ [
+  "AudioFX",
+  "org.lineageos.audiofx",
+  "Media & creative",
+  "notes",
+  [
+   "org.lineageos.audiofx.activity.ActivityMusic"
+  ]
+ ],
+ [
+  "Pixel Screenshots",
+  "com.google.android.apps.pixel.agent",
+  "Media & creative",
+  "galleryart",
+  [
+   "com.google.android.apps.pixel.agent.app.ui.browser.BrowserActivity"
+  ]
+ ],
+ [
+  "Jitsi Meet",
+  "org.jitsi.meet",
+  "Global",
+  "envelope",
+  [
+   "org.jitsi.meet.MainActivity"
+  ]
+ ],
+ [
+  "ReadEra Premium",
+  "org.readera.premium",
+  "Global",
+  "book",
+  [
+   "com.readera.MainActivity"
+  ]
+ ],
+ [
+  "ProCam X",
+  "com.intermedia.hd.camera.professional",
+  "Professional tools",
+  "camera",
+  [
+   "com.antafunny.burstcamera.MainActivity"
+  ]
+ ],
+ [
+  "Microsoft Lens",
+  "com.microsoft.office.officelens",
+  "Professional tools",
+  "doc",
+  [
+   "com.microsoft.office.apphost.LaunchActivity",
+   "com.microsoft.office.officelens.MainActivity"
+  ]
+ ],
+ [
+  "RCX",
+  "io.github.x0b.rcx",
+  "Professional tools",
+  "folder",
+  [
+   "ca.pkay.rcloneexplorer.MainActivity"
+  ]
+ ],
+ [
+  "Automate",
+  "com.llamalab.automate",
+  "Professional tools",
+  "gear",
+  [
+   "com.llamalab.automate.AlternativeLaunchActivity",
+   "com.llamalab.automate.FlowListActivity"
+  ]
+ ],
+ [
+  "Microsoft SwiftKey",
+  "com.touchtype.swiftkey",
+  "Professional tools",
+  "keyboard",
+  [
+   "com.touchtype.LauncherActivity",
+   "com.touchtype.LauncherActivityIcon",
+   "com.touchtype.swiftkey.Applanet_2",
+   "com.touchtype.swiftkey.main"
+  ]
+ ],
+ [
+  "Fossify Notes",
+  "org.fossify.notes",
+  "Professional tools",
+  "check",
+  [
+   "org.fossify.notes.activities.SplashActivity.Amber",
+   "org.fossify.notes.activities.SplashActivity.Blue",
+   "org.fossify.notes.activities.SplashActivity.Blue_grey",
+   "org.fossify.notes.activities.SplashActivity.Brown",
+   "org.fossify.notes.activities.SplashActivity.Cyan",
+   "org.fossify.notes.activities.SplashActivity.Deep_orange",
+   "org.fossify.notes.activities.SplashActivity.Deep_purple",
+   "org.fossify.notes.activities.SplashActivity.Green",
+   "org.fossify.notes.activities.SplashActivity.Grey_black",
+   "org.fossify.notes.activities.SplashActivity.Indigo",
+   "org.fossify.notes.activities.SplashActivity.Light_blue",
+   "org.fossify.notes.activities.SplashActivity.Light_green",
+   "org.fossify.notes.activities.SplashActivity.Lime",
+   "org.fossify.notes.activities.SplashActivity.Orange",
+   "org.fossify.notes.activities.SplashActivity.Pink",
+   "org.fossify.notes.activities.SplashActivity.Purple",
+   "org.fossify.notes.activities.SplashActivity.Red",
+   "org.fossify.notes.activities.SplashActivity.Teal",
+   "org.fossify.notes.activities.SplashActivity.Yellow"
+  ]
+ ],
+ [
+  "glmark2",
+  "org.linaro.glmark2",
+  "Professional tools",
+  "chip",
+  [
+   "org.linaro.glmark2.MainActivity"
+  ]
+ ],
+ [
+  "Google Play Console",
+  "com.google.android.apps.playconsole",
+  "Developer tools",
+  "play",
+  [
+   "com.google.android.apps.play.console.mobile.MainActivity",
+   "com.google.android.apps.playconsole.activity.MainAndroidActivity"
+  ]
+ ],
+ [
+  "Google Ads",
+  "com.google.android.apps.adwords",
+  "Developer tools",
+  "cloud",
+  [
+   "com.google.android.apps.adwords.InitialLoadingActivity",
+   "com.google.android.apps.adwords.home.InitialLoadingActivity"
+  ]
+ ],
+ [
+  "HMA-OSS",
+  "org.frknkrc44.hma_oss",
+  "Root tools",
+  "terminal",
+  [
+   "org.frknkrc44.hma_oss.MainActivityLauncher"
+  ]
+ ],
+ [
+  "Adobe Account Access",
+  "com.adobe.ims.accountaccess",
+  "Privacy & network",
+  "lock",
+  [
+   "com.zoontek.rnbootsplash.RNBootSplashActivity"
+  ]
+ ],
+ [
+  "OONI Probe",
+  "org.openobservatory.ooniprobe",
+  "Privacy & network",
+  "shield",
+  [
+   "org.ooni.probe.MainActivity",
+   "org.openobservatory.ooniprobe.activity.MainActivity"
+  ]
+ ],
+ [
+  "IronFox",
+  "org.ironfoxoss.ironfox",
+  "Privacy & network",
+  "globe",
+  [
+   "org.ironfoxoss.ironfox.App",
+   "org.ironfoxoss.ironfox.AppCool",
+   "org.ironfoxoss.ironfox.AppFlaming",
+   "org.ironfoxoss.ironfox.AppGradientBlueHour",
+   "org.ironfoxoss.ironfox.AppGradientGoldenHour",
+   "org.ironfoxoss.ironfox.AppGradientMidnight",
+   "org.ironfoxoss.ironfox.AppGradientNorthernLights",
+   "org.ironfoxoss.ironfox.AppGradientSunrise",
+   "org.ironfoxoss.ironfox.AppGradientSunset",
+   "org.ironfoxoss.ironfox.AppGradientTwilight",
+   "org.ironfoxoss.ironfox.AppMinimal",
+   "org.ironfoxoss.ironfox.AppPixelated",
+   "org.ironfoxoss.ironfox.AppPride",
+   "org.ironfoxoss.ironfox.AppRetro2004",
+   "org.ironfoxoss.ironfox.AppSolidBlue",
+   "org.ironfoxoss.ironfox.AppSolidDark",
+   "org.ironfoxoss.ironfox.AppSolidGreen",
+   "org.ironfoxoss.ironfox.AppSolidLight",
+   "org.ironfoxoss.ironfox.AppSolidPurple",
+   "org.ironfoxoss.ironfox.AppSolidPurpleDark",
+   "org.ironfoxoss.ironfox.AppSolidRed"
+  ]
+ ],
+ [
+  "Warpinator",
+  "slowscript.warpinator",
+  "Privacy & network",
+  "transfer",
+  [
+   "slowscript.warpinator.MainActivity"
+  ]
+ ],
+ [
+  "Intra",
+  "app.intra",
+  "VPN & proxy",
+  "tunnel",
+  [
+   "app.intra.ui.MainActivity"
+  ]
+ ],
+ [
+  "Traffic Rider",
+  "com.skgames.trafficrider",
+  "Games",
+  "speed",
+  [
+   "com.google.android.archive.ReactivateActivity",
+   "com.unity3d.player.UnityPlayerActivity"
+  ]
+ ],
+ [
+  "Golf Clash",
+  "com.playdemic.golf.android",
+  "Games",
+  "ball",
+  [
+   "com.playdemic.golf.android.Golf"
+  ]
+ ],
+ [
+  "DroidFish",
+  "org.petero.droidfish",
+  "Games",
+  "helmet",
+  [
+   "org.petero.droidfish.DroidFish"
+  ]
+ ],
+ [
+  "Fruit Ninja",
+  "com.halfbrick.fruitninjafree",
+  "Games",
+  "melon",
+  [
+   "com.google.firebase.MessagingUnityPlayerActivity",
+   "com.halfbrick.fruitninja.FruitNinjaActivity"
+  ]
+ ],
+ [
+  "Draw",
+  "com.simplemobiletools.draw",
+  "Media & creative",
+  "brush",
+  [
+   "com.simplemobiletools.draw.activities.SplashActivity",
+   "com.simplemobiletools.draw.activities.SplashActivity.Amber",
+   "com.simplemobiletools.draw.activities.SplashActivity.Blue",
+   "com.simplemobiletools.draw.activities.SplashActivity.Blue_grey",
+   "com.simplemobiletools.draw.activities.SplashActivity.Brown",
+   "com.simplemobiletools.draw.activities.SplashActivity.Cyan",
+   "com.simplemobiletools.draw.activities.SplashActivity.Deep_orange",
+   "com.simplemobiletools.draw.activities.SplashActivity.Deep_purple",
+   "com.simplemobiletools.draw.activities.SplashActivity.Green",
+   "com.simplemobiletools.draw.activities.SplashActivity.Grey_black",
+   "com.simplemobiletools.draw.activities.SplashActivity.Indigo",
+   "com.simplemobiletools.draw.activities.SplashActivity.Light_blue",
+   "com.simplemobiletools.draw.activities.SplashActivity.Light_green",
+   "com.simplemobiletools.draw.activities.SplashActivity.Lime",
+   "com.simplemobiletools.draw.activities.SplashActivity.Orange",
+   "com.simplemobiletools.draw.activities.SplashActivity.Pink",
+   "com.simplemobiletools.draw.activities.SplashActivity.Purple",
+   "com.simplemobiletools.draw.activities.SplashActivity.Red",
+   "com.simplemobiletools.draw.activities.SplashActivity.Teal",
+   "com.simplemobiletools.draw.activities.SplashActivity.Yellow",
+   "com.zipoapps.premiumhelper.ui.splash.PHSplashActivity.Orange"
+  ]
+ ],
+ [
+  "NewPipe Legacy",
+  "org.schabi.newpipelegacy",
+  "Media & creative",
+  "film",
+  [
+   "org.schabi.newpipelegacy.MainActivity"
+  ]
+ ],
+ [
+  "Fossify Messages",
+  "org.fossify.messages",
+  "Global",
+  "chat",
+  [
+   "org.fossify.messages.activities.SplashActivity",
+   "org.fossify.messages.activities.SplashActivity.Amber",
+   "org.fossify.messages.activities.SplashActivity.Blue",
+   "org.fossify.messages.activities.SplashActivity.Blue_grey",
+   "org.fossify.messages.activities.SplashActivity.Brown",
+   "org.fossify.messages.activities.SplashActivity.Cyan",
+   "org.fossify.messages.activities.SplashActivity.Deep_orange",
+   "org.fossify.messages.activities.SplashActivity.Deep_purple",
+   "org.fossify.messages.activities.SplashActivity.Green",
+   "org.fossify.messages.activities.SplashActivity.Grey_black",
+   "org.fossify.messages.activities.SplashActivity.Indigo",
+   "org.fossify.messages.activities.SplashActivity.Light_blue",
+   "org.fossify.messages.activities.SplashActivity.Light_green",
+   "org.fossify.messages.activities.SplashActivity.Lime",
+   "org.fossify.messages.activities.SplashActivity.Orange",
+   "org.fossify.messages.activities.SplashActivity.Pink",
+   "org.fossify.messages.activities.SplashActivity.Purple",
+   "org.fossify.messages.activities.SplashActivity.Red",
+   "org.fossify.messages.activities.SplashActivity.Teal",
+   "org.fossify.messages.activities.SplashActivity.Yellow"
+  ]
+ ],
+ [
+  "Coursera",
+  "org.coursera.android",
+  "Global",
+  "book",
+  [
+   "org.coursera.android.MainActivity",
+   "org.coursera.android.launcher.DefaultIcon",
+   "org.coursera.android.splash.MainActivity"
+  ]
+ ],
+ [
+  "MSN Weather",
+  "com.microsoft.amp.apps.bingweather",
+  "Global",
+  "sun",
+  [
+   "com.microsoft.amp.msnweather.MainActivity",
+   "com.microsoft.sapphire.app.main.SapphireMainActivity"
+  ]
+ ],
+ [
+  "PhotoScan",
+  "com.google.android.apps.photos.scanner",
+  "Professional tools",
+  "doc",
+  [
+   "com.google.android.apps.photo.scanner.home.HomeActivity",
+   "com.google.android.apps.photos.scanner.home.HomeActivity"
+  ]
+ ],
+ [
+  "Quick Settings",
+  "it.simonesestito.ntiles",
+  "Professional tools",
+  "grid",
+  [
+   "it.simonesestito.ntiles.MainSplash"
+  ]
+ ],
+ [
+  "HeliBoard",
+  "helium314.keyboard",
+  "Professional tools",
+  "keyboard",
+  [
+   "helium314.keyboard.latin.setup.SetupActivity",
+   "helium314.keyboard.settings.SettingsActivity"
+  ]
+ ],
+ [
+  "Ruslin Notes",
+  "org.dianqk.ruslin",
+  "Professional tools",
+  "check",
+  [
+   "org.dianqk.ruslin.MainActivity"
+  ]
+ ],
+ [
+  "Replit",
+  "com.replit.app",
+  "Developer tools",
+  "code",
+  [
+   "com.replit.app.MainActivity"
+  ]
+ ],
+ [
+  "HMAL",
+  "com.google.android.hmal",
+  "Root tools",
+  "terminal",
+  [
+   "com.google.android.hmal.MainActivityLauncher"
+  ]
+ ],
+ [
+  "NetMonster",
+  "cz.mroczis.netmonster",
+  "Privacy & network",
+  "shield",
+  [
+   "cz.mroczis.comp.MainActivity",
+   "cz.mroczis.kotlin.presentation.main.MainActivity"
+  ]
+ ],
+ [
+  "Adblock Browser",
+  "org.adblockplus.browser",
+  "Privacy & network",
+  "globe",
+  [
+   "com.google.android.apps.chrome.Main",
+   "org.adblockplus.browser.App"
+  ]
+ ],
+ [
+  "Send Anywhere",
+  "com.estmob.android.sendanywhere",
+  "Privacy & network",
+  "transfer",
+  [
+   "com.estmob.paprika4.activity.SplashActivity"
+  ]
+ ],
+ [
+  "Mario Kart Tour",
+  "com.nintendo.zaka",
+  "Games",
+  "car",
+  [
+   "com.facebook.unity.FBUnityAppLinkActivity",
+   "com.google.firebase.MessagingUnityPlayerActivity",
+   "com.nintendo.android.PermissionActivity",
+   "com.nintendo.npf.sdk.internal.app.NintendoAccountActivity"
+  ]
+ ],
+ [
+  "Chess for Android",
+  "com.google.android.chess",
+  "Games",
+  "tower",
+  [
+   "com.google.android.chess.Chess"
+  ]
+ ],
+ [
+  "Alto's Adventure",
+  "com.noodlecake.altosadventure",
+  "Games",
+  "controller",
+  [
+   "com.prime31.UnityPlayerNativeActivity",
+   "com.unity3d.player.UnityPlayerActivity"
+  ]
+ ],
+ [
+  "PeerTube",
+  "org.framasoft.peertube",
+  "Media & creative",
+  "film",
+  [
+   "org.framasoft.peertube.MainActivity"
+  ]
+ ],
+ [
+  "Aves Libre",
+  "deckers.thibault.aves.libre",
+  "Media & creative",
+  "galleryart",
+  [
+   "deckers.thibault.aves.MainActivity",
+   "deckers.thibault.aves.libre.MainActivity"
+  ]
+ ],
+ [
+  "Silence SMS",
+  "org.smssecure.smssecure",
+  "Global",
+  "chat",
+  [
+   "org.smssecure.smssecure.ConversationListActivity",
+   "org.smssecure.smssecure.RoutingActivity"
+  ]
+ ],
+ [
+  "edX",
+  "org.edx.mobile",
+  "Global",
+  "book",
+  [
+   "org.edx.mobile.view.MainDashboardActivity",
+   "org.edx.mobile.view.SplashActivity",
+   "org.openedx.app.AppActivity"
+  ]
+ ],
+ [
+  "Breezy Weather",
+  "org.breezyweather",
+  "Global",
+  "sun",
+  [
+   "org.breezyweather.main.MainActivity",
+   "org.breezyweather.ui.main.MainActivity"
+  ]
+ ],
+ [
+  "GrapheneOS Secure PDF Viewer",
+  "org.grapheneos.pdfviewer",
+  "Professional tools",
+  "doc",
+  [
+   "app.grapheneos.pdfviewer.PdfViewer",
+   "org.grapheneos.pdfviewer.PdfViewer"
+  ]
+ ],
+ [
+  "Rotation Control",
+  "org.crape.rotationcontrol",
+  "Professional tools",
+  "gear",
+  [
+   "org.crape.rotationcontrol.RotationControlActivity"
+  ]
+ ],
+ [
+  "FlorisBoard",
+  "dev.patrickgold.florisboard",
+  "Professional tools",
+  "keyboard",
+  [
+   "dev.patrickgold.florisboard.SettingsLauncherAlias"
+  ]
+ ],
+ [
+  "Simple Notes Pro",
+  "com.simplemobiletools.notes.pro",
+  "Professional tools",
+  "check",
+  [
+   "com.simplemobiletools.notes.pro.activities.SplashActivity.Amber",
+   "com.simplemobiletools.notes.pro.activities.SplashActivity.Blue",
+   "com.simplemobiletools.notes.pro.activities.SplashActivity.Blue_grey",
+   "com.simplemobiletools.notes.pro.activities.SplashActivity.Brown",
+   "com.simplemobiletools.notes.pro.activities.SplashActivity.Cyan",
+   "com.simplemobiletools.notes.pro.activities.SplashActivity.Deep_orange",
+   "com.simplemobiletools.notes.pro.activities.SplashActivity.Deep_purple",
+   "com.simplemobiletools.notes.pro.activities.SplashActivity.Green",
+   "com.simplemobiletools.notes.pro.activities.SplashActivity.Grey_black",
+   "com.simplemobiletools.notes.pro.activities.SplashActivity.Indigo",
+   "com.simplemobiletools.notes.pro.activities.SplashActivity.Light_blue",
+   "com.simplemobiletools.notes.pro.activities.SplashActivity.Light_green",
+   "com.simplemobiletools.notes.pro.activities.SplashActivity.Lime",
+   "com.simplemobiletools.notes.pro.activities.SplashActivity.Orange",
+   "com.simplemobiletools.notes.pro.activities.SplashActivity.Pink",
+   "com.simplemobiletools.notes.pro.activities.SplashActivity.Purple",
+   "com.simplemobiletools.notes.pro.activities.SplashActivity.Red",
+   "com.simplemobiletools.notes.pro.activities.SplashActivity.Teal",
+   "com.simplemobiletools.notes.pro.activities.SplashActivity.Yellow"
+  ]
+ ],
+ [
+  "Acode",
+  "com.foxdebug.acodefree",
+  "Developer tools",
+  "code",
+  [
+   "com.foxdebug.acodefree.MainActivity",
+   "com.foxdebug.acodefree.MainActivityIconDefault"
+  ]
+ ],
+ [
+  "Safe Space",
+  "org.privacymatters.safespace",
+  "Privacy & network",
+  "lock",
+  [
+   "org.privacymatters.safespace.AuthActivity",
+   "org.privacymatters.safespace.auth.AuthActivity"
+  ]
+ ],
+ [
+  "AdGuard",
+  "com.adguard.android",
+  "Privacy & network",
+  "shield",
+  [
+   "com.adguard.android.ui.MainActivity",
+   "com.adguard.android.ui.SplashActivity",
+   "com.adguard.android.ui.activity.MainActivity",
+   "com.adguard.android.ui.activity.SplashActivity"
+  ]
+ ],
+ [
+  "Microsoft Edge Canary",
+  "com.microsoft.emmx.canary",
+  "Privacy & network",
+  "globe",
+  [
+   "com.google.android.apps.chrome.Main",
+   "com.microsoft.ruby.Main",
+   "com.microsoft.ruby.Main3",
+   "com.microsoft.ruby.Main6"
+  ]
+ ],
+ [
+  "Feem",
+  "com.feeperfect.airsend.android",
+  "Privacy & network",
+  "transfer",
+  [
+   "com.feeperfect.airsend.android.MainActivity"
+  ]
+ ],
+ [
+  "Crossy Road",
+  "com.yodo1.crossyroad",
+  "Games",
+  "car",
+  [
+   "com.google.firebase.MessagingUnityPlayerActivity",
+   "com.hipsterwhale.hwutils.OverrideUnityActivity",
+   "com.yodo1.android.sdk.view.Yodo1SplashActivity"
+  ]
+ ],
+ [
+  "Mahjong",
+  "com.microsoft.mahjong",
+  "Games",
+  "blocks",
+  [
+   "com.smokingguninc.engine.framework.SgiLauncherActivity"
+  ]
+ ],
+ [
+  "Alto's Odyssey",
+  "com.noodlecake.altosodyssey",
+  "Games",
+  "controller",
+  [
+   "com.unity3d.player.UnityPlayerActivity"
+  ]
+ ],
+ [
+  "ibis Paint",
+  "jp.ne.ibis.ibispaint.app",
+  "Media & creative",
+  "brush",
+  [
+   "jp.ne.ibis.ibispaintx.app.InitializeCheckActivity",
+   "jp.ne.ibis.ibispaintx.app.market.MarketAuthenticationActivity"
+  ]
+ ],
+ [
+  "P2Play",
+  "org.libre.agosto.p2play",
+  "Media & creative",
+  "film",
+  [
+   "org.libre.agosto.p2play.activities.MainActivity"
+  ]
+ ],
+ [
+  "Metro",
+  "io.github.muntashirakon.Music",
+  "Media & creative",
+  "disc",
+  [
+   "code.name.monkey.retromusic.activities.MainActivity",
+   "io.github.muntashirakon.music.activities.MainActivity"
+  ]
+ ],
+ [
+  "Backdrops",
+  "com.backdrops.wallpapers",
+  "Media & creative",
+  "galleryart",
+  [
+   "com.backdrops.wallpapers.ToastActivity",
+   "com.backdrops.wallpapers.WelcomeActivity"
+  ]
+ ],
+ [
+  "Skype for Business",
+  "com.microsoft.office.lync15",
+  "Global",
+  "chat",
+  [
+   "com.microsoft.office.sfb.common.ui.splash.EntryPoint"
+  ]
+ ],
+ [
+  "Brilliant",
+  "org.brilliant.android",
+  "Global",
+  "book",
+  [
+   "org.brilliant.android.ui.common.BrActivity",
+   "org.brilliant.android.ui.common.MainActivity"
+  ]
+ ],
+ [
+  "KDE Weather",
+  "org.kde.kweather",
+  "Global",
+  "sun",
+  [
+   "org.qtproject.qt.android.bindings.QtActivity"
+  ]
+ ],
+ [
+  "Fossify Documents",
+  "org.fossify.documents",
+  "Professional tools",
+  "doc",
+  [
+   "org.fossify.documents.activities.SplashActivity.Amber",
+   "org.fossify.documents.activities.SplashActivity.Blue",
+   "org.fossify.documents.activities.SplashActivity.Blue_grey",
+   "org.fossify.documents.activities.SplashActivity.Brown",
+   "org.fossify.documents.activities.SplashActivity.Cyan",
+   "org.fossify.documents.activities.SplashActivity.Deep_orange",
+   "org.fossify.documents.activities.SplashActivity.Deep_purple",
+   "org.fossify.documents.activities.SplashActivity.Green",
+   "org.fossify.documents.activities.SplashActivity.Grey_black",
+   "org.fossify.documents.activities.SplashActivity.Indigo",
+   "org.fossify.documents.activities.SplashActivity.Light_blue",
+   "org.fossify.documents.activities.SplashActivity.Light_green",
+   "org.fossify.documents.activities.SplashActivity.Lime",
+   "org.fossify.documents.activities.SplashActivity.Orange",
+   "org.fossify.documents.activities.SplashActivity.Pink",
+   "org.fossify.documents.activities.SplashActivity.Purple",
+   "org.fossify.documents.activities.SplashActivity.Red",
+   "org.fossify.documents.activities.SplashActivity.Teal",
+   "org.fossify.documents.activities.SplashActivity.Yellow"
+  ]
+ ],
+ [
+  "Edge Gestures",
+  "com.ss.edgegestures",
+  "Professional tools",
+  "gear",
+  [
+   "com.ss.edgegestures.SettingsActivity"
+  ]
+ ],
+ [
+  "Unexpected Keyboard",
+  "juloo.keyboard2",
+  "Professional tools",
+  "keyboard",
+  [
+   "juloo.keyboard2.LauncherActivity"
+  ]
+ ],
+ [
+  "TickTick",
+  "com.ticktick.task",
+  "Professional tools",
+  "check",
+  [
+   "com.ticktick.task.HomeAlia_1",
+   "com.ticktick.task.HomeAlia_12",
+   "com.ticktick.task.HomeAlia_ai",
+   "com.ticktick.task.HomeAlia_default",
+   "com.ticktick.task.HomeAlia_tick",
+   "com.ticktick.task.activity.MeTaskActivity",
+   "com.ticktick.task.activity.TickTickStartActivity"
+  ]
+ ],
+ [
+  "Android Samba Client",
+  "com.google.android.sambadocumentsprovider",
+  "Developer tools",
+  "cloud",
+  [
+   "com.google.android.sambadocumentsprovider.mount.MountServerActivity"
+  ]
+ ],
+ [
+  "Key Attestation",
+  "io.github.vvb2060.keyattestation",
+  "Root tools",
+  "terminal",
+  [
+   "io.github.vvb2060.keyattestation.home.HomeActivity"
+  ]
+ ],
+ [
+  "KeePassDX",
+  "com.kunzisoft.keepass.free",
+  "Privacy & network",
+  "lock",
+  [
+   "com.kunzisoft.keepass.activities.FileDatabaseSelectActivity"
+  ]
+ ],
+ [
+  "GlassWire",
+  "com.glasswire.android",
+  "Privacy & network",
+  "shield",
+  [
+   "com.glasswire.android.presentation.activities.start.StartActivity"
+  ]
+ ],
+ [
+  "Microsoft Edge Beta",
+  "com.microsoft.emmx.beta",
+  "Privacy & network",
+  "globe",
+  [
+   "com.microsoft.ruby.Main",
+   "com.microsoft.ruby.Main1",
+   "com.microsoft.ruby.Main3"
+  ]
+ ],
+ [
+  "SHAREit",
+  "com.lenovo.anyshare.gps",
+  "Privacy & network",
+  "transfer",
+  [
+   "com.lenovo.anyshare.ApMainActivity",
+   "com.lenovo.anyshare.ApMainActivityA",
+   "com.lenovo.anyshare.ChangeLogoActivity1",
+   "com.lenovo.anyshare.ChangeLogoActivity2"
+  ]
+ ],
+ [
+  "Minesweeper (Privacy Friendly)",
+  "org.secuso.privacyfriendlyminesweeper",
+  "Games",
+  "blocks",
+  [
+   "org.secuso.privacyfriendlyminesweeper.activities.SplashActivity"
+  ]
+ ],
+ [
+  "DELTARUNE",
+  "com.hadrian.deltarune",
+  "Games",
+  "controller",
+  [
+   "com.hadrian.deltarune.RunnerActivity"
+  ]
+ ],
+ [
+  "MediBang Paint",
+  "com.medibang.android.paint.tablet",
+  "Media & creative",
+  "brush",
+  [
+   "com.medibang.android.paint.tablet.ui.activity.LauncherActivity"
+  ]
+ ],
+ [
+  "Symphony",
+  "io.github.zyrouge.symphony",
+  "Media & creative",
+  "wave",
+  [
+   "io.github.zyrouge.symphony.MainActivity"
+  ]
+ ],
+ [
+  "Muzei",
+  "net.nurik.roman.muzei",
+  "Media & creative",
+  "galleryart",
+  [
+   "com.google.android.apps.muzei.MuzeiActivity"
+  ]
+ ],
+ [
+  "Linphone",
+  "org.linphone",
+  "Global",
+  "chat",
+  [
+   "org.linphone.LinphoneLauncherActivity",
+   "org.linphone.activities.LinphoneLauncherActivity",
+   "org.linphone.activities.main.MainActivity",
+   "org.linphone.ui.main.MainActivity"
+  ]
+ ],
+ [
+  "EBookDroid",
+  "org.ebookdroid",
+  "Global",
+  "book",
+  [
+   "org.ebookdroid.ui.MainActivity"
+  ]
+ ],
+ [
+  "Google Pixel Buds",
+  "com.google.android.apps.wearables.maestro.companion",
+  "Global",
+  "pads",
+  [
+   "com.google.android.apps.wearables.maestro.companion.ui.MainActivity",
+   "com.google.android.apps.wearables.maestro.companion.ui.ShortCutActivity"
+  ]
+ ],
+ [
+  "PDFgear",
+  "com.pdfeditor.pdfeditorandriod",
+  "Professional tools",
+  "doc",
+  [
+   "com.pdfeditor.pdfeditorandriod.activity.MainActivity"
+  ]
+ ],
+ [
+  "AnySoftKeyboard",
+  "com.menny.android.anysoftkeyboard",
+  "Professional tools",
+  "keyboard",
+  [
+   "com.menny.android.anysoftkeyboard.LauncherSettingsActivity"
+  ]
+ ],
+ [
+  "Todoist",
+  "com.todoist",
+  "Professional tools",
+  "check",
+  [
+   "com.todoist.activity.HomeActivity",
+   "com.todoist.alias.HomeActivityBlack",
+   "com.todoist.alias.HomeActivityBlueberry",
+   "com.todoist.alias.HomeActivityClover",
+   "com.todoist.alias.HomeActivityDark",
+   "com.todoist.alias.HomeActivityDefault",
+   "com.todoist.alias.HomeActivityKale",
+   "com.todoist.alias.HomeActivityLightAmethyst",
+   "com.todoist.alias.HomeActivityLightNoir",
+   "com.todoist.alias.HomeActivityLightSky",
+   "com.todoist.alias.HomeActivityLightTodoist",
+   "com.todoist.alias.HomeActivityMoonstone",
+   "com.todoist.alias.HomeActivityNoir",
+   "com.todoist.alias.HomeActivityTangerine",
+   "com.todoist.alias.HomeActivityTodoist"
+  ]
+ ],
+ [
+  "GitHub",
+  "com.github.android",
+  "Developer tools",
+  "cat",
+  [
+   "com.github.android.activities.MainActivity",
+   "com.github.android.main.MainActivity"
+  ]
+ ],
+ [
+  "ScrcpyForAndroid",
+  "org.client.scrcpy",
+  "Developer tools",
+  "cloud",
+  [
+   "org.client.scrcpy.MainActivity"
+  ]
+ ],
+ [
+  "SafetyNet Test",
+  "org.freeandroidtools.safetynettest",
+  "Root tools",
+  "terminal",
+  [
+   "org.freeandroidtools.safetynettest.MainActivity"
+  ]
+ ],
+ [
+  "KeePassDroid",
+  "com.android.keepass",
+  "Privacy & network",
+  "lock",
+  [
+   "com.android.keepass.KeePass"
+  ]
+ ],
+ [
+  "Port Authority",
+  "com.aaronjwood.portauthority.free",
+  "Privacy & network",
+  "shield",
+  [
+   "com.aaronjwood.portauthority.activity.MainActivity"
+  ]
+ ],
+ [
+  "Microsoft Edge Dev",
+  "com.microsoft.emmx.dev",
+  "Privacy & network",
+  "globe",
+  [
+   "com.google.android.apps.chrome.Main",
+   "com.microsoft.ruby.Main"
+  ]
+ ],
+ [
+  "Xender",
+  "cn.xender",
+  "Privacy & network",
+  "transfer",
+  [
+   "cn.xender.ui.activity.SplashActivity"
+  ]
+ ],
+ [
+  "Cookie Clicker",
+  "org.dashnet.cookieclicker",
+  "Games",
+  "blocks",
+  [
+   "com.google.android.archive.ReactivateActivity",
+   "org.dashnet.cookieclicker.MainActivity"
+  ]
+ ],
+ [
+  "Stumble Guys",
+  "com.kitkagames.fallbuddies",
+  "Games",
+  "controller",
+  [
+   "co.scopely.unity.ScopelyUnityActivity",
+   "com.google.android.archive.ReactivateActivity",
+   "com.pollock_roe.AppOpenAdActivity",
+   "com.scopely.unity.ScopelyUnityActivity",
+   "com.unity3d.player.UnityPlayerActivity"
+  ]
+ ],
+ [
+  "Photo Editor",
+  "com.iudesk.android.photo.editor",
+  "Media & creative",
+  "brush",
+  [
+   "app.activity.MainActivity"
+  ]
+ ],
+ [
+  "mpvKt",
+  "live.mehiz.mpvkt",
+  "Media & creative",
+  "film",
+  [
+   "live.mehiz.mpvkt.MainActivity"
+  ]
+ ],
+ [
+  "Poweramp Equalizer",
+  "com.maxmpz.equalizer",
+  "Media & creative",
+  "pads",
+  [
+   "com.maxmpz.audioplayer.black_play_adaptive",
+   "com.maxmpz.audioplayer.classic",
+   "com.maxmpz.audioplayer.rounded_inverted_mu",
+   "com.maxmpz.audioplayer.rounded_mu",
+   "com.maxmpz.audioplayer.rounded_play_mu",
+   "com.maxmpz.audioplayer.standard_adaptive",
+   "com.maxmpz.audioplayer.standard_mu",
+   "com.maxmpz.audioplayer.white_play_adaptive",
+   "com.maxmpz.audioplayer.zap_plain_adaptive",
+   "com.maxmpz.equalizer.classic",
+   "com.maxmpz.equalizer.rounded_mu",
+   "com.maxmpz.equalizer.standard_adaptive",
+   "com.maxmpz.equalizer.white_play_adaptive"
+  ]
+ ],
+ [
+  "Zedge",
+  "net.zedge.android",
+  "Media & creative",
+  "galleryart",
+  [
+   "com.google.android.archive.ReactivateActivity",
+   "com.squareup.leakcanary.internal.DisplayLeakActivity",
+   "net.zedge.android.Main",
+   "net.zedge.android.Main4thJuly",
+   "net.zedge.android.MainAnimalday",
+   "net.zedge.android.MainAnimeDay",
+   "net.zedge.android.MainBackToSchool",
+   "net.zedge.android.MainBlackFriday",
+   "net.zedge.android.MainCatDay",
+   "net.zedge.android.MainCricket",
+   "net.zedge.android.MainDefault",
+   "net.zedge.android.MainDiwali",
+   "net.zedge.android.MainDogDay",
+   "net.zedge.android.MainEaster",
+   "net.zedge.android.MainEmojiDay",
+   "net.zedge.android.MainHalloween",
+   "net.zedge.android.MainHoli",
+   "net.zedge.android.MainIndiaRepublicDay",
+   "net.zedge.android.MainMentalHealthDay",
+   "net.zedge.android.MainMusicFest",
+   "net.zedge.android.MainNewyear",
+   "net.zedge.android.MainOctoberFest",
+   "net.zedge.android.MainOlympics",
+   "net.zedge.android.MainPhotographyDay",
+   "net.zedge.android.MainSpring",
+   "net.zedge.android.MainStPatricksDay",
+   "net.zedge.android.MainSummer",
+   "net.zedge.android.MainSupportUkraine",
+   "net.zedge.android.MainTropical",
+   "net.zedge.android.MainValentines",
+   "net.zedge.android.MainWildDay",
+   "net.zedge.android.MainWomensDay",
+   "net.zedge.android.MainWorldcup",
+   "net.zedge.android.MainXmas",
+   "net.zedge.android.MainZedgeBirthday"
+  ]
+ ],
+ [
+  "Aqua Mail",
+  "org.kman.AquaMail",
+  "Global",
+  "mail",
+  [
+   "org.kman.AquaMail.ui.AccountListActivity"
+  ]
+ ],
+ [
+  "Google NotebookLM",
+  "com.google.android.apps.labs.language.tailwind",
+  "Global",
+  "book",
+  [
+   "com.google.android.apps.labs.language.tailwind.MainActivityDev"
+  ]
+ ],
+ [
+  "OCR",
+  "io.github.subhamtyagi.ocr",
+  "Professional tools",
+  "doc",
+  [
+   "io.github.subhamtyagi.ocr.MainActivity"
+  ]
+ ],
+ [
+  "Current Activity",
+  "io.github.ratul.topactivity",
+  "Professional tools",
+  "gear",
+  [
+   "io.github.ratul.topactivity.ui.MainActivity",
+   "io.github.ratul.topactivity.ui.SettingsActivity"
+  ]
+ ],
+ [
+  "Grammarly",
+  "com.grammarly.android.keyboard",
+  "Professional tools",
+  "keyboard",
+  [
+   "com.grammarly.android.keyboard.welcome.GetStartedActivity",
+   "com.grammarly.common.launcher.LauncherActivity",
+   "com.grammarly.host.SplashActivity",
+   "com.grammarly.keyboard.host.SplashActivity",
+   "com.grammarly.launcher.LauncherActivity",
+   "com.grammarly.widget.launcher.LauncherActivity"
+  ]
+ ],
+ [
+  "Any.do",
+  "com.anydo",
+  "Professional tools",
+  "check",
+  [
+   "com.anydo.activity.SplashActivity"
+  ]
+ ],
+ [
+  "Termux:API",
+  "com.termux.api",
+  "Developer tools",
+  "terminal",
+  [
+   "com.termux.api.activities.TermuxAPIActivity",
+   "com.termux.api.activities.TermuxAPILauncherActivity"
+  ]
+ ],
+ [
+  "Enpass",
+  "io.enpass.app",
+  "Privacy & network",
+  "lock",
+  [
+   "in.sinew.enpass.MainActivity",
+   "io.enpass.app.SplashScreenActivity"
+  ]
+ ],
+ [
+  "WiFi Analyzer",
+  "abdelrahman.wifianalyzerpro",
+  "Privacy & network",
+  "shield",
+  [
+   "abdelrahman.wifianalyzerpro.MainActivity"
+  ]
+ ],
+ [
+  "Jellyfish Browser",
+  "org.eu.droid_ng.jellyfish",
+  "Privacy & network",
+  "globe",
+  [
+   "acr.browser.lightning.SplashActivity"
+  ]
+ ]
+]

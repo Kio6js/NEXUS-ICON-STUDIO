@@ -1,0 +1,148 @@
+# category|label|package IDs (comma-separated; empty = gallery only)|motif|badge
+Game ports|Hitman: Absolution|com.feralinteractive.hitmanabsolution_android|tie|ABS
+Game ports|Tomb Raider|com.feralinteractive.tombraider_android|compass|TR
+Game ports|Hollow Knight|com.TeamCherry.HollowKnight|cavern|HK
+Game ports|Hollow Knight: Silksong|com.game.silksong,com.TeamCherry.HollowKnightSilksong,com.gleports.silksong|spool|SILK
+Game ports|Cuphead Mobile|com.skailogames.cupheadmobile|cup|CUP
+Game ports|GTA III|com.rockstar.gta3|city|III
+Game ports|GTA Vice City|com.rockstargames.gtavc|palm|VC
+Game ports|GTA San Andreas|com.rockstargames.gtasa|boulevard|SA
+Game ports|GTA Liberty City Stories|com.rockstargames.gtalcs|bridge|LCS
+Game ports|GTA Chinatown Wars|com.rockstargames.gtactw|lantern|CW
+Game ports|GTA III Definitive Edition|com.rockstargames.gta3.de|city|III DE
+Game ports|GTA Vice City Definitive Edition|com.rockstargames.gtavc.de|palm|VC DE
+Game ports|GTA San Andreas Definitive Edition|com.rockstargames.gtasa.de|boulevard|SA DE
+Game ports|Max Payne Mobile|com.rockstar.maxpayne|noir|MAX
+Game ports|Bully Anniversary Edition|com.rockstargames.bully|crest|BULLY
+Game ports|Red Dead Redemption|com.rockstargames.rdr|sunset|RDR
+Game ports|Undertale|com.jockeholm.undertale|heart|UT
+Game ports|Pizza Tower|com.atesquik.pizzatower|pizza|PT
+Telegram clients|AyuGram4A|com.radolyn.ayugram,org.Ayugram.messenges|moon|AYU
+Telegram clients|AyuGramX||comet|AYX
+Telegram clients|Nagram|xyz.nextalone.nagram|kite|NA
+Telegram clients|NagramX|nu.gpu.nagram,nu.gpu.nagramx,fork.risin42.nagramx|orbit|NAX
+Telegram clients|OctoGram|it.octogram.android|octo|OCTO
+Telegram clients|Cherrygram|uz.unnarsx.cherrygram|cherry|CHRY
+Telegram clients|Forkgram|org.forkgram.messenger|fork|FORK
+Telegram clients|Forkgram Classic|org.forkgram.classic|envelope|FGC
+Telegram clients|Mercurygram|it.belloworld.mercurygram|planet|MERC
+Telegram clients|Telegram X FOSS||code|X FOSS
+Telegram clients|Goregram|com.amanoteam.flonne|gem|GORE
+Telegram clients|exteraless|com.exteraless.app|bolt|EXL
+Telegram clients|XGram||cross|XG
+Telegram clients|AxGram||arrow|AX
+Telegram clients|NullcoreGram||ring|NULL
+Telegram clients|NimarkoGram||wave|NIM
+Telegram clients|Nicegram|app.nicegram|spark|NICE
+Telegram clients|Vidogram|org.vidogram.messenger|film|VID
+Telegram clients|iMe Messenger|com.iMe.android|chat|IME
+Telegram clients|Graph Messenger|ir.ilmili.telegraph|graph|GRAPH
+Telegram clients|TurboTel Pro|ellipi.messenger|speed|TURBO
+Telegram clients|Nekogram|tw.nekomimi.nekogram|cat|NEKO
+Telegram clients|NekoX|nekox.messenger|cat|NEKO X
+Telegram clients|Plus Messenger|org.telegram.plus|plus|PLUS
+Telegram clients|MDGram|org.telegram.mdgram|layers|MD
+VPN & proxy|MahsaNG|com.MahsaNet.MahsaNG|dove|MAHSA
+VPN & proxy|NikaNG||bolt|NIKA
+VPN & proxy|V2Box|dev.hexasoftware.v2box|cube|V2BOX
+VPN & proxy|v2RayTun|com.v2raytun.android|tunnel|V2TUN
+VPN & proxy|Happ|com.happ.vpnproxy|spark|HAPP
+VPN & proxy|NPV Tunnel|com.napsternetlabs.napsternetv|tunnel|NPV
+VPN & proxy|HTTP Injector|com.evozi.injector|terminal|HTTP
+VPN & proxy|HTTP Custom|xyz.easypro.httpcustom|code|HTTPC
+VPN & proxy|HA Tunnel Plus|com.hatunnel.plus|bridge|HA+
+VPN & proxy|TLS Tunnel|com.tlsvpn.tlstunnel|lock|TLS
+VPN & proxy|AnonyTun|com.anonytun.android|mask|ANON
+VPN & proxy|Lantern|org.getlantern.lantern|lantern|LANTERN
+VPN & proxy|nthLink|com.nthlink.android.client|link|NTH
+VPN & proxy|Geph|io.geph.android|wave|GEPH
+VPN & proxy|1.1.1.1 + WARP|com.cloudflare.onedotonedotonedotone|cloud|WARP
+VPN & proxy|Clash Meta for Android|com.github.metacubex.clash.meta|gem|META
+VPN & proxy|FlClash|com.follow.clash,com.fclash.app|layers|FL
+VPN & proxy|Karing||orbit|KARING
+VPN & proxy|NekoBox|moe.nb4a|cat|NEKO
+VPN & proxy|sing-box|io.nekohasekai.sfa|cube|SING
+VPN & proxy|Shadowsocks|com.github.shadowsocks|kite|SS
+VPN & proxy|Outline|org.outline.android.client|ring|OUT
+VPN & proxy|AmneziaVPN|org.amnezia.vpn|mask|AMNZ
+VPN & proxy|AmneziaWG|org.amnezia.awg|wave|AWG
+VPN & proxy|Surfboard|com.getsurfboard|wave|SURF
+VPN & proxy|Husi|fr.husi|star|HUSI
+VPN & proxy|Exclave|com.github.dyhkwong.sagernet|compass|EXCL
+VPN & proxy|SimpleXray|com.simplexray.an|bolt|XRAY
+VPN & proxy|L×Box|com.leadaxe.lxbox|cube|LX
+VPN & proxy|OpenVPN Connect|net.openvpn.openvpn|lock|OVPN
+VPN & proxy|OpenVPN for Android|de.blinkt.openvpn|key|OVPN A
+VPN & proxy|VPN Client Pro|it.colucciweb.vpnclientpro|shield|PRO
+VPN & proxy|NordVPN|com.nordvpn.android|mountain|NORD
+VPN & proxy|ExpressVPN|com.expressvpn.vpn|speed|EXPRESS
+VPN & proxy|Surfshark|com.surfshark.vpnclient.android|wave|SHARK
+VPN & proxy|Mullvad VPN|net.mullvad.mullvadvpn|helmet|MULL
+VPN & proxy|IVPN|net.ivpn.client|shield|IVPN
+VPN & proxy|Windscribe|com.windscribe.vpn|wind|WIND
+VPN & proxy|TunnelBear|com.tunnelbear.android|mountain|BEAR
+VPN & proxy|CyberGhost VPN|de.mobileconcepts.cyberghost|ghost|GHOST
+VPN & proxy|Private Internet Access|com.privateinternetaccess.android|lock|PIA
+VPN & proxy|IPVanish|com.ixolit.ipvanish|arrow|IPV
+VPN & proxy|hide.me VPN|hideme.android.vpn|mask|HIDE
+VPN & proxy|PrivadoVPN|io.privado.android|shield|PRIV
+VPN & proxy|AdGuard VPN|com.adguard.vpn|shield|AG
+VPN & proxy|Hotspot Shield|hotspotshield.android.vpn|flame|HOT
+VPN & proxy|Mozilla VPN|org.mozilla.firefox.vpn|planet|MOZ
+VPN & proxy|PureVPN|com.gaditek.purevpnics|drop|PURE
+VPN & proxy|PrivateVPN|com.pvpn.privatevpn|key|PRIVATE
+VPN & proxy|VyprVPN|com.goldenfrog.vyprvpn.app|bolt|VYPR
+VPN & proxy|VPN Unlimited|com.simplexsolutionsinc.vpn_unlimited|orbit|UNLIM
+VPN & proxy|StrongVPN|com.strongvpn|crest|STRONG
+VPN & proxy|ZoogVPN|com.zoogvpn.android|globe|ZOOG
+VPN & proxy|MEGA VPN|mega.vpn.android.app|gem|MEGA
+VPN & proxy|Norton VPN|com.symantec.securewifi|check|NORTON
+VPN & proxy|Bitdefender VPN|com.bitdefender.vpn|shield|BIT
+VPN & proxy|Avast SecureLine|com.avast.android.vpn|ring|AVAST
+VPN & proxy|AVG Secure VPN|com.avg.android.vpn|layers|AVG
+VPN & proxy|Speedify|com.speedify.speedifyandroid|speed|SPEED
+VPN & proxy|Turbo VPN|free.vpn.unblock.proxy.turbovpn,free.vpn.unblock.proxy.turbovpn.lite|bolt|TURBO
+VPN & proxy|Thunder VPN|com.fast.free.unblock.thunder.vpn|bolt|THUNDER
+VPN & proxy|vpnify|com.vpn.free.hotspot.secure.vpnify|star|VPNIFY
+VPN & proxy|X-VPN|com.security.xvpn.z35kb|cross|XVPN
+VPN & proxy|Planet VPN|com.freevpnplanet|planet|PLANET
+VPN & proxy|VPN Proxy Master|free.vpn.unblock.proxy.vpn.master.pro,free.vpn.unblock.proxy.vpnmaster|crown|MASTER
+VPN & proxy|Betternet|com.freevpnintouch|check|BETTER
+VPN & proxy|Touch VPN|com.northghost.touchvpn|finger|TOUCH
+VPN & proxy|Browsec|com.browsec.vpn|globe|BROW
+VPN & proxy|VPN 360|co.infinitysoft.vpn360|orbit|360
+VPN & proxy|Melon VPN|com.vpnbottle.melon.free.unblock.fast.vpn|melon|MELON
+VPN & proxy|Snap VPN|free.vpn.unblock.proxy.vpnpro|bolt|SNAP
+VPN & proxy|PandaVPN|com.pandavpn.androidproxy|mask|PANDA
+VPN & proxy|PotatoVPN|com.potatovpn.free.proxy.wifi|gem|POTATO
+Privacy & network|Tor Browser|org.torproject.torbrowser,org.torproject.torbrowser_alpha|onion|TOR
+Privacy & network|Orbot|org.torproject.android|onion|ORBOT
+Privacy & network|RethinkDNS|com.celzero.bravedns|grid|RETHINK
+Privacy & network|InviZible Pro|pan.alexander.tordnscrypt,pan.alexander.tordnscrypt.gp,pan.alexander.tordnscrypt.stable|mask|INVIZ
+Privacy & network|NetGuard|eu.faircode.netguard|shield|NET
+Privacy & network|TrackerControl|net.kollnig.missioncontrol,net.kollnig.missioncontrol.fdroid|target|TRACK
+Privacy & network|Blokada|org.blokada.alarm.dnschanger,org.blokada.fem.fdroid,org.blokada.fyra,org.blokada.origin.alarm,org.blokada.sex|blocks|BLOK
+Privacy & network|personalDNSfilter|dnsfilter.android|filter|DNS
+Privacy & network|Tailscale|com.tailscale.ipn|graph|TAIL
+Privacy & network|ZeroTier One|com.zerotier.one|grid|ZERO
+VPN & proxy|ArgoVPN|com.filtershekanha.argovpn|compass|ARGO
+VPN & proxy|BeePass VPN|com.beepassvpn.free.vpn.secure|hex|BEE
+VPN & proxy|AirVPN Eddie|org.airvpn.eddie|wind|AIR
+VPN & proxy|RiseupVPN|se.leap.riseupvpn|arrow|RISE
+VPN & proxy|NymVPN|net.nymtech.nymvpn|network|NYM
+VPN & proxy|Calyx VPN|org.calyxinstitute.vpn|leaf|CALYX
+VPN & proxy|Secure VPN|com.fast.free.unblock.secure.vpn|shield|SECURE
+VPN & proxy|SuperVPN|com.jrzheng.supervpnfree,com.jrzheng.supervpnpayment|star|SUPER
+VPN & proxy|Urban VPN|com.urbanvpn.android|city|URBAN
+VPN & proxy|VPN Super Unlimited Proxy|com.free.vpn.super.hotspot.open|orbit|UNLIM
+VPN & proxy|VPN Gate Client|com.disoftware.android.vpngateclient|bridge|GATE
+VPN & proxy|Octohide VPN|octohide.vpn|octo|OCTO
+VPN & proxy|VPN.lat|com.vpn.lat|globe|LAT
+VPN & proxy|FortiClient VPN|com.fortinet.forticlient_vpn|castle|FORTI
+VPN & proxy|VPN Hotspot|be.mygod.vpnhotspot,be.mygod.vpnhotspot_foss|network|HOTSPOT
+VPN & proxy|NotVPN|com.notvpn,com.notvpn2|check|NOT
+VPN & proxy|SetupVPN|com.setupvpn.main|gear|SETUP
+VPN & proxy|Avira Phantom VPN|com.avira.vpn|ghost|PHANTOM
+VPN & proxy|VPN Monster|free.vpn.unblock.proxy.vpnmonster|mask|MONSTER
+Privacy & network|NextDNS|io.nextdns.NextDNS|filter|NEXT
+Privacy & network|Tor VPN|org.torproject.vpn|onion|TORVPN

@@ -1,0 +1,8 @@
+ComicScreen|com.viewer.comicscreen/com.viewer.comicscreen.ListActivity|ic_331_comic|f45c36|ab1935|ffdf43
+Flow|com.google.android.apps.labs.whisk/com.google.android.apps.labs.whisk.MainActivity|ic_331_flow|3275fa|26225d|6bf5da
+Hamrah-E-Aval|com.android.stk/com.android.stk.StkMain|ic_r192_hamrah_e_aval|5dd9d0|137ba9|ffca4b
+Hitman GO|com.squareenixmontreal.hitmango/com.squareenixmontreal.armory.ArmoryActivity|ic_r192_hitman_go|637683|192431|ef3447
+Muse|org.chromium.webapk.a7eb54835815c8a3b_v2/org.chromium.webapk.shell_apk.h2o.H2OOpaqueMainActivity|ic_331_muse|b260fa|452398|ffb4db
+Open SSTP Client|kittoku.osc/kittoku.osc.activity.MainActivity|ic_331_sstp|06b59c|005565|8ffdd5
+Psiphon|com.psiphon3/ca.psiphon.psiphon4.MainActivity|ic_device_psiphon|ff8956|cf3121|ffe082
+Teeny Titans 2|com.turner.ttgfigures2/com.unity3d.player.UnityPlayerActivity|ic_331_titans2|408ce3|241a75|ffce32

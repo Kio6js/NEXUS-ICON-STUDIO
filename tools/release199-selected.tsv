@@ -1,0 +1,129 @@
+PPSSPP Gold|org.ppsspp.ppssppgold|Emulators|controller|GOLD
+RetroArch Plus|com.retroarch.aarch64|Emulators|controller|RETRO+
+ePSXe|com.epsxe.ePSXe|Emulators|controller|PS1
+FPse|com.emulator.fpse|Emulators|controller|FPSE
+Redream|io.recompiled.redream|Emulators|controller|DREAM
+DOSBox Turbo|com.fishstix.dosbox|Emulators|terminal|DOS
+OpenTTD|org.openttd.sdl|Game ports|train|TTD
+Mindustry|io.anuke.mindustry|Games|chip|MIND
+Unciv|com.unciv.app|Games|castle|UNCIV
+Shattered Pixel Dungeon|com.shatteredpixel.shatteredpixeldungeon|Games|castle|SPD
+Cataclysm DDA|com.cleverraven.cataclysmdda|Game ports|castle|CDDA
+The Battle of Polytopia|air.com.midjiwan.polytopia|Games|planet|POLY
+Mini Metro|nz.co.codepoint.minimetro|Games|train|METRO
+Super Hexagon|com.distractionware.superhexagon|Games|target|HEX
+Threes!|vo.threes.exclaim|Games|blocks|THREES
+Baba Is You|org.hempuli.baba|Games|blocks|BABA
+GRIS|com.devolver.grispaid|Game ports|brush|GRIS
+Gorogoa|unity.Annapurna.Gorogoa|Games|blocks|GORO
+Donut County|com.annapurnainteractive.DonutCounty|Games|target|DONUT
+Florence|com.mountains.feathertop|Games|heart|FLO
+Monument Valley 2|com.ustwo.monumentvalley2|Games|castle|MV2
+The Room: Old Sins|com.FireproofStudios.TheRoom4|Games|cube|ROOM4
+The House of Da Vinci|com.bluebraingames.thehouseofdavinci|Games|gear|DAVINCI
+The House of Da Vinci 2|com.bluebraingames.thehouseofdavinci2|Games|gear|DAVINCI2
+Botanicula|air.com.amanitadesign.botanicula|Games|leaf|BOTANIC
+Machinarium|air.net.machinarium.Machinarium.GP|Game ports|gear|MACHI
+Samorost 3|amanita_design.samorost3.GP|Games|planet|SAM3
+CHUCHEL|air.com.amanitadesign.chuchel.gp|Games|planet|CHUCHEL
+Reigns|com.devolver.reigns|Games|crown|REIGNS
+Reigns: Her Majesty|com.devolver.reigns2|Games|crown|MAJESTY
+Reigns: Game of Thrones|com.devolver.reignsGot|Games|crown|GOT
+Kingdom Two Crowns|com.rawfury.kingdom2crowns|Game ports|crown|KINGDOM
+Bad North|com.PlausibleConcept.BadNorthFull|Game ports|helmet|NORTH
+Kingdom Rush|com.ironhidegames.android.kingdomrush|Games|castle|RUSH
+Kingdom Rush Frontiers|com.ironhidegames.android.kingdomrushfrontiers|Games|castle|FRONTIER
+Microsoft Defender|com.microsoft.scmx|Privacy & network|shield|DEFEND
+Microsoft Lists|com.microsoft.lists.public|Professional tools|check|LISTS
+Microsoft Remote Desktop|com.microsoft.rdc.androidx|Professional tools|remote|RDP
+Microsoft SwiftKey Beta|com.touchtype.swiftkey.beta|Professional tools|grid|SWIFT
+Microsoft Power BI|com.microsoft.powerbim|Professional tools|slide|BI
+Microsoft Whiteboard|com.microsoft.whiteboard.publicpreview|Professional tools|brush|BOARD
+Amazon Seller|com.amazon.sellermobile.android|Professional tools|cart|SELLER
+Firefox Focus|org.mozilla.focus|Privacy & network|shield|FOCUS
+Firefox Klar|org.mozilla.klar|Privacy & network|shield|KLAR
+DuckDuckGo|com.duckduckgo.mobile.android|Privacy & network|search|DUCK
+Brave Beta|com.brave.browser_beta|Privacy & network|shield|BRAVE
+Brave Nightly|com.brave.browser_nightly|Privacy & network|planet|BRAVE N
+Bitwarden Authenticator|com.bitwarden.authenticator|Privacy & network|lock|BW AUTH
+Ente Auth|io.ente.auth|Privacy & network|lock|ENTE
+2FAS Auth|com.twofasapp|Privacy & network|lock|2FAS
+Proton Pass|proton.android.pass|Privacy & network|lock|PASS
+Proton Drive|me.proton.android.drive|Privacy & network|folder|DRIVE
+Proton Calendar|me.proton.android.calendar|Privacy & network|calendar|PROTON
+Standard Notes|com.standardnotes|Professional tools|doc|STD
+Notesnook|com.streetwriters.notesnook|Professional tools|book|NOTES
+Joplin|net.cozic.joplin|Professional tools|doc|JOPLIN
+Obsidian|md.obsidian|Professional tools|book|OBSIDIAN
+Logseq|com.logseq.app|Professional tools|book|LOGSEQ
+AnkiDroid|com.ichi2.anki|Professional tools|card|ANKI
+Mimo|com.getmimo|Developer tools|terminal|MIMO
+Sololearn|com.sololearn|Developer tools|terminal|SOLO
+Dcoder|com.paprbit.dcoder|Developer tools|terminal|DCODE
+Code Editor|com.rhmsoft.code|Developer tools|doc|CODE
+ConnectBot|org.connectbot|Developer tools|terminal|SSH
+JuiceSSH|com.sonelli.juicessh|Developer tools|terminal|JUICE
+Hacker's Keyboard|org.pocketworkstation.pckeyboard|Developer tools|grid|KEYS
+Ampere|com.gombosdev.ampere|Professional tools|chip|AMP
+Castro|com.itemstudio.castro|Professional tools|chip|CASTRO
+MiXplorer Silver|com.mixplorer.silver|Professional tools|folder|MIX
+Total Commander|com.ghisler.android.TotalCommander|Professional tools|folder|TOTAL
+FX File Explorer|nextapp.fx|Professional tools|folder|FX
+RAR|com.rarlab.rar|Professional tools|zip|RAR
+7Zipper|org.joa.zipperplus7|Professional tools|zip|7ZIP
+Syncthing-Fork|com.github.catfriend1.syncthingandroid|Privacy & network|transfer|SYNC
+Fing|com.overlook.android.fing|Privacy & network|globe|FING
+Sony Creators App|jp.co.sony.ips.portalapp|Media & creative|camera|CREATOR
+Sony Sound Connect|com.sony.songpal.mdr|Media & creative|remote|SOUND
+Sony Imaging Edge Mobile|com.sony.playmemories.mobile|Media & creative|camera|EDGE
+Sony Music Center|com.sony.songpal|Media & creative|play|SONG
+Camera FV-5|com.flavionet.android.camera.pro|Media & creative|camera|FV5
+ProShot|com.riseupgames.proshot2|Media & creative|camera|PROSHOT
+Filmora|com.wondershare.filmorago|Media & creative|film|FILMORA
+KineMaster|com.nexstreaming.app.kinemasterfree|Media & creative|film|KINE
+Alight Motion|com.alightcreative.motion|Media & creative|film|ALIGHT
+Polish|photo.editor.photoeditor.photoeditorpro|Media & creative|brush|POLISH
+PhotoRoom|com.photoroom.app|Media & creative|camera|ROOM
+ibis Paint X|jp.ne.ibis.ibispaintx.app|Media & creative|brush|IBIS
+Infinite Painter|com.brakefield.painter|Media & creative|brush|PAINTER
+Sketchbook|com.adsk.sketchbook|Media & creative|brush|SKETCH
+Krita|org.krita|Media & creative|brush|KRITA
+FL Studio Mobile|com.imageline.FLM|Media & creative|play|FL
+BandLab|com.bandlab.bandlab|Media & creative|play|BANDLAB
+Koala Sampler|com.elf.koalasampler|Media & creative|play|KOALA
+Musicolet|in.krosbits.musicolet|Media & creative|play|MUSIC
+AIMP|com.aimp.player|Media & creative|play|AIMP
+USB Audio Player PRO|com.extreamsd.usbaudioplayerpro|Media & creative|play|UAPP
+Symfonium|app.symfonik.music.player|Media & creative|play|SYMF
+Plexamp|tv.plex.labs.plexamp|Media & creative|play|PLEXAMP
+AntennaPod|de.danoeh.antennapod|Media & creative|remote|POD
+Podcast Addict|com.bambuna.podcastaddict|Media & creative|remote|PODCAST
+Google One|com.google.android.apps.subscriptions.red|Global|cloud|ONE
+Google Arts & Culture|com.google.android.apps.cultural|Global|book|ART
+Google Fit|com.google.android.apps.fitness|Global|heart|FIT
+Google Opinion Rewards|com.google.android.apps.paidtasks|Global|card|REWARDS
+Google News|com.google.android.apps.magazines|Global|doc|NEWS
+Google Go|com.google.android.apps.searchlite|Global|search|GO
+Microsoft Family Safety|com.microsoft.familysafety|Global|shield|FAMILY
+Amazon Alexa|com.amazon.dee.app|Global|chat|ALEXA
+Amazon Photos|com.amazon.clouddrive.photos|Global|camera|PHOTOS
+Thunderbird|net.thunderbird.android|Global|mail|TBIRD
+Vivaldi Snapshot|com.vivaldi.browser.snapshot|Global|globe|VIVALDI
+Samsung Internet Beta|com.sec.android.app.sbrowser.beta|Global|globe|BETA
+Samsung Global Goals|com.samsung.sree|Global|planet|GOALS
+LG ThinQ|com.lgeha.nuts|Global|home|THINQ
+Nothing Community|com.nothing.community|Global|chat|N COM
+Xiaomi Home|com.xiaomi.smarthome|Global|home|MI HOME
+Zepp Life|com.xiaomi.hm.health|Global|heart|ZEPP
+Mi Fitness|com.xiaomi.wearable|Global|heart|MI FIT
+Huawei Health|com.huawei.health|Global|heart|HEALTH
+Huawei AI Life|com.huawei.smarthome|Global|home|AI LIFE
+Garmin Connect|com.garmin.android.apps.connectmobile|Global|heart|GARMIN
+Fitbit|com.fitbit.FitbitMobile|Global|heart|FITBIT
+Strava|com.strava|Global|pin|STRAVA
+Nike Run Club|com.nike.plusone|Global|heart|NRC
+Adidas Running|com.runtastic.android|Global|heart|RUN
+MyFitnessPal|com.myfitnesspal.android|Global|food|MFP
+YAZIO|com.yazio.android|Global|food|YAZIO
+Komoot|de.komoot.android|Global|pin|KOMOOT
+AllTrails|com.alltrails.alltrails|Global|leaf|TRAILS

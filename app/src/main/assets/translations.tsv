@@ -1,0 +1,880 @@
+Settings|تنظیمات|Настройки
+Appearance|ظاهر برنامه|Внешний вид
+Theme|پوسته|Тема
+Font|فونت|Шрифт
+Language|زبان|Язык
+Color mode|حالت رنگ|Цветовой режим
+Accent color|رنگ تأکیدی|Акцентный цвет
+Animations|انیمیشن‌ها|Анимации
+Gallery layout|چیدمان گالری|Вид галереи
+Icon shape preview|پیش‌نمایش شکل آیکون|Форма предпросмотра
+Splash screen|صفحه آغازین|Экран запуска
+Presets|پروفایل‌های آماده|Профили
+Live preview|پیش‌نمایش زنده|Предпросмотр
+Apply changes|اعمال تغییرات|Применить изменения
+Reset to defaults|بازنشانی پیش‌فرض‌ها|Сбросить настройки
+Import font|وارد کردن فونت|Импорт шрифта
+Import profile|وارد کردن پروفایل|Импорт профиля
+Export profile|خروجی پروفایل|Экспорт профиля
+Profile exported|پروفایل ذخیره شد|Профиль сохранён
+Profile imported|پروفایل وارد شد|Профиль импортирован
+Font imported|فونت وارد شد|Шрифт импортирован
+Invalid font file|فایل فونت نامعتبر است|Недопустимый файл шрифта
+Invalid profile|پروفایل نامعتبر است|Недопустимый профиль
+Recommended|پیشنهادی|Рекомендуемый
+System default|پیش‌فرض سیستم|Системный
+Classic Sans|کلاسیک (رترو)|Classic Sans
+Google Sans|گوگل سنس|Google Sans
+Shabnam|شبنم|Shabnam
+Custom font|فونت دلخواه|Свой шрифт
+System|سیستم|Системный
+Light|خفیف|Лёгкое
+Dark|تیره|Тёмный
+Dynamic|پویا|Динамический
+Blue|آبی|Синий
+Green|سبز|Зелёный
+Purple|بنفش|Фиолетовый
+Orange|نارنجی|Оранжевый
+Rose|صورتی|Розовый
+Monochrome|تک‌رنگ|Монохромный
+Swing|نوسانی|Маятник
+Smooth|روان|Плавная
+Classic|کلاسیک|Классическая
+Off|خاموش|Выключено
+Compact|فشرده|Компактный
+Comfortable|معمولی|Стандартный
+Large|بزرگ|Крупный
+Original|اصلی|Оригинал
+Round|گرد|Круглая
+Rounded square|مربع گرد|Скруглённый квадрат
+Studio|استودیو|Студия
+Minimal|ساده|Минимальный
+Classic Era|دوران کلاسیک|Классическая эпоха
+Pixel Experience|تجربه پیکسل|Стиль Pixel
+Midnight|نیمه‌شب|Полночь
+Persian Edition|نسخه فارسی|Персидский стиль
+Personalization|شخصی‌سازی|Персонализация
+Preview only; launcher icons remain unchanged.|فقط پیش‌نمایش؛ آیکون‌های لانچر تغییر نمی‌کنند.|Только предпросмотр; значки лаунчера не меняются.
+Choose a font|انتخاب فونت|Выбор шрифта
+Choose a language|انتخاب زبان|Выбор языка
+Choose a theme|انتخاب پوسته|Выбор темы
+Choose an icon|انتخاب آیکون|Выберите значок
+Apply pack|اعمال بسته آیکون|Применить набор
+Apply|اعمال|Применить
+Installed apps|برنامه‌های نصب‌شده|Установленные приложения
+Search icons|جست‌وجوی آیکون‌ها|Поиск значков
+Clear search|پاک کردن جست‌وجو|Очистить поиск
+Categories|دسته‌بندی‌ها|Категории
+Find a category|جست‌وجوی دسته‌بندی|Найти категорию
+All icons|همه آیکون‌ها|Все значки
+Favorites|علاقه‌مندی‌ها|Избранное
+What's new|تازه‌ها|Новинки
+Gaming|بازی‌ها و شبیه‌سازها|Игры и эмуляторы
+Power tools|ابزارهای حرفه‌ای|Расширенные инструменты
+Connectivity|ارتباطات و شبکه|Связь и сеть
+Collections|مجموعه‌ها|Коллекции
+Device brands|برندهای گوشی|Марки устройств
+Games|بازی‌ها|Игры
+Game ports|بازی‌های پورت‌شده|Порты игр
+Emulators|شبیه‌سازها|Эмуляторы
+Nintendo emulators|شبیه‌سازهای نینتندو|Эмуляторы Nintendo
+Arcade emulators|شبیه‌سازهای آرکید|Аркадные эмуляторы
+Shizuku & companion|شیزوکو و ابزارهای همراه|Shizuku и дополнения
+Root tools|ابزارهای روت|Инструменты root
+Professional tools|ابزارهای تخصصی|Профессиональные инструменты
+Developer tools|ابزارهای توسعه‌دهنده|Инструменты разработчика
+Telegram clients|کلاینت‌های تلگرام|Клиенты Telegram
+VPN & proxy|وی‌پی‌ان و پراکسی|VPN и прокси
+Privacy & network|حریم خصوصی و شبکه|Приватность и сеть
+Phone|گوشی|Телефон
+Tablet|تبلت|Планшет
+Third-party|برنامه‌های متفرقه|Сторонние приложения
+Global|جهانی|Мировые приложения
+Iranian apps|برنامه‌های ایرانی|Иранские приложения
+Media & creative|رسانه و خلاقیت|Медиа и творчество
+Retro additions|افزوده‌های رترو|Ретро-дополнения
+Device additions|افزوده‌های دستگاه|Дополнения для устройств
+Archive extras|افزوده‌های آرشیو|Архивные значки
+No matching categories|دسته‌ای پیدا نشد|Категории не найдены
+No matching icons|آیکونی پیدا نشد|Значки не найдены
+No favorites yet|هنوز آیکونی به علاقه‌مندی‌ها اضافه نشده|Пока нет избранных значков
+Browse all|مشاهده همه|Показать все
+Add to favorites|افزودن به علاقه‌مندی‌ها|Добавить в избранное
+Remove from favorites|حذف از علاقه‌مندی‌ها|Убрать из избранного
+%s icons|%s آیکون|%s значков
+%s of %s|%s از %s|%s из %s
+%s of %s icons|%s از %s آیکون|%s из %s значков
+Close|بستن|Закрыть
+Cancel|لغو|Отмена
+Select|انتخاب|Выбрать
+Gallery|گالری|Галерея
+Installed|نصب‌شده‌ها|Установленные
+Backup|پشتیبان‌گیری|Резервная копия
+About|درباره|О программе
+About Nexus Retro|درباره نکسوس رترو|О Nexus Retro
+Apply icon pack|اعمال بسته آیکون|Применить набор значков
+Launcher guide|راهنمای لانچر|Руководство по лаунчеру
+Launcher setup guide|راهنمای تنظیم لانچر|Настройка лаунчера
+Icon pack|بسته آیکون|Набор значков
+Export brand-specific ZIP|خروجی ZIP بر اساس برند|ZIP по марке телефона
+Icon collection|مجموعه آیکون‌ها|Коллекция значков
+Version|نسخه|Версия
+Offline|آفلاین|Офлайн
+Activity coverage|پوشش اکتیویتی‌ها|Покрытие активностей
+Mapped|نگاشت‌شده|Сопоставлено
+Suggested|پیشنهادی|Предложено
+Missing|بدون آیکون|Отсутствует
+Exact component mapping|نگاشت دقیق کامپوننت|Точное сопоставление
+Package suggestion / missing activity|پکیج پیشنهادی / اکتیویتی نامشخص|Предложение пакета / нет активности
+No automatic mapping|بدون نگاشت خودکار|Нет автосопоставления
+Checking installed apps…|در حال بررسی برنامه‌ها…|Проверка приложений…
+Could not list installed apps.|نمایش برنامه‌ها ناموفق بود.|Не удалось получить список приложений.
+Retry|تلاش مجدد|Повторить
+%s mapped · %s suggested · %s missing|%s نگاشت · %s پیشنهادی · %s بدون آیکون|%s сопоставлено · %s предложено · %s отсутствует
+All (%s)|همه (%s)|Все (%s)
+Unmapped (%s)|بدون نگاشت (%s)|Без значка (%s)
+No visible launcher activities.|اکتیویتی قابل مشاهده‌ای وجود ندارد.|Нет доступных активностей лаунчера.
+All visible launcher activities are mapped.|همه اکتیویتی‌های قابل مشاهده نگاشت شده‌اند.|Все доступные активности сопоставлены.
+No entries.|موردی وجود ندارد.|Нет записей.
+Copy unmapped|کپی موارد بدون نگاشت|Копировать несопоставленные
+Refresh|تازه‌سازی|Обновить
+Browse|مرور|Обзор
+View icon|مشاهده آیکون|Открыть значок
+Review unmapped apps|بررسی برنامه‌های بدون نگاشت|Проверка несопоставленных
+Copy|کپی|Копировать
+Report copied|گزارش کپی شد|Отчёт скопирован
+Clipboard unavailable|حافظه موقت در دسترس نیست|Буфер обмена недоступен
+Only app labels and launcher component names are included. Nothing is transmitted automatically.|فقط نام برنامه و کامپوننت لانچر درج می‌شود. هیچ داده‌ای خودکار ارسال نمی‌شود.|Только названия приложений и компонентов лаунчера. Ничего не отправляется автоматически.
+No unmapped launcher activities.|اکتیویتی بدون نگاشت وجود ندارد.|Нет несопоставленных активностей.
+Pick a gallery icon manually.|آیکون را به‌صورت دستی از گالری انتخاب کنید.|Выберите значок вручную.
+Suggested icon:|آیکون پیشنهادی:|Предлагаемый значок:
+Back to settings|بازگشت به تنظیمات|Назад к настройкам
+Back to gallery|بازگشت به گالری|Назад в галерею
+Icons|آیکون‌ها|Значки
+Packages|پکیج‌ها|Пакеты
+Activities|اکتیویتی‌ها|Активности
+Exact launcher mappings and package suggestions are counted separately.|نگاشت‌های دقیق و پکیج‌های پیشنهادی جداگانه شمرده می‌شوند.|Точные сопоставления и предложения пакетов учитываются отдельно.
+Offline by design|آفلاین از ابتدا|Работает офлайн
+No ads, trackers, network permissions, or root access.|بدون تبلیغ، ردیابی، مجوز اینترنت یا روت.|Без рекламы, трекеров, доступа к сети или root.
+Artwork & source credits|اعتبار تصاویر و منابع|Авторы и источники
+Credits unavailable|اعتبار منابع در دسترس نیست|Сведения об авторах недоступны
+Made by Kiyarash Farhid|ساخته کیارش فرهید|Создал Kiyarash Farhid
+Do not copy without the developer’s permission.|بدون اجازه توسعه‌دهنده کپی نکنید.|Не копируйте без разрешения разработчика.
+All rights reserved.|تمام حقوق محفوظ است.|Все права защищены.
+Telegram ID: @linuxzte|تلگرام: @linuxzte|Telegram: @linuxzte
+Copy Telegram ID|کپی شناسه تلگرام|Копировать Telegram ID
+Telegram ID copied|شناسه تلگرام کپی شد|Telegram ID скопирован
+Third-party artwork and marks retain their respective rights.|حقوق تصاویر و علائم متعلق به صاحبان آن‌هاست.|Права на сторонние изображения и знаки сохраняются за владельцами.
+Phone brand|برند گوشی|Марка телефона
+Image format|فرمت تصویر|Формат изображения
+WebP · compact|WebP · کم‌حجم|WebP · компактный
+PNG · compatible|PNG · سازگار|PNG · совместимый
+Both formats are lossless. WebP keeps the original compact files; PNG works with more image tools.|هر دو فرمت بدون افت کیفیت هستند. WebP کم‌حجم و PNG سازگارتر است.|Оба формата без потерь. WebP компактнее, PNG совместим с большим числом редакторов.
+Prepare ZIP|آماده‌سازی ZIP|Подготовить ZIP
+Preparing…|در حال آماده‌سازی…|Подготовка…
+Save ZIP to phone|ذخیره ZIP در گوشی|Сохранить ZIP
+Choose location…|انتخاب محل ذخیره…|Выбор папки…
+Saving…|در حال ذخیره…|Сохранение…
+Create another ZIP|ایجاد ZIP جدید|Создать другой ZIP
+Discard prepared ZIP|حذف ZIP آماده|Удалить подготовленный ZIP
+Select phone brand|انتخاب برند گوشی|Выбрать марку телефона
+Exports the pack's artwork and static mappings, not your installed apps or personal data. Choose a destination with Android’s file picker. The ZIP is not an installable icon pack.|فقط تصاویر و نگاشت‌ها خروجی گرفته می‌شوند، نه داده‌های شخصی. مقصد را انتخاب کنید. ZIP بسته قابل نصب نیست.|Экспортируются изображения и сопоставления, не приложения и личные данные. Выберите папку. ZIP не является установочным пакетом.
+Prepare a ZIP and verify its contents before saving.|ZIP را آماده و پیش از ذخیره بررسی کنید.|Подготовьте ZIP и проверьте содержимое перед сохранением.
+This phone: %s · %s|این گوشی: %s · %s|Это устройство: %s · %s
+Backup (%s)|پشتیبان‌گیری (%s)|Резервная копия (%s)
+%s included · %s excluded|%s شامل · %s حذف‌شده|%s включено · %s исключено
+%s shared + %s brand-specific|%s مشترک + %s مخصوص برند|%s общих + %s для марки
+Shared collection only; no dedicated artwork for this profile yet.|فقط مجموعه مشترک؛ هنوز طرح اختصاصی ندارد.|Только общая коллекция; специальных значков пока нет.
+No file picker available|انتخاب‌گر فایل در دسترس نیست|Выбор файлов недоступен
+Prepared ZIP unavailable; prepare again.|ZIP آماده در دسترس نیست؛ دوباره آماده کنید.|ZIP недоступен; подготовьте снова.
+Prepared ZIP unavailable|ZIP آماده در دسترس نیست|Подготовленный ZIP недоступен
+PNG exported|فایل PNG ذخیره شد|PNG экспортирован
+Export PNG|خروجی PNG|Экспорт PNG
+Export failed:|خطا در خروجی:|Ошибка экспорта:
+Unable to open Nexus Retro|باز کردن نکسوس رترو ناموفق بود|Не удалось открыть Nexus Retro
+Could not load the icon catalog:|بارگذاری کاتالوگ آیکون ناموفق بود:|Не удалось загрузить каталог значков:
+Apply Nexus Retro|اعمال نکسوس رترو|Применить Nexus Retro
+Home app settings|تنظیمات لانچر|Настройки лаунчера
+Open your launcher settings manually|تنظیمات لانچر را دستی باز کنید|Откройте настройки лаунчера вручную
+Nothing Launcher: long-press an empty part of the home screen and open Customization / Icon Pack. Select Default first, then Nexus Retro Icons again to refresh cached icons. (Labels vary by Nothing OS version.)\n\nOther launchers: open the icon pack or appearance settings, select Nexus Retro Icons, then apply.\n\nSamsung One UI: open Good Lock → Theme Park → Icon → Create new → Icon pack, if your Theme Park version supports external packs. Select Nexus Retro Icons and apply the theme.\n\nManual: use the launcher's Edit icon menu to choose another variant. You can also export a PNG from the gallery.\n\nAndroid does not let ordinary apps replace every system icon directly. This pack includes legacy rounded fallback layers for unlisted apps; launchers may ignore those. Report unmapped apps for exact coverage.|در Nothing Launcher روی فضای خالی صفحه اصلی نگه دارید و Customization / Icon Pack را باز کنید. ابتدا Default و سپس Nexus Retro Icons را انتخاب کنید.\n\nدر سایر لانچرها تنظیمات ظاهر یا Icon Pack را باز کرده و بسته را اعمال کنید.\n\nدر سامسونگ با Good Lock و Theme Park بسته را انتخاب کنید (در صورت پشتیبانی نسخه).\n\nبرای تغییر دستی از Edit icon یا خروجی PNG استفاده کنید. اندروید اجازه تغییر مستقیم همه آیکون‌ها را به برنامه عادی نمی‌دهد. موارد بدون نگاشت را گزارش دهید.|В Nothing Launcher удерживайте пустое место рабочего стола и откройте Customization / Icon Pack. Сначала выберите Default, затем Nexus Retro Icons.\n\nВ других лаунчерах откройте настройки внешнего вида или наборов значков и примените Nexus Retro.\n\nВ Samsung используйте Good Lock → Theme Park → Icon → Icon pack, если версия поддерживает внешние наборы.\n\nДля ручной настройки используйте Edit icon или экспорт PNG. Android не позволяет обычному приложению напрямую заменить все значки. Сообщайте о несопоставленных значках.
+Theme, font, language & motion|پوسته، فونت، زبان و انیمیشن|Тема, шрифт, язык и анимация
+Selected|انتخاب‌شده|Выбрано
+Choose a ZIP destination|محل ذخیره ZIP را انتخاب کنید|Выберите место сохранения ZIP
+Archive ready. Choose where to save it.|فایل آماده است؛ محل ذخیره را انتخاب کنید.|Архив готов. Выберите место сохранения.
+Saving ZIP to selected location…|در حال ذخیره ZIP…|Сохранение ZIP…
+Cancelling…|در حال لغو…|Отмена…
+Prepared archive discarded|فایل آماده حذف شد|Подготовленный архив удалён
+Prepared ZIP recovered. Verify again on save.|فایل آماده بازیابی شد؛ هنگام ذخیره بررسی می‌شود.|ZIP восстановлен. Проверка при сохранении.
+Writing and checking archive…|در حال نوشتن و بررسی فایل…|Создание и проверка архива…
+Verifying ZIP integrity…|در حال بررسی سلامت ZIP…|Проверка целостности ZIP…
+ZIP verified. Save it to your phone.|ZIP بررسی شد؛ آن را ذخیره کنید.|ZIP проверен. Сохраните на телефон.
+Backup cancelled|پشتیبان‌گیری لغو شد|Резервное копирование отменено
+Checking saved file…|در حال بررسی فایل ذخیره شده…|Проверка сохранённого файла…
+ZIP saved and verified.|ZIP ذخیره و تأیید شد.|ZIP сохранён и проверен.
+ZIP saved. Storage provider did not permit readback; archive was verified before saving.|ZIP ذخیره شد؛ بررسی قبل از ذخیره انجام شد.|ZIP сохранён; архив проверен до сохранения.
+Dynamic color|رنگ‌های پویا|Динамические цвета
+Retro metal|فلز رترو|Ретро-металл
+Soft minimalism|مینیمالیسم نرم|Мягкий минимализм
+Fluid color|رنگ‌های سیال|Плавные цвета
+Industrial monochrome|تک‌رنگ صنعتی|Индустриальный монохром
+Recommended for this phone|پیشنهادی برای این گوشی|Рекомендуется для этого телефона
+Void controls|تنظیمات Void|Настройки Void
+Pure black|مشکی خالص|Чистый чёрный
+Black background in dark mode|پس‌زمینه مشکی در حالت تاریک|Чёрный фон в тёмном режиме
+Dot matrix|حروف نقطه‌ای|Точечная матрица
+Dot lettering for Nexus brand|حروف نقطه‌ای نشان Nexus|Точечные буквы бренда Nexus
+Signal red|قرمز سیگنال|Красный сигнал
+Red status and progress accents|رنگ قرمز وضعیت و پیشرفت|Красные акценты состояния и прогресса
+Mono preview|پیش‌نمایش تک‌رنگ|Монохромный просмотр
+Grayscale in the gallery only|سیاه‌وسفید فقط در گالری|Оттенки серого только в галерее
+Haptic feedback|بازخورد لرزشی|Тактильный отклик
+On|روشن|Вкл.
+Theme default|پیش‌فرض پوسته|По умолчанию для темы
+Flow|سیال|Поток
+Signal|سیگنال|Сигнал
+Identity Edition|نسخه هویت|Издание «Идентичность»
+Theme / dynamic|رنگ پوسته یا پویا|Цвет темы / динамический
+Material You|متریال یو|Material You
+Nexus Steel|نکسوس استیل|Нексус Стил
+Nexus Silk|نکسوس سیلک|Нексус Силк
+Nexus Aqua|نکسوس آکوا|Нексус Аква
+Nexus Void|نکسوس وُید|Нексус Войд
+Nexus Retro Icons|آیکون‌های نکسوس رترو|Значки Нексус Ретро
+Nexus Retro|نکسوس رترو|Нексус Ретро
+Nexus Studio|استودیو نکسوس|Студия Нексус
+Made by Kiyarash|ساخته کیارش|Создал Кияраш
+English|انگلیسی|Английский
+Persian|فارسی|Персидский
+Russian|روسی|Русский
+Automatic theme|پوسته خودکار|Автоматическая тема
+Follow this phone|متناسب با این گوشی|По модели устройства
+Automatic · %s|خودکار · %s|Авто · %s
+Detected: %s · %s|گوشی: %s · %s|Устройство: %s · %s
+Select manually to disable automatic switching.|انتخاب دستی، تغییر خودکار را غیرفعال می‌کند.|Ручной выбор отключает автоматическую смену.
+Display names use your selected language.|نام‌های نمایشی بر اساس زبان انتخابی هستند.|Названия отображаются на выбранном языке.
+Theme controls|تنظیمات پوسته|Настройки темы
+Version %s|نسخه %s|Версия %s
+%s · Offline|%s · آفلاین|%s · Офлайн
+%s icons · %s packages\n%s component mappings|%s آیکون · %s پکیج\n%s نگاشت کامپوننت|%s значков · %s пакетов\n%s сопоставлений компонентов
+%s of %s mapped|%s از %s نگاشت شده|%s из %s сопоставлено
+Backup progress: %s|پیشرفت پشتیبان‌گیری: %s|Ход резервного копирования: %s
+Preparing archive…|در حال آماده‌سازی آرشیو…|Подготовка архива…
+Cancelled|لغو شد|Отменено
+Could not prepare ZIP:|آماده‌سازی ZIP ناموفق بود:|Не удалось подготовить ZIP:
+Save failed. Try another location; check for an incomplete file.|ذخیره ناموفق بود. محل دیگری انتخاب کنید و فایل ناقص را بررسی کنید.|Не удалось сохранить. Выберите другое место и проверьте неполный файл.
+No output stream|مسیر خروجی در دسترس نیست|Нет потока вывода
+Could not decode icon|خواندن آیکون ناموفق بود|Не удалось декодировать значок
+PNG encode failed|ساخت PNG ناموفق بود|Не удалось закодировать PNG
+Private cache unavailable|حافظه موقت خصوصی در دسترس نیست|Приватный кэш недоступен
+Invalid or duplicate resource name|نام منبع نامعتبر یا تکراری است|Недопустимое или повторяющееся имя ресурса
+Unsupported original icon format|فرمت آیکون اصلی پشتیبانی نمی‌شود|Формат исходного значка не поддерживается
+Empty backup selection|هیچ آیکونی برای پشتیبان‌گیری انتخاب نشده|Нет значков для резервной копии
+Recovered ZIP contents differ|محتوای ZIP بازیابی‌شده متفاوت است|Содержимое восстановленного ZIP отличается
+Storage provider unavailable|ارائه‌دهنده فضای ذخیره‌سازی در دسترس نیست|Хранилище недоступно
+Saved size differs from prepared archive|اندازه فایل ذخیره‌شده با آرشیو آماده متفاوت است|Размер файла отличается от подготовленного архива
+Saved file did not match prepared ZIP|فایل ذخیره‌شده با ZIP آماده مطابقت ندارد|Сохранённый файл не совпадает с подготовленным ZIP
+Missing icon resource:|منبع آیکون یافت نشد:|Ресурс значка не найден:
+Cannot decode|رمزگشایی ممکن نیست|Не удалось декодировать
+PNG encoding failed:|تبدیل به PNG ناموفق بود:|Ошибка кодирования PNG:
+Nothing / CMF|ناثینگ / سی‌ام‌اف|Nothing / CMF
+Samsung|سامسونگ|Samsung
+Xiaomi / Redmi / POCO|شیائومی / ردمی / پوکو|Xiaomi / Redmi / POCO
+Xiaomi & Redmi|شیائومی و ردمی|Xiaomi и Redmi
+OnePlus OPPO Realme|وان‌پلاس، اوپو و ریلمی|OnePlus, OPPO и Realme
+OnePlus, OPPO & realme|وان‌پلاس، اوپو و ریلمی|OnePlus, OPPO и realme
+OnePlus / OPPO / Realme|وان‌پلاس، اوپو و ریلمی|OnePlus / OPPO / Realme
+OnePlus|وان‌پلاس|OnePlus
+OPPO|اوپو|OPPO
+Vivo|ویوو|Vivo
+vivo / iQOO|ویوو / آیکو|vivo / iQOO
+Google Pixel|گوگل پیکسل|Google Pixel
+Motorola|موتورولا|Motorola
+Sony|سونی|Sony
+Huawei|هواوی|Huawei
+HONOR|آنر|HONOR
+ASUS|ایسوس|ASUS
+Nokia / HMD|نوکیا / اچ‌ام‌دی|Nokia / HMD
+Universal (other brands)|عمومی (برندهای دیگر)|Универсальный (другие марки)
+Full collection|مجموعه کامل|Полная коллекция
+All|همه|Все
+%s icon|%s آیکون|%s значок
+%s icons (few)|%s آیکون|%s значка
+label:uncropped|بدون برش|Без обрезки
+label:iPhone|نسخه آیفون|для iPhone
+label:iPad|نسخه آیپد|для iPad
+label:iTunes Artwork|طرح آیتونز|Обложка iTunes
+label:Settings|تنظیمات|Настройки
+label:red|قرمز|Красный
+label:Dev|توسعه‌دهنده|Для разработчиков
+label:Beta|آزمایشی|Бета
+label:Preview|پیش‌نمایش|Предпросмотр
+label:Android port|پورت اندروید|Порт Android
+label:standalone|مستقل|Автономный
+label:2x|۲ برابر|2×
+label:Definitive Edition|نسخه نهایی|Definitive Edition
+label:Anniversary Edition|نسخه سالگرد|Юбилейное издание
+label:Share Sheet|منوی اشتراک‌گذاری|Меню «Поделиться»
+label:Files|فایل‌ها|Файлы
+label:Passwords|گذرواژه‌ها|Пароли
+label:worse|کیفیت پایین‌تر|Низкое качество
+icon:AirPort Utility|ابزار AirPort|Утилита AirPort
+icon:App Store|اپ استور|App Store
+icon:Apple Store|فروشگاه اپل|Apple Store
+icon:Calculator|ماشین حساب|Калькулятор
+icon:Calendar|تقویم|Календарь
+icon:Camera|دوربین|Камера
+icon:Cards|کارت‌ها|Открытки
+icon:Clock|ساعت|Часы
+icon:Compass|قطب‌نما|Компас
+icon:Contacts|مخاطبان|Контакты
+icon:FaceTime|فیس‌تایم|FaceTime
+icon:Find Friends|پیدا کردن دوستان|Найти друзей
+icon:Find iPhone|پیدا کردن آیفون|Найти iPhone
+icon:Game Center|مرکز بازی|Game Center
+icon:Mail|ایمیل|Почта
+icon:Maps|نقشه‌ها|Карты
+icon:Messages|پیام‌ها|Сообщения
+icon:Music|موسیقی|Музыка
+icon:Newsstand|دکه مطبوعات|Киоск
+icon:Notes|یادداشت‌ها|Заметки
+icon:Passbook|کیف کارت‌ها|Passbook
+icon:Phone|تلفن|Телефон
+icon:Photos|تصاویر|Фото
+icon:Podcasts|پادکست‌ها|Подкасты
+icon:Reminders|یادآورها|Напоминания
+icon:Remote|کنترل از راه دور|Пульт
+icon:Settings|تنظیمات|Настройки
+icon:Stocks|بورس|Акции
+icon:Videos|ویدیوها|Видео
+icon:Voice Memos|ضبط صدا|Диктофон
+icon:Weather|آب و هوا|Погода
+icon:Weather Celsius|آب و هوا (سلسیوس)|Погода (°C)
+icon:Photo Booth|غرفه عکس|Photo Booth
+icon:Apple Support|پشتیبانی اپل|Поддержка Apple
+icon:Apple Music for Artists|اپل موزیک هنرمندان|Apple Music для артистов
+icon:Apple TV Remote|کنترل اپل تی‌وی|Пульт Apple TV
+icon:Apple Watch|اپل واچ|Apple Watch
+icon:Apple Vision Pro|اپل ویژن پرو|Apple Vision Pro
+icon:Business|کسب‌وکار|Бизнес
+icon:Business Essentials|ابزارهای کسب‌وکار|Business Essentials
+icon:Classical|موسیقی کلاسیک|Классическая музыка
+icon:Classroom|کلاس درس|Класс
+icon:Code Scanner|اسکنر کد|Сканер кодов
+icon:Configurator|پیکربندی|Конфигуратор
+icon:Directory|دفترچه|Каталог
+icon:Feedback Assistant|دستیار بازخورد|Ассистент обратной связи
+icon:Fitness|تناسب اندام|Фитнес
+icon:Freeform|تخته آزاد|Freeform
+icon:Fx Rates|نرخ ارز|Курсы валют
+icon:Grapher|رسم نمودار|Построение графиков
+icon:Health|سلامت|Здоровье
+icon:Healthbook|دفتر سلامت|Healthbook
+icon:Home|خانه|Дом
+icon:Home 2|خانه (۲)|Дом (2)
+icon:Invites|دعوت‌نامه‌ها|Приглашения
+icon:iOS Diagnostics|عیب‌یابی iOS|Диагностика iOS
+icon:iOS Updater|به‌روزرسان iOS|Обновление iOS
+icon:Journal|دفتر روزانه|Дневник
+icon:Magnifier|ذره‌بین|Лупа
+icon:Measure|اندازه‌گیری|Рулетка
+icon:Meetings|جلسات|Встречи
+icon:Music Classical|موسیقی کلاسیک|Классическая музыка
+icon:News|خبرها|Новости
+icon:News Publisher|ناشر خبر|Издатель новостей
+icon:Preview|پیش‌نمایش|Просмотр
+icon:Preview 2|پیش‌نمایش (۲)|Просмотр (2)
+icon:Print Center|مرکز چاپ|Центр печати
+icon:ScheduleViewer|نمایش برنامه زمانی|Расписание
+icon:Schoolwork|تکالیف مدرسه|Школьные задания
+icon:Shortcuts|میانبرها|Команды
+icon:Sports|ورزش|Спорт
+icon:Tips|نکته‌ها|Советы
+icon:Translate|ترجمه|Перевод
+icon:VoiceOver|خواندن صفحه|VoiceOver
+icon:Headphones|هدفون|Наушники
+icon:Gemini / Assistant|جمینای / دستیار|Gemini / Ассистент
+icon:AI chat|گفت‌وگوی هوش مصنوعی|Чат с ИИ
+icon:Essential Space|فضای ضروری|Essential Space
+icon:Chess|شطرنج|Шахматы
+icon:Play Games|بازی‌های گوگل پلی|Google Play Игры
+icon:Safety|ایمنی|Безопасность
+icon:Files|فایل‌ها|Файлы
+icon:Gallery|گالری|Галерея
+icon:Mi Gallery|گالری شیائومی|Галерея Mi
+icon:Mi Security|امنیت شیائومی|Безопасность Mi
+icon:Mi Themes|تم‌های شیائومی|Темы Mi
+icon:Mi File Manager|مدیریت فایل شیائومی|Файловый менеджер Mi
+icon:Mi Browser|مرورگر شیائومی|Браузер Mi
+icon:Mi Remote|کنترل شیائومی|Пульт Mi
+icon:Mi Music|موسیقی شیائومی|Музыка Mi
+icon:Mi Video|ویدیو شیائومی|Видео Mi
+icon:Mi Notes|یادداشت‌های شیائومی|Заметки Mi
+icon:Mi Weather|آب و هوای شیائومی|Погода Mi
+icon:Mi Calculator|ماشین حساب شیائومی|Калькулятор Mi
+icon:Mi Clock|ساعت شیائومی|Часы Mi
+icon:Mi Calendar|تقویم شیائومی|Календарь Mi
+icon:Vivo Browser|مرورگر ویوو|Браузер Vivo
+icon:Vivo Notes|یادداشت‌های ویوو|Заметки Vivo
+icon:Vivo Health|سلامت ویوو|Здоровье Vivo
+icon:Vivo Game Space|فضای بازی ویوو|Игровое пространство Vivo
+icon:Vivo Photos|تصاویر ویوو|Фото Vivo
+icon:Vivo Files|فایل‌های ویوو|Файлы Vivo
+icon:Vivo Weather|آب و هوای ویوو|Погода Vivo
+icon:Vivo Music|موسیقی ویوو|Музыка Vivo
+icon:Vivo Clock|ساعت ویوو|Часы Vivo
+icon:OPPO Gallery|گالری اوپو|Галерея OPPO
+icon:OnePlus Gallery|گالری وان‌پلاس|Галерея OnePlus
+icon:OPPO Music|موسیقی اوپو|Музыка OPPO
+icon:OPPO App Market|فروشگاه برنامه اوپو|Магазин приложений OPPO
+icon:OPPO Browser|مرورگر اوپو|Браузер OPPO
+icon:Clone Phone|انتقال گوشی|Клонирование телефона
+icon:Game Space|فضای بازی|Игровое пространство
+icon:OnePlus Health|سلامت وان‌پلاس|Здоровье OnePlus
+icon:Secure Folder|پوشه امن|Защищённая папка
+icon:Device Care|مراقبت از دستگاه|Обслуживание устройства
+icon:Google Maps|نقشه گوگل|Google Карты
+icon:Google Photos|تصاویر گوگل|Google Фото
+icon:Google Drive|گوگل درایو|Google Диск
+icon:Google Translate|مترجم گوگل|Google Переводчик
+icon:Google Docs|اسناد گوگل|Google Документы
+icon:Google Sheets|جدول‌های گوگل|Google Таблицы
+icon:Google Slides|اسلایدهای گوگل|Google Презентации
+icon:Google Tasks|وظایف گوگل|Google Задачи
+icon:Google Classroom|کلاس گوگل|Google Класс
+icon:Google Authenticator|احراز هویت گوگل|Google Authenticator
+icon:Google Chrome|گوگل کروم|Google Chrome
+icon:Gmail|جیمیل|Gmail
+icon:YouTube|یوتیوب|YouTube
+icon:Telegram|تلگرام|Telegram
+icon:WhatsApp|واتساپ|WhatsApp
+icon:Instagram|اینستاگرام|Instagram
+icon:Discord|دیسکورد|Discord
+icon:Facebook|فیسبوک|Facebook
+icon:Signal|سیگنال|Signal
+icon:Microsoft Word|مایکروسافت ورد|Microsoft Word
+icon:Microsoft Excel|مایکروسافت اکسل|Microsoft Excel
+icon:Microsoft Teams|مایکروسافت تیمز|Microsoft Teams
+icon:Microsoft PowerPoint|مایکروسافت پاورپوینت|Microsoft PowerPoint
+icon:Microsoft Edge|مایکروسافت اج|Microsoft Edge
+icon:Dictionary|فرهنگ لغت|Словарь
+icon:Bible|کتاب مقدس|Библия
+icon:Link to Windows|اتصال به ویندوز|Связь с Windows
+icon:App Manager|مدیریت برنامه‌ها|Менеджер приложений
+icon:Running Services Monitor|نظارت سرویس‌های فعال|Монитор активных служб
+icon:Package Manager (Sarangal)|مدیریت بسته (Sarangal)|Менеджер пакетов (Sarangal)
+icon:Thor (app manager)|Thor (مدیریت برنامه)|Thor (менеджер приложений)
+icon:Device Info HW|اطلاعات سخت‌افزار|Информация об устройстве
+icon:Root Checker|بررسی روت|Проверка root
+icon:Root Explorer|کاوشگر روت|Root Explorer
+icon:Kernel Flasher|فلشر کرنل|Прошивальщик ядра
+icon:OPPO Calendar|تقویم اوپو|Календарь OPPO
+icon:OPPO Compass|قطب‌نمای اوپو|Компас OPPO
+icon:Core Patch N|کور پچ N|Core Patch N
+icon:Dolby Atmos|دالبی اتموس|Dolby Atmos
+icon:DT2W|دو ضربه برای بیداری|DT2W
+icon:Duchamp Essential|ابزار دوشان|Duchamp Essential
+icon:Game Assistant|دستیار بازی|Игровой помощник
+icon:Google TV|گوگل تی‌وی|Google TV
+icon:Hamrah-E-Aval|همراه اول|Hamrah-E-Aval
+icon:iOS Keyboard|صفحه‌کلید iOS|Клавиатура iOS
+icon:IR Remote|کنترل مادون قرمز|ИК-пульт
+icon:Junior|بلوجونیور|blu Junior
+icon:Google Lens|گوگل لنز|Google Объектив
+icon:Mind Pilot|دستیار هوشمند|Mind Pilot
+icon:Mind Space|فضای ذهن|Mind Space
+icon:OCloud|ابر اوپو|Облако OPPO
+icon:OSee|اسکنر اوپو|OSee
+icon:Phone Manager|مدیریت گوشی|Диспетчер телефона
+icon:Recorder|ضبط صدا|Диктофон
+icon:Theme Store|فروشگاه پوسته|Магазин тем
+icon:TOYO VPN|تویو وی‌پی‌ان|TOYO VPN
+icon:UAC SNI Spoofer|ابزار UAC SNI|UAC SNI Spoofer
+icon:WPS Office|دبلیو پی اس آفیس|WPS Office
+icon:XiaomiParts|قطعات شیائومی|XiaomiParts
+icon:Leica Moment · 徕卡一瞬|لحظهٔ لایکا|Leica Moment
+icon:Hitman Sniper|هیتمن اسنایپر|Hitman Sniper
+icon:Hitman GO|هیتمن گو|Hitman GO
+icon:Lara Croft GO|لارا کرافت گو|Lara Croft GO
+Nexus Academy|آکادمی نکسوس|Академия Nexus
+Adaptive Brand Engine|موتور تطبیقی برند|Адаптивный движок бренда
+App Icon Studio|استودیوی آیکون برنامه|Студия значка приложения
+Nexus Prism Engine|موتور گرافیکی پریسم|Графический движок Prism
+Performance|عملکرد|Производительность
+Nexus Diagnostics|عیب‌یابی نکسوس|Диагностика Nexus
+Icon Workshop|کارگاه آیکون|Мастерская значков
+Privacy|حریم خصوصی|Конфиденциальность
+Nexus Rescue|بازیابی نکسوس|Восстановление Nexus
+Guide|راهنما|Руководство
+Automatic device identity|هویت خودکار دستگاه|Автоматический стиль устройства
+Change the Nexus launcher icon|تغییر آیکون لانچر نکسوس|Изменение значка Nexus
+Glass dock and visual effects|داک شیشه‌ای و جلوه‌های بصری|Стеклянная панель и эффекты
+Coverage analyzer|تحلیل پوشش آیکون‌ها|Анализ покрытия
+Your own icon collections|مجموعه‌های شخصی آیکون|Ваши коллекции значков
+Make a retro icon|ساخت آیکون رترو|Создать ретро-значок
+Speed and night schedule|سرعت و زمان‌بندی شب|Скорость и ночной режим
+Launcher visibility and recovery|نمایش در لانچر و بازیابی|Видимость в лаунчере и восстановление
+Compatibility and integrity checks|بررسی سازگاری و سلامت|Проверка совместимости и целостности
+Restore settings safely|بازیابی امن تنظیمات|Безопасное восстановление настроек
+Support|پشتیبانی|Поддержка
+Interactive guides|راهنمای تعاملی|Интерактивные руководства
+About the developer|درباره توسعه‌دهنده|О разработчике
+Search settings|جست‌وجوی تنظیمات|Поиск настроек
+Recommended theme: %s|پوسته پیشنهادی: %s|Рекомендуемая тема: %s
+Follow device theme and icon|پیروی از پوسته و آیکون دستگاه|Тема и значок по устройству
+Manual|دستی|Вручную
+Choose the theme and icon independently|انتخاب مستقل پوسته و آیکون|Независимый выбор темы и значка
+Hybrid|ترکیبی|Гибридный режим
+Manual theme, device icon|پوسته دستی، آیکون دستگاه|Ручная тема, значок по устройству
+Device identification is local. Your manual choice is retained after updates.|تشخیص دستگاه آفلاین است؛ انتخاب دستی پس از به‌روزرسانی حفظ می‌شود.|Устройство определяется локально, ручной выбор сохраняется при обновлении.
+Follow device|پیروی از دستگاه|По устройству
+Follow theme|پیروی از پوسته|По теме
+Follow icon pack|پیروی از آیکون‌پک|По набору значков
+Icon mode|حالت آیکون|Режим значка
+Icon change failed|تغییر آیکون ناموفق بود|Не удалось изменить значок
+Launcher updates may take a moment. Existing pinned shortcuts may need to be added again.|تغییر لانچر ممکن است کمی طول بکشد. شاید لازم باشد میان‌برهای قبلی را دوباره اضافه کنید.|Обновление лаунчера может занять время; закреплённые ярлыки могут потребовать повторного добавления.
+Pack applied|پک اعمال شد|Набор применён
+Confirm after applying the pack in your launcher|پس از اعمال پک در لانچر تأیید کنید|Подтвердите после применения набора в лаунчере
+The dock samples only this app's content. The effect is reduced on older devices and in Lite mode.|داک فقط محتوای همین برنامه را نمونه‌برداری می‌کند. در گوشی‌های قدیمی و حالت سبک، افکت کاهش می‌یابد.|Панель использует только содержимое приложения. На старых устройствах и в лёгком режиме эффект упрощён.
+Dock style|سبک داک|Стиль панели
+Liquid Glass|شیشه مایع|Жидкое стекло
+Frosted Glass|شیشه مات|Матовое стекло
+Solid Dock|داک ساده|Сплошная панель
+Blur intensity|شدت محوشدگی|Интенсивность размытия
+Refraction|شکست نور|Преломление
+Glass opacity|کدری شیشه|Непрозрачность стекла
+Effective dock: %s|داک فعال: %s|Активная панель: %s
+Performance profile|پروفایل عملکرد|Профиль производительности
+Lite|سبک|Лёгкий
+Balanced|متعادل|Сбалансированный
+Ultra|حداکثر|Максимальный
+Lite reduces motion and turns off live blur. Balanced limits backdrop sampling. Ultra enables the same effects with more frequent updates on capable devices.|حالت سبک حرکت و بلر زنده را کاهش می‌دهد؛ متعادل نمونه‌برداری را محدود می‌کند و حداکثر در دستگاه‌های سازگار به‌روزرسانی سریع‌تری دارد.|Лёгкий режим уменьшает анимации и отключает живое размытие, сбалансированный ограничивает частоту, максимальный обновляет чаще.
+Night schedule|زمان‌بندی شب|Ночной режим по расписанию
+Clear thumbnail cache|پاک‌کردن کش تصاویر کوچک|Очистить кэш миниатюр
+Does not delete your icons or favorites|آیکون‌ها و علاقه‌مندی‌ها حذف نمی‌شوند|Значки и избранное не удаляются
+Cache cleared|کش پاک شد|Кэш очищен
+Nexus works offline. Hiding only removes our launcher entry; Android or your launcher may still display app information.|نکسوس آفلاین کار می‌کند. مخفی‌سازی فقط ورودی لانچر نکسوس را حذف می‌کند؛ اندروید یا لانچر ممکن است اطلاعات برنامه را نشان دهد.|Nexus работает офлайн. Скрытие убирает ярлык приложения, но Android или лаунчер могут показать сведения о нём.
+Add recovery tile|افزودن دکمه بازیابی|Добавить плитку восстановления
+Recovery tested|بازیابی آزمایش شد|Восстановление проверено
+Add and tap the tile before hiding|پیش از مخفی‌سازی دکمه را اضافه و لمس کنید|Добавьте и нажмите плитку перед скрытием
+Tap the Nexus tile to test recovery|برای تست بازیابی دکمه نکسوس را لمس کنید|Нажмите плитку Nexus для проверки восстановления
+Add the Nexus tile in Quick Settings|دکمه نکسوس را در تنظیمات سریع اضافه کنید|Добавьте плитку Nexus в быстрые настройки
+Launcher visibility|نمایش در لانچر|Видимость в лаунчере
+Hidden|مخفی|Скрыто
+Visible|نمایان|Видимо
+Recovery required|بازیابی الزامی است|Требуется восстановление
+Hide from launcher|مخفی‌کردن از لانچر|Скрыть из лаунчера
+Use the tested Nexus Quick Settings tile to restore the launcher icon. Some launchers may still show an app-information entry.|برای بازگرداندن آیکون از دکمه آزمایش‌شده نکسوس در تنظیمات سریع استفاده کنید. ممکن است برخی لانچرها اطلاعات برنامه را نمایش دهند.|Для восстановления значка используйте проверенную плитку Nexus. Некоторые лаунчеры могут показывать сведения о приложении.
+Hide|مخفی‌کردن|Скрыть
+Recovery requires Android 7 or later.|بازیابی به اندروید ۷ یا بالاتر نیاز دارد.|Для восстановления требуется Android 7 или новее.
+Reset appearance|بازنشانی ظاهر|Сброс внешнего вида
+Keep favorites, collections and backups|علاقه‌مندی‌ها، مجموعه‌ها و بکاپ‌ها حفظ می‌شوند|Избранное, коллекции и резервные копии сохранятся
+Restore the recommended theme and font?|پوسته و فونت پیشنهادی بازگردانده شود؟|Восстановить рекомендуемую тему и шрифт?
+Restore launcher icon|بازگرداندن آیکون لانچر|Восстановить значок лаунчера
+Restore original visible Nexus icon|بازگرداندن آیکون اصلی نمایان نکسوس|Вернуть исходный видимый значок Nexus
+Launcher icon restored|آیکون لانچر بازگردانده شد|Значок лаунчера восстановлен
+Safe mode|حالت امن|Безопасный режим
+Disable effects and animations|غیرفعال‌کردن جلوه‌ها و انیمیشن‌ها|Отключить эффекты и анимации
+Try the demos before changing your real setup.|پیش از تغییر تنظیمات اصلی، دموها را امتحان کنید.|Попробуйте демо перед изменением настроек.
+Quick setup|راه‌اندازی سریع|Быстрая настройка
+Getting your launcher, theme and icons ready|آماده‌سازی لانچر، پوسته و آیکون‌ها|Настройка лаунчера, темы и значков
+Getting started|شروع کار|Начало работы
+Apply your first icon pack|اعمال اولین آیکون‌پک|Примените первый набор значков
+Appearance Lab|آزمایشگاه ظاهر|Лаборатория внешнего вида
+Preview the five themes|پیش‌نمایش پنج پوسته|Предпросмотр пяти тем
+Device guide|راهنمای دستگاه|Руководство устройства
+Backup & restore|پشتیبان‌گیری و بازیابی|Резервирование и восстановление
+How to export your collection|روش خروجی‌گرفتن از مجموعه|Как экспортировать коллекцию
+Troubleshooting|رفع مشکلات|Устранение неполадок
+Repair missing icons|رفع آیکون‌های ناقص|Исправить отсутствующие значки
+Create your own retro icon|ساخت آیکون رتروی خودتان|Создайте свой ретро-значок
+Simulated preview — no system changes|پیش‌نمایش آزمایشی — بدون تغییر سیستم|Демо-просмотр — без изменений системы
+Toggle preview|تغییر پیش‌نمایش|Переключить предпросмотр
+Next theme|پوسته بعدی|Следующая тема
+Choose the icon pack in your launcher settings. Launcher support varies.|آیکون‌پک را در تنظیمات لانچر انتخاب کنید. پشتیبانی لانچرها متفاوت است.|Выберите набор в настройках лаунчера. Поддержка зависит от лаунчера.
+Choose your phone brand, select WebP or PNG, prepare the ZIP, then save it using Android's file picker.|برند گوشی و فرمت WebP یا PNG را انتخاب کنید؛ ZIP را آماده و با فایل‌گزین اندروید ذخیره کنید.|Выберите бренд телефона и WebP или PNG, подготовьте ZIP и сохраните через системный диалог.
+Refresh installed apps, review exact matches and copy unmapped component names. Reapply the pack in your launcher if icons are cached.|برنامه‌های نصب‌شده را تازه‌سازی کنید، مپینگ دقیق را بررسی و کامپوننت‌های بدون آیکون را کپی کنید. در صورت وجود کش، پک را دوباره اعمال کنید.|Обновите список приложений, проверьте точные соответствия и скопируйте отсутствующие компоненты. При кэшировании примените набор заново.
+Exact matches, suggestions and missing apps|مطابقت دقیق، پیشنهادها و برنامه‌های بدون آیکون|Точные совпадения, предложения и отсутствующие приложения
+Integrity check|بررسی سلامت|Проверка целостности
+Verify mapping targets and drawable resources|بررسی اهداف مپینگ و منابع تصویری|Проверить соответствия и ресурсы
+No broken mapping targets found|مپینگ خراب پیدا نشد|Повреждённых соответствий не найдено
+Broken targets detected|اهداف خراب شناسایی شدند|Обнаружены повреждённые цели
+Copy diagnostics|کپی گزارش عیب‌یابی|Скопировать диагностику
+Local report; no data is sent automatically|گزارش محلی؛ داده‌ها خودکار ارسال نمی‌شوند|Локальный отчёт; данные автоматически не отправляются
+Icon repair|ترمیم آیکون|Исправление значков
+Review unmapped apps and reapply the pack|بررسی برنامه‌های بدون آیکون و اعمال مجدد پک|Проверить отсутствующие значки и повторно применить набор
+Import image|واردکردن تصویر|Импорт изображения
+Corner radius|گردی گوشه‌ها|Радиус скругления
+Gloss|براقیت|Глянец
+Use PNG export or your launcher's manual icon picker. Generated previews do not modify the packaged catalog.|از خروجی PNG یا انتخاب دستی لانچر استفاده کنید. پیش‌نمایش‌ها کاتالوگ اصلی را تغییر نمی‌دهند.|Используйте PNG или ручной выбор в лаунчере. Созданные значки не изменяют встроенный каталог.
+Collection name|نام مجموعه|Название коллекции
+New collection|مجموعه جدید|Новая коллекция
+Create|ساخت|Создать
+Collection saved|مجموعه ذخیره شد|Коллекция сохранена
+Add to collection|افزودن به مجموعه|Добавить в коллекцию
+Open any gallery icon and add it to a collection.|یکی از آیکون‌های گالری را باز و به مجموعه اضافه کنید.|Откройте значок в галерее и добавьте в коллекцию.
+Remove|حذف|Удалить
+Delete collection|حذف مجموعه|Удалить коллекцию
+Only the collection is removed. Original icons are preserved.|فقط مجموعه حذف می‌شود و آیکون‌های اصلی حفظ می‌شوند.|Удаляется только коллекция, исходные значки сохраняются.
+Export ZIP|خروجی ZIP|Экспорт ZIP
+ZIP exported|زیپ خروجی گرفته شد|ZIP экспортирован
+Smart Fallback|جایگزین هوشمند|Умный резервный значок
+Create a retro version of the original app icon for manual use. Launcher support varies.|نسخه رتروی آیکون اصلی برنامه را برای استفاده دستی بسازید. پشتیبانی لانچر متفاوت است.|Создайте ретро-версию исходного значка для ручного использования. Поддержка зависит от лаунчера.
+Adaptive identity, glass dock, Academy, workshop, collections and diagnostics. Existing retro artwork is preserved.|هویت تطبیقی، داک شیشه‌ای، آکادمی، کارگاه، مجموعه‌ها و عیب‌یابی؛ طرح‌های رتروی قبلی حفظ شده‌اند.|Адаптивный стиль, стеклянная панель, академия, мастерская, коллекции и диагностика. Прежние ретро-значки сохранены.
+Nothing: long-press Home, open Customization, then Icon Pack. Samsung: use Theme Park if supported. ColorOS: check Personalizations or the home launcher icon settings.|ناثینگ: روی صفحه اصلی نگه دارید، شخصی‌سازی و سپس Icon Pack را باز کنید. سامسونگ: در صورت پشتیبانی از Theme Park استفاده کنید. کالر او اس: شخصی‌سازی یا تنظیمات آیکون لانچر را بررسی کنید.|Nothing: удерживайте главный экран, откройте персонализацию и набор значков. Samsung: Theme Park при поддержке. ColorOS: проверьте персонализацию и настройки значков лаунчера.
+Select the default pack and reapply Nexus to refresh cached icons. For unsupported launchers, use manual icon editing.|برای تازه‌سازی کش، ابتدا پک پیش‌فرض و سپس نکسوس را اعمال کنید. در لانچرهای ناسازگار از ویرایش دستی استفاده کنید.|Выберите стандартный набор, затем Nexus для обновления кэша. В неподдерживаемых лаунчерах используйте ручное изменение.
+Icon updated|آیکون به‌روز شد|Значок обновлён
+icon:Nexus Retro · Original|نکسوس رترو · اصلی|Nexus Retro · Оригинал
+icon:Nexus Retro · Material|نکسوس رترو · متریال|Nexus Retro · Material
+icon:Nexus Retro · Steel|نکسوس رترو · استیل|Nexus Retro · Steel
+icon:Nexus Retro · Silk|نکسوس رترو · سیلک|Nexus Retro · Silk
+icon:Nexus Retro · Aqua|نکسوس رترو · آکوا|Nexus Retro · Aqua
+icon:Nexus Retro · Void|نکسوس رترو · ووید|Nexus Retro · Void
+Copy component|کپی کامپوننت|Копировать компонент
+Smart Fallback previews|پیش‌نمایش جایگزین هوشمند|Предпросмотр умных резервных значков
+Copy all activities|کپی همه کامپوننت‌ها|Копировать все активности
+Include exact mappings even if the launcher displays the wrong icon|شامل مپینگ‌های دقیق حتی اگر لانچر آیکون اشتباه نمایش دهد|Включить точные совпадения, даже если лаунчер показывает неверный значок
+Tip: confirm once you apply the pack to update the Nexus launcher icon.|نکته: پس از اعمال پک، تأیید کنید تا آیکون نکسوس به‌روز شود.|Совет: подтвердите применение набора, чтобы обновить значок Nexus.
+Tip: try App Icon Studio to choose a different Nexus icon.|نکته: برای انتخاب آیکون متفاوت نکسوس از استودیوی آیکون استفاده کنید.|Совет: выберите другой значок Nexus в студии значков приложения.
+Home|خانه|Главная
+Java Finale|پایان دوران جاوا|Финал Java
+Icons in library|آیکون در مجموعه|Значков в библиотеке
+Scan apps|اسکن برنامه‌ها|Сканировать приложения
+Scan installed apps to check coverage.|برای بررسی پوشش، برنامه‌های نصب‌شده را اسکن کنید.|Проверьте покрытие установленных приложений.
+Appearance, performance and diagnostics|ظاهر، عملکرد و عیب‌یابی|Оформление, производительность и диагностика
+Performance Lab|آزمایشگاه عملکرد|Лаборатория производительности
+Ninja|نینجا|Ниндзя
+Java heap|حافظهٔ جاوا|Куча Java
+Image cache|کش تصاویر|Кэш изображений
+Startup time|زمان شروع|Время запуска
+Thermal status|وضعیت حرارتی|Тепловое состояние
+Normal|عادی|Норма
+Moderate|متوسط|Умеренное
+Severe|شدید|Сильное
+Critical|بحرانی|Критическое
+Emergency|اضطراری|Аварийное
+Shutdown|خاموشی|Отключение
+Unavailable|در دسترس نیست|Недоступно
+Display refresh rate|نرخ نوسازی نمایشگر|Частота обновления экрана
+Rendered frames / s|فریم‌های رسم‌شده بر ثانیه|Отрисованные кадры/с
+Average frame time|میانگین زمان هر فریم|Среднее время кадра
+Frames over budget|فریم‌های کندتر از بودجهٔ زمانی|Кадры сверх бюджета времени
+Frame rate counts frames actually rendered by Nexus. Idle screens render fewer frames; interact or scroll to sample motion.|نرخ فریم، فریم‌های واقعاً رسم‌شده در نکسوس را می‌شمارد. صفحهٔ ثابت فریم کمتری دارد؛ برای نمونه‌گیری حرکت، پیمایش کنید.|Учитываются реально отрисованные кадры Nexus. На неподвижном экране кадров меньше; взаимодействуйте или прокручивайте.
+Startup benchmark|سنجش زمان شروع|Тест запуска
+First content draw, including splash|اولین رسم محتوای اصلی با احتساب اسپلش|Первый кадр содержимого с учётом заставки
+Thermal awareness|مدیریت حرارت|Контроль нагрева
+Heavy dock effects are reduced when Android reports severe thermal pressure.|وقتی اندروید حرارت شدید گزارش دهد، جلوه‌های سنگین داک کاهش می‌یابند.|Тяжёлые эффекты дока уменьшаются при сильном нагреве по данным Android.
+Lite disables live blur. Ninja also reduces image cache and skips the splash and generated previews. Balanced and Ultra retain glass effects when supported.|لایت بلر زنده را خاموش می‌کند. نینجا کش تصویر را هم کم کرده و اسپلش و پیش‌نمایش تولیدی را حذف می‌کند. متعادل و اولترا جلوه‌های شیشه‌ای سازگار را حفظ می‌کنند.|Lite отключает живое размытие. Ninja уменьшает кэш изображений, пропускает заставку и созданные превью. Balanced и Ultra сохраняют стеклянные эффекты при поддержке.
+Icon variants|نسخه‌های جایگزین آیکون|Варианты значка
+Choose local icon|انتخاب آیکون محلی|Выбрать локальный значок
+Remove local icon|حذف انتخاب محلی|Удалить локальный выбор
+Save local mapping|ذخیرهٔ مپینگ محلی|Сохранить локальное соответствие
+Local mapping saved|مپینگ محلی ذخیره شد|Локальное соответствие сохранено
+Local icon|آیکون محلی|Локальный значок
+Label match|تطبیق نام|Совпадение названия
+Unique label suggestion / not verified|پیشنهاد براساس نام یکتا؛ تأیید نشده|Предложение по уникальному названию, не проверено
+Local suggestion only. Apply manually in your launcher.|فقط پیشنهاد محلی است. آن را دستی در لانچر اعمال کنید.|Только локальное предложение. Примените вручную в лаунчере.
+Copy mapping candidate|کپی مپینگ پیشنهادی|Копировать вариант соответствия
+Smart Mapping 2.0|مپینگ هوشمند ۲|Умные соответствия 2.0
+Local icon choices and request reports|انتخاب محلی آیکون و گزارش درخواست|Локальный выбор значков и отчёты
+Exact component matches remain separate from package, label and local icon suggestions.|تطابق دقیق Activity از پیشنهاد پکیج، نام و آیکون محلی جدا می‌ماند.|Точные совпадения компонентов отделены от предложений по пакету, имени и локальному выбору.
+Missing Icon Radar|رادار آیکون‌های گمشده|Поиск отсутствующих значков
+Scan visible launcher activities|اسکن Activityهای قابل مشاهدهٔ لانچر|Сканировать видимые активности лаунчера
+Icon Request Center|مرکز درخواست آیکون|Центр запросов значков
+Copy a report with missing component names|کپی گزارش نام کامپوننت‌های بدون مپینگ|Копировать отчёт без сопоставленных компонентов
+Hide repeated variants|پنهان‌کردن نسخه‌های تکراری|Скрыть повторяющиеся варианты
+Groups variants by catalog stem when browsing. Search, favorites and new icons still show all artwork.|هنگام مرور، نسخه‌های هم‌خانواده گروه‌بندی می‌شوند. جست‌وجو، علاقه‌مندی‌ها و آیکون‌های جدید همه را نمایش می‌دهند.|Группирует варианты с общим именем в каталоге. В поиске, избранном и новинках показаны все значки.
+Saved local mappings|مپینگ‌های محلی ذخیره‌شده|Сохранённые локальные соответствия
+Local mappings and label matches are suggestions. They do not modify the packaged appfilter or force changes in another launcher.|مپینگ محلی و تطابق نام فقط پیشنهاد هستند و appfilter بسته یا لانچر دیگر را تغییر نمی‌دهند.|Локальные соответствия и совпадения имён — предложения. Они не меняют appfilter пакета и не принуждают другой лаунчер.
+Migration Center|مرکز مهاجرت|Центр миграции
+Move your profile to the next version|انتقال پروفایل به نسخهٔ بعدی|Перенос профиля в следующую версию
+Export a portable profile for Java Finale and a future Compose version. Includes appearance, language, favorites, collections, local mappings, workshop draft and custom font when present.|خروجی پروفایل قابل انتقال برای Java Finale و نسخهٔ آیندهٔ Compose؛ شامل ظاهر، زبان، علاقه‌مندی‌ها، مجموعه‌ها، مپینگ محلی، پیش‌نویس کارگاه و فونت سفارشی در صورت وجود.|Экспорт переносимого профиля Java Finale для будущей версии Compose: оформление, язык, избранное, коллекции, локальные соответствия, черновик мастерской и пользовательский шрифт при наличии.
+Launcher visibility and recovery state are excluded. Exported files are not encrypted; keep them somewhere safe.|وضعیت نمایش لانچر و بازیابی منتقل نمی‌شود. فایل خروجی رمزنگاری نشده؛ آن را در جای امن نگه دارید.|Видимость лаунчера и состояние восстановления не переносятся. Архив не зашифрован; храните его безопасно.
+Export migration ZIP|خروجی زیپ مهاجرت|Экспорт ZIP миграции
+Import migration ZIP|وارد کردن زیپ مهاجرت|Импорт ZIP миграции
+Migration archive exported|آرشیو مهاجرت صادر شد|Архив миграции экспортирован
+Invalid migration archive|آرشیو مهاجرت نامعتبر است|Недействительный архив миграции
+Restore migration profile|بازیابی پروفایل مهاجرت|Восстановить профиль миграции
+Restore appearance, favorites, collections and local mappings from this archive? Current profile will be replaced.|ظاهر، علاقه‌مندی‌ها، مجموعه‌ها و مپینگ محلی از آرشیو بازیابی شوند؟ پروفایل فعلی جایگزین می‌شود.|Восстановить оформление, избранное, коллекции и локальные соответствия? Текущий профиль будет заменён.
+Restore|بازیابی|Восстановить
+Migration profile restored|پروفایل مهاجرت بازیابی شد|Профиль миграции восстановлен
+Restore failed|بازیابی ناموفق بود|Не удалось восстановить
+Working…|در حال انجام…|Выполняется…
+The Java Era|دوران جاوا|Эпоха Java
+Every ending is a new beginning.|هر پایان، آغازی دوباره است.|Каждый конец — новое начало.
+Java Finale: 129 new retro icons, dashboard, Performance Lab, Migration Center, smart mapping and collections. Existing artwork is preserved.|پایان جاوا: ۱۲۹ آیکون رتروی جدید، داشبورد، آزمایشگاه عملکرد، مرکز مهاجرت، مپینگ هوشمند و مجموعه‌ها. طرح‌های قبلی حفظ شده‌اند.|Финал Java: 129 новых ретро-значков, главная, лаборатория производительности, центр миграции, умные соответствия и коллекции. Старые изображения сохранены.
+Save|ذخیره|Сохранить
+From 400 icons to Nexus Studio.|از ۴۰۰ آیکون تا نکسوس استودیو.|От 400 значков до Nexus Studio.
+
+Renaissance Alpha|رنسانس آلفا|Ренессанс Альфа
+Renaissance Bridge|پل رنسانس|Ренессанс Bridge
+Java Bridge|پل جاوا|Java Bridge
+Nexus Signature|امضای نکسوس|Nexus Signature
+Deep glass|شیشهٔ عمیق|Глубокое стекло
+Home Preview|پیش‌نمایش صفحهٔ اصلی|Предпросмотр рабочего стола
+Preview your home screen|پیش‌نمایش صفحهٔ اصلی|Предпросмотр рабочего стола
+Preview only. Your actual launcher is not changed.|صرفاً پیش‌نمایش؛ لانچر واقعی شما تغییر نمی‌کند.|Только предпросмотр. Ваш лаунчер не изменяется.
+Choose wallpaper|انتخاب تصویر زمینه|Выбрать обои
+Reset wallpaper|بازنشانی تصویر زمینه|Сбросить обои
+Grid columns (3 + value)|ستون‌های شبکه (۳ + مقدار)|Столбцы сетки (3 + значение)
+Icon size|اندازهٔ آیکون|Размер значка
+Profile Studio|استودیوی پروفایل|Студия профилей
+Save and restore appearance profiles|ذخیره و بازیابی پروفایل‌های ظاهر|Сохранение и восстановление профилей оформления
+Save appearance and glass settings. Restoring a profile pauses the theme schedule.|ذخیرهٔ ظاهر و تنظیمات شیشه؛ بازیابی پروفایل زمان‌بندی پوسته را متوقف می‌کند.|Сохранение оформления и настроек стекла. Восстановление приостанавливает расписание темы.
+Save current profile|ذخیرهٔ پروفایل فعلی|Сохранить текущий профиль
+Profile name|نام پروفایل|Имя профиля
+Profile limit reached|سقف تعداد پروفایل‌ها|Достигнут лимит профилей
+Restore or delete|بازیابی یا حذف|Восстановить или удалить
+Delete|حذف|Удалить
+Appearance timeline|تاریخچهٔ ظاهر|История оформления
+Restore previous appearance|بازیابی ظاهر قبلی|Восстановить предыдущее оформление
+Theme Scheduler|زمان‌بندی پوسته|Расписание тем
+Day and night theme|پوستهٔ روز و شب|Дневная и ночная тема
+Day: 07:00–20:00. Night: 20:00–07:00. Updates on opening or returning to Nexus.|روز: ۰۷:۰۰ تا ۲۰:۰۰؛ شب: ۲۰:۰۰ تا ۰۷:۰۰. هنگام ورود یا بازگشت به نکسوس به‌روز می‌شود.|День: 07:00–20:00. Ночь: 20:00–07:00. Обновляется при открытии Nexus.
+Day theme|پوستهٔ روز|Дневная тема
+Night theme|پوستهٔ شب|Ночная тема
+Nexus Vault|گاوصندوق نکسوس|Хранилище Nexus
+Encrypted migration backup|بکاپ رمزگذاری‌شدهٔ مهاجرت|Зашифрованная резервная копия
+Encrypt a migration archive with your password. Nexus cannot recover a lost password.|آرشیو مهاجرت را با رمز خود رمزگذاری کنید. نکسوس نمی‌تواند رمز فراموش‌شده را بازیابی کند.|Зашифруйте архив паролем. Nexus не может восстановить забытый пароль.
+Vault requires Android 8 or later.|گاوصندوق به اندروید ۸ یا بالاتر نیاز دارد.|Требуется Android 8 или новее.
+Create encrypted backup|ساخت بکاپ رمزگذاری‌شده|Создать зашифрованную копию
+Restore encrypted backup|بازیابی بکاپ رمزگذاری‌شده|Восстановить зашифрованную копию
+Password (8+ characters)|رمز عبور (حداقل ۸ نویسه)|Пароль (от 8 символов)
+Use at least 8 characters|حداقل ۸ نویسه وارد کنید|Введите не менее 8 символов
+Encrypted backup saved|بکاپ رمزگذاری‌شده ذخیره شد|Зашифрованная копия сохранена
+Vault failed: check password or file|خطای گاوصندوق: رمز یا فایل را بررسی کنید|Ошибка хранилища: проверьте пароль или файл
+This replaces the current profile.|این کار پروفایل فعلی را جایگزین می‌کند.|Текущий профиль будет заменён.
+Export|خروجی|Экспорт
+Import|وارد کردن|Импорт
+Icon Composer|آیکون‌ساز|Редактор значков
+Export WebP|خروجی WebP|Экспорт WebP
+WebP exported|WebP صادر شد|WebP экспортирован
+Icon Inspector|بازرس آیکون|Инспектор значков
+Exact components|کامپوننت‌های دقیق|Точные компоненты
+Export mapping bundle|خروجی بستهٔ نگاشت|Экспорт пакета сопоставлений
+Import mapping bundle|وارد کردن بستهٔ نگاشت|Импорт пакета сопоставлений
+Mapping bundle saved|بستهٔ نگاشت ذخیره شد|Пакет сопоставлений сохранён
+Valid local mappings|نگاشت‌های محلی معتبر|Действительные локальные сопоставления
+Undo mapping import|واگرد وارد کردن نگاشت|Отменить импорт сопоставлений
+Restore previous mappings|بازیابی نگاشت‌های قبلی|Восстановить прежние сопоставления
+Prism Demo|دموی پریسم|Демонстрация Prism
+Scroll to see the lens distort the colors beneath the dock.|اسکرول کنید و شکست رنگ‌های پشت داک را ببینید.|Прокрутите, чтобы увидеть преломление цветов под панелью.
+GPU liquid|شیشهٔ مایع GPU|Жидкое стекло GPU
+GPU frost|شیشهٔ مات GPU|Матовое стекло GPU
+Solid fallback|حالت جایگزین مات|Резервный непрозрачный режим
+Thermal fallback|حالت جایگزین حرارتی|Режим при перегреве
+Renaissance Alpha: GPU glass, Signature theme, profile tools, preview, mapping bundles and legacy feature bridge. All retro artwork is preserved.|رنسانس آلفا: شیشهٔ GPU، پوستهٔ سیگنیچر، پروفایل‌ها، پیش‌نمایش، بسته‌های نگاشت و پل امکانات نسخهٔ قبلی. تمام تصاویر رترو حفظ شده‌اند.|Ренессанс Альфа: GPU-стекло, фирменная тема, профили, предпросмотр, пакеты сопоставлений и совместимость с прежними функциями. Все ретро-значки сохранены.
+Playful interface|رابط شاد و سرزنده|Яркий игровой интерфейс
+Alpha 02: normalized icon geometry, playful interface, GPU glass and preserved tools.|آلفا ۰۲: اندازهٔ هماهنگ آیکون‌ها، رابط شاد، شیشهٔ GPU و امکانات قبلی.|Альфа 02: единая геометрия значков, яркий интерфейс, GPU-стекло и прежние функции.
+Save to change navigation placement.|برای جابه‌جایی نوار پیمایش، ذخیره کنید.|Сохраните, чтобы переместить панель навигации.
+Six theme layouts, live glass controls, searchable settings and collections.|شش طرح متفاوت، پیش‌نمایش زندهٔ شیشه، جست‌وجوی تنظیمات و مجموعه‌ها.|Шесть тем, настройка стекла в реальном времени, поиск по настройкам и коллекции.
+Back|برگشت|Назад
+Only unmapped|فقط برنامه‌های بدون آیکون|Только без значка
+Unmapped|بدون آیکون|Без значка
+Renderer|روش رندر|Режим отрисовки
+Could not load catalog|بارگذاری فهرست ممکن نشد|Не удалось загрузить каталог
+Local suggestion|پیشنهاد محلی|Локальная рекомендация
+Licenses|مجوزها|Лицензии
+Import font / profile|وارد کردن فونت یا پروفایل|Импорт шрифта или профиля
+Icon variants · Collections|طرح‌های دیگر آیکون و مجموعه‌ها|Варианты значка и коллекции
+Automatic|خودکار|Автоматически
+Browse all icons|مشاهدهٔ همهٔ آیکون‌ها|Просмотреть все значки
+Saved icons|آیکون‌های ذخیره‌شده|Сохранённые значки
+Export failed|خروجی گرفتن ناموفق بود|Не удалось экспортировать
+No matching settings|تنظیمی پیدا نشد|Настройки не найдены
+Nexus Candy|نکسوس کندی|Nexus Candy
+Soft pastel colors|رنگ‌های ملایم آب‌نباتی|Мягкие пастельные цвета
+Tools|ابزارها|Инструменты
+
+Dock position|جای داک|Положение панели
+Left|چپ|Слева
+Center|وسط|По центру
+Right|راست|Справа
+Slide across the dock and release to switch tabs.|برای تغییر زبانه، انگشتت را روی داک بکش و رها کن.|Проведите по панели и отпустите, чтобы сменить вкладку.
+Visual style|سبک ظاهری|Визуальный стиль
+Playful|سرزنده|Игривый
+Candy|آب‌نباتی|Карамель
+Minimal|ساده|Минимализм
+Midnight|نیمه‌شب|Полночь
+Playfulness|شدت رنگ‌های شاد|Насыщенность оттенков
+Dock motion|حرکت داک|Анимация панели
+
+Glass style|سبک شیشه|Стиль стекла
+Dock renderer|پردازش داک|Рендеринг панели
+Glass applies to the dock, headers, menus and supported dialogs.|جلوه‌های شیشه‌ای روی داک، سربرگ‌ها، منوها و پنجره‌های سازگار اعمال می‌شوند.|Эффекты стекла применяются к панели, заголовкам, меню и поддерживаемым диалогам.
+
+Code: GPL-3.0-or-later|کد برنامه تحت GPL نسخهٔ ۳ یا بالاتر|Код под GPL версии 3 или более поздней
+Artwork and fonts have separate terms.|آیکون‌ها و فونت‌ها مجوز جداگانه دارند.|Для графики и шрифтов действуют отдельные условия.
+Software licenses|مجوزهای نرم‌افزار|Лицензии ПО
+Dock by Nexus, adapted from KernelSU|داک نکسوس با اقتباس از KernelSU|Панель Nexus на основе KernelSU
+
+Gallery and exports|اعمال روی گالری و خروجی‌ها|Применить к галерее и экспорту
+For Home, install the matching pack and select it in your launcher.|برای صفحهٔ اصلی، پک همان سال را نصب کن و از تنظیمات لانچر انتخاب کن.|Установите набор нужного года и выберите его в лаунчере.
+Time Machine|ماشین زمان|Машина времени
+Surprise me|غافلگیرم کن|Случайный значок
+Icon style|سبک آیکون|Стиль значков
+Icon Doctor|دکتر آیکون|Проверка значков
+Environment|فضای برنامه|Оформление
+Aurora|شفق قطبی|Сияние
+Midnight|نیمه‌شب|Полночь
+Wallpaper Sync|رنگ تصویر زمینه|Цвета обоев
+Candy|آب‌نباتی|Карамель
+Release Vault|آرشیو نسخه‌ها|Архив версий
+Frames, shadows and shortcuts|قاب، سایه و میان‌بر|Рамки, тени и ярлыки
+Retro Studio|استودیوی رترو|Ретро-студия
+Grid|چیدمان|Сетка
+Before / After|قبل و بعد|До и после
+Start|شروع|Начать
+Skip|رد کردن|Пропустить
+Search apps|جست‌وجوی برنامه‌ها|Поиск приложений
+Frame|قاب|Рамка
+Shadow|سایه|Тень
+Steel|فولاد|Сталь
+Glass|شیشه|Стекло
+Classic|کلاسیک|Классика
+Pin shortcut|افزودن میان‌بر|Добавить ярлык
+Original|اصلی|Оригинал
+App|برنامه|Приложение
+2007 · Glass|۲۰۰۷ · شیشه|2007 · Стекло
+2010 · Leather|۲۰۱۰ · چرم|2010 · Кожа
+2012 · Steel|۲۰۱۲ · فلز|2012 · Сталь
+2026 · Prism|۲۰۲۶ · منشور|2026 · Призма
+Previous scan|اسکن قبلی|Прошлая проверка
+Possible activity change|احتمال تغییر اکتیویتی|Возможная смена Activity
+Margin check|بررسی حاشیه‌ها|Проверка отступов
+Review|نیازمند بررسی|Проверить
+Saved style|سبک ذخیره‌شده|Сохранённый стиль
+Launcher pack|پک لانچر|Набор для лаунчера
+Not installed|نصب نشده|Не установлен
+Save launcher APK|ذخیرهٔ فایل نصب پک|Сохранить APK набора
+Open the saved APK, then choose the pack in your launcher.|فایل ذخیره‌شده را نصب کن و پک را در تنظیمات لانچر انتخاب کن.|Установите сохранённый APK и выберите набор в лаунчере.
+I selected the pack in my launcher|پک را در لانچر انتخاب کردم|Я выбрал набор в лаунчере
+Name already used|این نام قبلاً استفاده شده|Имя уже занято
+No saved profiles yet|هنوز پروفایلی ذخیره نکردی. برای شروع یک نام وارد کن.|Пока нет профилей. Введите имя и сохраните профиль.
+Restoring a profile adds a checkpoint here.|بعد از بازیابی، تنظیمات قبلی اینجا می‌ماند.|После восстановления здесь появятся предыдущие настройки.
+Current profile|پروفایل فعلی|Текущий профиль
+Style and gallery|سبک و گالری|Стиль и галерея
+Profile restored|پروفایل بازیابی شد|Профиль восстановлен
+Nexus Orbit|مدار نکسوس|Орбита Nexus
+Explore the experimental lab|کاوش در آزمایشگاه تجربی|Исследуйте лабораторию
+Nexus Hyper 4|نکسوس هایپر ۴|Nexus Hyper 4
+Nexus Mono|نکسوس مونو|Nexus Mono
+All styles|همهٔ سبک‌ها|Все стили
+The launcher applies Original globally. Choose other styles for shortcuts or manual icons.|لانچر سبک اصلی را سراسری اعمال می‌کند. سبک‌های دیگر را برای میان‌برها یا انتخاب دستی آیکون استفاده کن.|Лаунчер применяет исходный стиль ко всем приложениям. Другие стили доступны для ярлыков и ручного выбора.
+Use in gallery and exports|استفاده در گالری و خروجی‌ها|Для галереи и экспорта
+Home shortcuts|میان‌برهای صفحهٔ اصلی|Ярлыки главного экрана
+No saved Nexus shortcuts|هنوز اینجا میان‌بری نساختی|Нет ярлыков Nexus
+Shortcuts updated|میان‌برها به‌روز شدند|Ярлыки обновлены
+Try again later|کمی بعد دوباره امتحان کن|Повторите позже
+Confirm in your launcher|در لانچر تأیید کن|Подтвердите в лаунчере
+Shortcut unavailable|ساخت میان‌بر در دسترس نیست|Ярлык недоступен
+Tap an app to pin it. Update changes only shortcuts made here.|برای افزودن میان‌بر روی برنامه بزن. به‌روزرسانی فقط میان‌برهای ساخته‌شده در همین بخش را تغییر می‌دهد.|Нажмите на приложение, чтобы добавить ярлык. Обновятся только созданные здесь ярлыки.
+Update pinned icons|به‌روزرسانی آیکون میان‌برها|Обновить значки ярлыков
+Styles|سبک‌ها|Стили
+Icon styles|سبک آیکون‌ها|Стили значков
+Advanced mode|حالت پیشرفته|Расширенный режим
+Typography|زبان و فونت|Язык и шрифт
+Motion|حرکت|Движение
+Choose your backdrop|پس‌زمینه‌ات رو انتخاب کن|Выберите фон
+Nexus Universal|نکسوس یونیورسال|Nexus Universal
+Preview|پیش‌نمایش|Предпросмотр
+About Nexus Universal|دربارهٔ نکسوس یونیورسال|О Nexus Universal

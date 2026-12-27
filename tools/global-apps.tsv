@@ -1,0 +1,152 @@
+# group|display label|package identifiers separated by commas|motif|top|bottom|small badge
+Global|TikTok|com.zhiliaoapp.musically,com.ss.android.ugc.trill,com.ss.android.ugc.aweme|music|524B65|161723|TT
+Global|TikTok Lite|com.zhiliaoapp.musically.go,com.tiktok.lite.go|music|677583|27394D|LITE
+Global|Threads|com.instagram.barcelona|thread|6A717B|17191F|TH
+Global|Reddit|com.reddit.frontpage|chat|FF9A69|B73223|R
+Global|Signal|org.thoughtcrime.securesms|chat|6BA8F7|2456B0|S
+Global|Viber|com.viber.voip|phone|BB94E9|624598|V
+Global|LINE|jp.naver.line.android|chat|85D478|248849|LINE
+Global|WeChat|com.tencent.mm|twochat|8FD679|398B36|WC
+Global|LinkedIn|com.linkedin.android|person|74B3DE|14558A|in
+Global|Instagram Lite|com.instagram.lite|camera|D387BE|9C465C|LITE
+Global|Google Docs|com.google.android.apps.docs.editors.docs|doc|8BB9FA|2A66B7|D
+Global|Google Slides|com.google.android.apps.docs.editors.slides|slide|F2C36A|B77A1D|S
+Global|Google Tasks|com.google.android.apps.tasks|check|86ACF5|365AB2|T
+Global|Microsoft Word|com.microsoft.office.word|doc|79ADF0|1D4A8F|W
+Global|Microsoft Excel|com.microsoft.office.excel|grid|78C59A|2C7352|X
+Global|Microsoft PowerPoint|com.microsoft.office.powerpoint|slide|F5A26E|A44B32|P
+Global|Microsoft Teams|com.microsoft.teams|twochat|AA9CEF|5A4BA3|T
+Global|Microsoft Edge|com.microsoft.emmx|globe|6BD2CF|2862B2|E
+Global|Microsoft Authenticator|com.azure.authenticator|shield|78ADE9|285E96|M
+Global|Uber|com.ubercab|car|81858D|22252C|U
+Global|Airbnb|com.airbnb.android|home|F99B9E|C74D64|A
+Global|Booking.com|com.booking|home|689EE7|235092|B
+Global|Temu|com.einnovation.temu|bag|F8B778|D46528|T
+Global|SHEIN|com.zzkko|bag|7C8189|282B32|S
+Global|AliExpress|com.alibaba.aliexpresshd|bag|F9A06D|C54931|AE
+Iranian apps|روبیکا Rubika|ir.resaneh1.iptv|twochat|B0D36A|5E8730|R
+Iranian apps|ایتا Eitaa|ir.eitaa.messenger|chat|F7BD7D|C66B25|E
+Iranian apps|بله Bale|ir.nasim|chat|72CBA9|25856A|B
+Iranian apps|سروش پلاس Soroush|mobi.mmdt.ottplus|chat|7BD1CE|258B9B|S+
+Iranian apps|آیگپ iGap|net.iGap|twochat|7ABCF0|295FA7|iG
+Iranian apps|شاد Shad|ir.medu.shad|book|83CA97|367E64|SH
+Iranian apps|بازار Bazaar|com.farsitel.bazaar|bag|8BC984|338652|B
+Iranian apps|مایکت Myket|ir.mservices.market|bag|82BEF6|275DAA|M
+Iranian apps|ترب Torob|ir.torob|search|F7898D|B82C3D|T
+Iranian apps|دیوار Divar|ir.divar|home|E98A87|AA333C|D
+Iranian apps|شیپور Sheypoor|com.sheypoor.mobile|horn|82B7F1|315FA1|S
+Iranian apps|اسنپ Snapp|cab.snapp.passenger|car|72CA9A|21875D|S
+Iranian apps|تپسی Tapsi|taxi.tap30.passenger|car|F3A56B|B94B31|T
+Iranian apps|نشان Neshan|org.rajman.neshan.traffic.tehran.navigator|pin|76B0F2|315CA1|N
+Iranian apps|بلد Balad|com.baladmaps|pin|9DBE65|587B34|B
+Iranian apps|آپارات Aparat|com.aparat|film|F68EAA|AD355D|A
+Iranian apps|فیلیمو Filimo|com.aparat.filimo|tv|E5B965|916A25|F
+Iranian apps|نماوا Namava|com.shatelland.namava.mobile|tv|79B8F3|2F5EAD|N
+Iranian apps|فیلم‌نت Filmnet|ir.filmnet.android|film|8FA4C9|3B4A79|FN
+Iranian apps|بام Baam|ir.bmi.bam.nativeweb|bank|81C6BE|37887F|B
+Iranian apps|ویپاد Wepod|com.dotin.wepod|bank|BC9EE9|6D55A9|W
+Iranian apps|همراه کارت Hamrah Card|com.adpdigital.mbs.ayande|card|8BD3AB|347C53|HC
+Iranian apps|آپ Asan Pardakht|com.sibche.aspardproject.app|card|F08D87|B34037|AP
+Iranian apps|724|ir.sep.sesoot|card|8AD6B9|28876C|724
+Iranian apps|تاپ TOP|ir.tgbs.peccharge|card|8CB5F0|3A62A1|TOP
+Iranian apps|همراه من My MCI|ir.mci.ecareapp|sim|80BDDD|2D789C|MCI
+Iranian apps|ایرانسل من My Irancell|com.myirancell|sim|EFD780|BD8A25|MTN
+Iranian apps|سامانتل من My Samantel|com.mysamantel,com.samantel.my|sim|BA88D9|67408E|ST
+Iranian apps|اسنپ فود Snappfood|com.zoodfood.android,com.zoodfood.android.play|food|F58DC0|BC3D79|SF
+Iranian apps|اکالا Okala|com.okala|cart|F28D70|C34739|O
+Iranian apps|قبضینو Ghabzino|ir.ayantech.ghabzino|bill|78C3D6|27798F|G
+Media & creative|CapCut|com.lemon.lvoverseas,com.lemon.lv|film|ADB9CA|535966|CC
+Media & creative|InShot|com.camerasideas.instashot|camera|F59F92|B53A51|IS
+Media & creative|VN|com.frontrow.vlog|film|8594B5|35456C|VN
+Media & creative|Canva|com.canva.editor|brush|88B4F3|6550B0|C
+Media & creative|Picsart|com.picsart.studio|brush|C1A0EF|774DAC|P
+Media & creative|Lightroom|com.adobe.lrmobile|camera|6F9DC3|214666|Lr
+Media & creative|Snapseed|com.niksoftware.snapseed|leaf|91C987|408440|SS
+Media & creative|Adobe Acrobat|com.adobe.reader|doc|F08D83|AD3834|PDF
+Media & creative|VLC|org.videolan.vlc|cone|FFC27C|D36C28|VLC
+Media & creative|MX Player|com.mxtech.videoplayer.ad,com.mxtech.videoplayer.pro|play|7FB9F3|2F59AA|MX
+Media & creative|SoundCloud|com.soundcloud.android|music|FEB27C|D65D26|SC
+Media & creative|Deezer|deezer.android.app|music|C397E9|6A418D|D
+Media & creative|Twitch|tv.twitch.android.app|tv|B99DEB|6843AC|TW
+Media & creative|Disney Plus|com.disney.disneyplus|star|7C9ACC|233B77|D+
+Media & creative|Max|com.wbd.stream,com.hbo.hbonow,com.wbd.hbomax|tv|8CA2D9|3C4894|MAX
+Games|Call of Duty Mobile|com.activision.callofduty.shooter,com.garena.game.codm|target|ADB2A0|4A5146|COD
+Games|PUBG Mobile|com.tencent.ig,com.pubg.krmobile,com.vng.pubgmobile,com.rekoo.pubgm|helmet|C7AD80|796247|PUBG
+Games|Clash of Clans|com.supercell.clashofclans|castle|EAAC73|AF5E36|COC
+Games|Brawl Stars|com.supercell.brawlstars|star|F6CC75|B97A2B|BS
+Games|Roblox|com.roblox.client,com.roblox.client.samsunggalaxy|cube|A4A7B5|414657|RB
+Games|Free Fire|com.dts.freefireth,com.dts.freefiremax|flame|F7B66C|BA4D26|FF
+Games|Subway Surfers|com.kiloo.subwaysurf|train|7EC5DC|287C9B|SS
+Games|Clash Royale|com.supercell.clashroyale|crown|8AACED|3455A2|CR
+Games|Block Blast|com.block.juggle|blocks|84B6F0|4468AF|BB
+Games|Among Us|com.innersloth.spacemafia|planet|D98795|94364F|AU
+Games|Asphalt Legends|com.gameloft.android.ANMP.GloftA9HM|car|C1A0DA|6A3C90|A
+Games|eFootball|jp.konami.pesam|ball|A2BCF5|4D5BA4|eF
+Games|FC Mobile|com.ea.gp.fifamobile|ball|9CC99B|3A7A53|FC
+Games|Mobile Legends|com.mobile.legends|crest|B3A6DA|61528E|ML
+Games|Honkai Star Rail|com.HoYoverse.hkrpgoversea,com.miHoYo.hkrpg,com.HoYoverse.hkrpgsamsung|planet|A5B9EA|4C62AC|HSR
+Games|Terraria|com.and.games505.Terraria,com.and.games505.TerrariaPaid|leaf|A9C783|517A3A|TR
+Games|Geometry Dash|com.robtopx.geometryjump,com.robtopx.geometryjumplite|cube|F7D579|AF8728|GD
+Developer tools|Magisk|com.topjohnwu.magisk|mask|A5C2A6|496F56|M
+Developer tools|KernelSU|me.weishu.kernelsu|chip|AA9DDF|5A478D|KSU
+Developer tools|APatch|me.bmax.apatch|chip|86C4C9|387782|AP
+Developer tools|Shizuku|moe.shizuku.privileged.api|drop|9BBCEC|426BA5|SH
+Developer tools|Termux|com.termux|terminal|74818E|26313D|>_
+Developer tools|Aurora Store|com.aurora.store|bag|A99CE8|5D4A9B|A
+Developer tools|Obtainium|dev.imranr.obtainium,dev.imranr.obtainium.fdroid|download|A5BDDC|4D6891|O
+Developer tools|Droid-ify|com.looker.droidify|download|93C8B1|3E8064|D
+Developer tools|ZArchiver|ru.zdevs.zarchiver|zip|B4CC8A|64883B|ZIP
+Developer tools|MiXplorer|com.mixplorer|folder|B1D1E1|528BA8|MiX
+Developer tools|SD Maid SE|eu.darken.sdmse|brush|B9CB95|75894A|SD
+Developer tools|Tasker|net.dinglisch.android.taskerm|gear|E7BB75|AF722E|T
+Developer tools|MacroDroid|com.arlosoft.macrodroid|gear|80ABC8|3B6E96|MD
+Developer tools|Bitwarden|com.x8bit.bitwarden|shield|7FA8F1|2C57A5|BW
+Developer tools|Proton VPN|ch.protonvpn.android|shield|AC9AEB|56409B|PV
+Developer tools|Proton Mail|ch.protonmail.android|mail|B39BEA|684DA5|PM
+Developer tools|WireGuard|com.wireguard.android|shield|EA9C99|AC4447|WG
+Developer tools|Hiddify|app.hiddify.com|shield|86C8A9|338566|H
+Developer tools|v2rayNG|com.v2ray.ang|globe|80BFD1|39788D|V2
+Developer tools|Aegis|com.beemdevelopment.aegis|lock|A3B6D4|48678E|2FA
+Samsung|Good Lock|com.samsung.android.goodlock|lock|D09FE4|744F93|GL
+Samsung|Theme Park|com.samsung.android.themedesigner|brush|A4C9DD|527995|TP
+Samsung|Samsung Members|com.samsung.android.voc|person|83ADF4|365EA3|SM
+Samsung|Smart Switch|com.sec.android.easyMover|transfer|8BC1E4|3775A1|SS
+Samsung|Secure Folder|com.samsung.knox.securefolder|folder|9BB7E9|4C66A0|SF
+Samsung|Device Care|com.samsung.android.lool|gear|9BC9C5|44837C|DC
+Xiaomi & Redmi|Mi Gallery|com.miui.gallery|camera|8CA9DB|465B91|MI
+Xiaomi & Redmi|Mi Security|com.miui.securitycenter|shield|8CCBA2|448557|MI
+Xiaomi & Redmi|Mi Themes|com.android.thememanager|brush|D7ABD7|985B91|MI
+Xiaomi & Redmi|Mi File Manager|com.mi.android.globalFileexplorer,com.android.fileexplorer|folder|E5C57D|A78331|MI
+Xiaomi & Redmi|Mi Browser|com.mi.globalbrowser,com.android.browser|globe|88B6E2|416EAD|MI
+Xiaomi & Redmi|Mi Remote|com.duokan.phone.remotecontroller|remote|A0B6D4|536F91|MI
+Xiaomi & Redmi|GetApps|com.xiaomi.mipicks,com.xiaomi.market|bag|D9A3D9|98629C|MI
+Xiaomi & Redmi|Mi Music|com.miui.player|music|F0A0A7|B64D62|MI
+Xiaomi & Redmi|Mi Video|com.miui.videoplayer|film|9BB6EB|4C69AC|MI
+Xiaomi & Redmi|Mi Notes|com.miui.notes|doc|E2C47C|AB883E|MI
+Xiaomi & Redmi|Mi Weather|com.miui.weather2|sun|8DC8E8|3B75A7|MI
+Xiaomi & Redmi|Mi Calculator|com.miui.calculator|calc|A9B5C8|4F607B|MI
+Xiaomi & Redmi|Mi Clock|com.android.deskclock|clock|C2C1C2|62666E|MI
+Xiaomi & Redmi|Mi Calendar|com.xiaomi.calendar|calendar|EF9C91|AD4E4A|MI
+OnePlus OPPO Realme|OPPO Gallery|com.coloros.gallery3d|camera|8DCB9E|42875D|OP
+OnePlus OPPO Realme|OnePlus Gallery|com.oneplus.gallery|camera|F1A29E|B04B4C|1+
+OnePlus OPPO Realme|Files|com.coloros.filemanager,com.oplus.filemanager,com.oneplus.filemanager|folder|E3C27C|987632|OP
+OnePlus OPPO Realme|Notes|com.coloros.note,com.oneplus.note|doc|E4C980|A78937|OP
+OnePlus OPPO Realme|Weather|com.coloros.weather2,com.oneplus.weather|sun|83BEE9|3677A8|OP
+OnePlus OPPO Realme|Clock|com.coloros.alarmclock|clock|B1BECD|5A687D|OP
+OnePlus OPPO Realme|Calculator|com.coloros.calculator|calc|B1BAD3|596982|OP
+OnePlus OPPO Realme|OPPO Music|com.oppo.music|music|8CCBA9|397F60|OP
+OnePlus OPPO Realme|OPPO App Market|com.heytap.market,com.oppo.market|bag|8BC6B9|418B7B|OP
+OnePlus OPPO Realme|OPPO Browser|com.heytap.browser,com.coloros.browser|globe|8AC2E7|4075AB|OP
+OnePlus OPPO Realme|Clone Phone|com.oneplus.backuprestore,com.coloros.backuprestore|transfer|8DBEE2|3A74A6|OP
+OnePlus OPPO Realme|Game Space|com.coloros.gamespace,com.coloros.gamespaceui|controller|9BBD9B|527C51|OP
+OnePlus OPPO Realme|OnePlus Health|com.oneplus.health.international,com.oplus.health|heart|E5A0A3|AA515B|OP
+Vivo|V-Appstore|com.bbk.appstore|bag|A8C2F0|526EB1|V
+Vivo|Vivo Browser|com.vivo.browser|globe|9BC5F0|4577AD|V
+Vivo|Vivo Notes|com.vivo.notes|doc|E6C980|AB8535|V
+Vivo|Vivo Health|com.vivo.health,com.vivo.exhealth|heart|E5A3AD|A84E68|V
+Vivo|Vivo Game Space|com.vivo.game|controller|9EADEB|5361A1|V
+Vivo|Vivo Photos|com.vivo.gallery,com.android.gallery3d|camera|A6C2E7|5876AC|V
+Vivo|Vivo Files|com.vivo.filemanager|folder|E9C985|A48138|V
+Vivo|Vivo Weather|com.vivo.weather|sun|8FBDE5|457AA9|V
+Vivo|Vivo Music|com.android.bbkmusic|music|B8A8E9|7358A7|V
+Vivo|Vivo Clock|com.android.BBKClock|clock|B8C1CE|667386|V

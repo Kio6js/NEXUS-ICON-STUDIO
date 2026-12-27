@@ -1,0 +1,64 @@
+name: Studio patch
+on:
+  workflow_dispatch:
+    inputs:
+      patch:
+        description: Base64 encoded source ZIP
+        required: true
+        type: string
+permissions:
+  contents: read
+jobs:
+  compile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Apply validated source paths
+        env:
+          PATCH: ${{ inputs.patch }}
+        run: python3 tools/apply-source.py
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.9'
+      - run: sdkmanager "platforms;android-35" "build-tools;35.0.0"
+      - run: gradle --no-daemon :app:assembleRelease
+      - uses: actions/upload-artifact@v4
+        with:
+          name: studio-unsigned
+          path: app/build/outputs/apk/release/app-release-unsigned.apk
+          if-no-files-found: error
+  sign:
+    needs: compile
+    if: vars.STUDIO_SIGN == 'true'
+    environment: studio-release
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: studio-unsigned
+      - run: sdkmanager "build-tools;35.0.0"
+      - name: Sign reviewed artifact
+        env:
+          STORE: ${{ secrets.STUDIO_KEYSTORE_B64 }}
+          PASS: ${{ secrets.STUDIO_STORE_PASSWORD }}
+          KEY: ${{ secrets.STUDIO_KEY_PASSWORD }}
+          ALIAS: ${{ secrets.STUDIO_ALIAS }}
+        run: |
+          set -eu
+          B="$ANDROID_HOME/build-tools/35.0.0"
+          trap 'rm -f "$RUNNER_TEMP/key.p12"' EXIT
+          printf '%s' "$STORE" | base64 -d > "$RUNNER_TEMP/key.p12"
+          "$B/zipalign" -f -P 16 4 app-release-unsigned.apk aligned.apk
+          "$B/apksigner" sign --ks "$RUNNER_TEMP/key.p12" --ks-pass env:PASS --key-pass env:KEY --ks-key-alias "$ALIAS" --out StudioUpdate.apk aligned.apk
+          "$B/apksigner" verify StudioUpdate.apk
+      - uses: actions/upload-artifact@v4
+        with:
+          name: studio-signed
+          path: StudioUpdate.apk

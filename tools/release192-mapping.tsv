@@ -1,0 +1,31 @@
+app	package	drawable	status
+BakaSU	hidiyj.calxpg.uzgrnc	ic_r17_bakasu_resukisu	device report
+Calendar	com.oplus.calendar	ic_r192_oppo_calendar	device report
+Compass	com.coloros.compass2	ic_r192_oppo_compass	device report
+Core Patch N	org.lsposed.corepatch	ic_r192_core_patch_n	device report
+Dolby Atmos	org.lunaris.dolby	ic_r192_dolby_atmos	device report
+DT2W	com.saanos.dt2w	ic_r192_dt2w	device report
+Duchamp Essential	com.saan.duchamp.essential	ic_r192_duchamp_essential	device report
+Game Assistant	com.oplus.games	ic_r192_oppo_game_assistant	device report
+Google TV	com.google.android.videos	ic_r192_google_tv	device report
+Hamrah-E-Aval	com.android.stk	ic_r192_hamrah_e_aval	device report
+iOS Keyboard	io.github.lucf15.blurkeyboard.ngqvbl	ic_r192_ios_keyboard	device report
+IR Remote	com.oplus.consumerIRApp	ic_r192_oppo_ir_remote	device report
+Junior	com.samanpr.blujr	ic_r192_blu_junior	device report
+Lens	com.google.ar.lens	ic_r192_google_lens	device report
+Mind Pilot	com.oplus.aiassistant	ic_r192_oppo_mind_pilot	device report
+Mind Space	com.oplus.aimemory	ic_r192_oppo_mind_space	device report
+Music	com.heytap.music	ic_global_oneplus_oppo_realme_oppo_music	device report
+OCloud	com.heytap.cloud	ic_r192_oppo_ocloud	device report
+OSee	com.coloros.ocrscanner	ic_r192_oppo_osee	device report
+Phone Manager	com.coloros.phonemanager	ic_r192_oppo_phone_manager	device report
+Recorder	com.coloros.soundrecorder	ic_r192_oppo_recorder	device report
+Theme Store	com.oplus.themestore	ic_r192_oppo_theme_store	device report
+TOYO VPN	com.toyonvpn.freevpn	ic_r192_toyo_vpn	device report
+UAC SNI Spoofer	com.uacspoofer.mobile	ic_r192_uac_sni_spoofer	device report
+WPS Office	cn.wps.moffice_eng	ic_r192_wps_office	device report
+XiaomiParts	com.bomb.xiaomiparts	ic_r192_xiaomi_parts	device report
+徕卡一瞬	com.kobbin.leica.wmrebuild	ic_r192_leica_moment	device report
+Hitman Sniper	com.squareenixmontreal.hitmansniperandroid	ic_r192_hitman_sniper	package verified; activity candidates, device verification pending
+Hitman GO	com.squareenixmontreal.hitmango	ic_r192_hitman_go	package verified; activity candidates, device verification pending
+Lara Croft GO	com.squareenixmontreal.lcgo	ic_r192_lara_croft_go	package verified; activity candidates, device verification pending

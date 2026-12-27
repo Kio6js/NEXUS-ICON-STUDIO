@@ -1,0 +1,12 @@
+Nexus Universal 1.0 (2.3.0) • Copyright 2026 Kiyarash Farhid
+The Nexus application code is free software under the GNU General Public License, version 3 or any later version. You may redistribute and modify it under those terms. It comes without warranty, including merchantability or fitness for a particular purpose. See GPL-3.0.txt.
+Corresponding source: NexusUniversal_Source.zip, supplied alongside the APK.
+
+KernelSU contributors • GPL-3.0-or-later
+https://github.com/tiann/KernelSU/tree/6f02d30148555d8bed2ac4a2da8e8063013bfa59/manager/app/src/main/java/me/weishu/kernelsu/ui/component
+Modified 2026-12-18 for Nexus Retro. DampedDragAnimation.kt and DragGestureInspector.kt adapted for Nexus input, accessibility, reduced motion and rendering. FloatingBottomBar.kt motion math and gesture handling adapted in RenaissanceActivity.kt. The upstream bar credits the compose-miuix-ui IosLiquidGlassNavigationBar example, Apache License 2.0. See Apache-2.0.txt. No KernelSU root functions are included.
+
+The GPL notice covers application code. Artwork, marks, reference data and fonts retain their respective owners and terms. See ASSET_CREDITS.md, LAWNICONS-NOTICE.txt and fonts/ license files. No additional rights to third-party artwork are granted.
+
+Launcher editions: Nexus Glass 2007, Leather 2010, Steel 2012, Prism 2026, Hyper 4, Nothing-inspired Mono.
+Each edition is an independently signed Android launcher resource pack. The host reconstructs each APK byte-for-byte from its existing art and signed index. User confirmation and compatible launcher are required.

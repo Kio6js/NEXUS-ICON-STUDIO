@@ -1,0 +1,25 @@
+# App label|Package|exact launcher activity
+Arman VPN|com.arman.firefoxvpn|com.arman.firefoxvpn.MainActivity
+blu|com.samanpr.blu|com.samanpr.blu.BLUE
+Chand|com.chand.android|com.chand.android.MainActivity
+Chess|com.chess|com.chess.splash.SplashActivity
+Claude|com.anthropic.claude|com.anthropic.claude.mainactivity.MainActivity
+CPU-Z|com.cpuid.cpu_z|com.cpuid.cpu_z.MainActivity
+DarkTunnel|net.darktunnel.app|net.darktunnel.app.MainActivity
+DeepSeek|com.deepseek.chat|com.deepseek.chat.MainActivity
+Digikala|com.digikala|com.digikala.MainActivityDefault
+exteraGram|com.exteragram.messenger|com.exteragram.messenger.DefaultIcon
+Genshin Impact|com.miHoYo.GenshinImpact|com.miHoYo.GetMobileInfo.MainActivity
+Glyph|com.nothing.glyph|com.nothing.glyph.MainActivity
+Gram|io.gramwallet.app|org.mytonwallet.app.MainActivity
+Grok|ai.x.grok|ai.x.grok.main.GrokActivity
+Hitman BMR|com.feralinteractive.hitmanbloodmoney_android|com.feralinteractive.hitmanbloodmoney_android.MainActivity
+Muse|com.facebook.aura|com.facebook.aura.main.AuraMainActivity
+MyRighTel|ir.rightel.myrightel|ir.rightel.myrightel.MainActivity
+PixelLab|com.imaginstudio.imagetools.pixellab|com.imaginstudio.imagetools.pixellab.MainActivity
+Play Games|com.google.android.play.games|com.google.android.gms.games.ui.destination.main.MainActivity
+Psiphon|com.psiphon3.subscription|ca.psiphon.psiphon4.MainActivity
+RocketTunnel|com.hypertunnel.android|com.hypertunnel.android.MainActivity
+Safety|com.google.android.apps.safetyhub|com.google.android.apps.safetyhub.LauncherActivity
+Wild Rift|com.riotgames.league.wildrift|com.tencent.lolm.lgame
+ZArchiver Pro|ru.zdevs.zarchiver.pro|ru.zdevs.zarchiver.pro.ZArchiver

@@ -1,0 +1,129 @@
+PPSSPP Gold|Emulators|org.ppsspp.ppssppgold|org.ppsspp.ppssppgold.PpssppActivity
+RetroArch Plus|Emulators|com.retroarch.aarch64|
+ePSXe|Emulators|com.epsxe.ePSXe|
+FPse|Emulators|com.emulator.fpse|com.emulator.fpse.Main
+Redream|Emulators|io.recompiled.redream|
+DOSBox Turbo|Emulators|com.fishstix.dosbox|
+OpenTTD|Game ports|org.openttd.sdl|
+Mindustry|Games|io.anuke.mindustry|
+Unciv|Games|com.unciv.app|com.unciv.app.AndroidLauncher
+Shattered Pixel Dungeon|Games|com.shatteredpixel.shatteredpixeldungeon|
+Cataclysm DDA|Game ports|com.cleverraven.cataclysmdda|
+The Battle of Polytopia|Games|air.com.midjiwan.polytopia|
+Mini Metro|Games|nz.co.codepoint.minimetro|
+Super Hexagon|Games|com.distractionware.superhexagon|
+Threes!|Games|vo.threes.exclaim|
+Baba Is You|Games|org.hempuli.baba|
+GRIS|Game ports|com.devolver.grispaid|
+Gorogoa|Games|unity.Annapurna.Gorogoa|
+Donut County|Games|com.annapurnainteractive.DonutCounty|
+Florence|Games|com.mountains.feathertop|
+Monument Valley 2|Games|com.ustwo.monumentvalley2|
+The Room: Old Sins|Games|com.FireproofStudios.TheRoom4|
+The House of Da Vinci|Games|com.bluebraingames.thehouseofdavinci|
+The House of Da Vinci 2|Games|com.bluebraingames.thehouseofdavinci2|
+Botanicula|Games|air.com.amanitadesign.botanicula|
+Machinarium|Game ports|air.net.machinarium.Machinarium.GP|
+Samorost 3|Games|amanita_design.samorost3.GP|
+CHUCHEL|Games|air.com.amanitadesign.chuchel.gp|
+Reigns|Games|com.devolver.reigns|
+Reigns: Her Majesty|Games|com.devolver.reigns2|
+Reigns: Game of Thrones|Games|com.devolver.reignsGot|
+Kingdom Two Crowns|Game ports|com.rawfury.kingdom2crowns|
+Bad North|Game ports|com.PlausibleConcept.BadNorthFull|
+Kingdom Rush|Games|com.ironhidegames.android.kingdomrush|
+Kingdom Rush Frontiers|Games|com.ironhidegames.android.kingdomrushfrontiers|
+Microsoft Defender|Privacy & network|com.microsoft.scmx|
+Microsoft Lists|Professional tools|com.microsoft.lists.public|
+Microsoft Remote Desktop|Professional tools|com.microsoft.rdc.androidx|
+Microsoft SwiftKey Beta|Professional tools|com.touchtype.swiftkey.beta|com.touchtype.LauncherActivity,com.touchtype.LauncherActivityIcon
+Microsoft Power BI|Professional tools|com.microsoft.powerbim|com.microsoft.powerbi.ui.home.HomeActivity
+Microsoft Whiteboard|Professional tools|com.microsoft.whiteboard.publicpreview|
+Amazon Seller|Professional tools|com.amazon.sellermobile.android|
+Firefox Focus|Privacy & network|org.mozilla.focus|org.mozilla.focus.activity.MainActivity
+Firefox Klar|Privacy & network|org.mozilla.klar|org.mozilla.focus.activity.MainActivity
+DuckDuckGo|Privacy & network|com.duckduckgo.mobile.android|com.duckduckgo.app.launch.LaunchActivity,com.duckduckgo.mobile.android.activity.DuckDuckGo
+Brave Beta|Privacy & network|com.brave.browser_beta|
+Brave Nightly|Privacy & network|com.brave.browser_nightly|
+Bitwarden Authenticator|Privacy & network|com.bitwarden.authenticator|
+Ente Auth|Privacy & network|io.ente.auth|
+2FAS Auth|Privacy & network|com.twofasapp|
+Proton Pass|Privacy & network|proton.android.pass|
+Proton Drive|Privacy & network|me.proton.android.drive|
+Proton Calendar|Privacy & network|me.proton.android.calendar|
+Standard Notes|Professional tools|com.standardnotes|
+Notesnook|Professional tools|com.streetwriters.notesnook|
+Joplin|Professional tools|net.cozic.joplin|
+Obsidian|Professional tools|md.obsidian|
+Logseq|Professional tools|com.logseq.app|
+AnkiDroid|Professional tools|com.ichi2.anki|
+Mimo|Developer tools|com.getmimo|
+Sololearn|Developer tools|com.sololearn|com.sololearn.app.activities.LauncherActivity
+Dcoder|Developer tools|com.paprbit.dcoder|
+Code Editor|Developer tools|com.rhmsoft.code|
+ConnectBot|Developer tools|org.connectbot|org.connectbot.HostListActivity
+JuiceSSH|Developer tools|com.sonelli.juicessh|com.sonelli.juicessh.activities.MainActivity
+Hacker's Keyboard|Developer tools|org.pocketworkstation.pckeyboard|org.pocketworkstation.pckeyboard.Main
+Ampere|Professional tools|com.gombosdev.ampere|
+Castro|Professional tools|com.itemstudio.castro|
+MiXplorer Silver|Professional tools|com.mixplorer.silver|
+Total Commander|Professional tools|com.ghisler.android.TotalCommander|
+FX File Explorer|Professional tools|nextapp.fx|
+RAR|Professional tools|com.rarlab.rar|
+7Zipper|Professional tools|org.joa.zipperplus7|
+Syncthing-Fork|Privacy & network|com.github.catfriend1.syncthingandroid|
+Fing|Privacy & network|com.overlook.android.fing|com.overlook.android.fing.FingActivity,com.overlook.android.fing.MainActivity
+Sony Creators App|Media & creative|jp.co.sony.ips.portalapp|
+Sony Sound Connect|Media & creative|com.sony.songpal.mdr|
+Sony Imaging Edge Mobile|Media & creative|com.sony.playmemories.mobile|com.sony.playmemories.mobile.splash.SplashActivity
+Sony Music Center|Media & creative|com.sony.songpal|com.sony.songpal.app.view.overview.DeviceAndGroupActivity
+Camera FV-5|Media & creative|com.flavionet.android.camera.pro|com.flavionet.android.camera.Main,com.flavionet.android.camera.pro.Main
+ProShot|Media & creative|com.riseupgames.proshot2|
+Filmora|Media & creative|com.wondershare.filmorago|com.wondershare.filmorago.activity.WelcomeActivity
+KineMaster|Media & creative|com.nexstreaming.app.kinemasterfree|
+Alight Motion|Media & creative|com.alightcreative.motion|
+Polish|Media & creative|photo.editor.photoeditor.photoeditorpro|
+PhotoRoom|Media & creative|com.photoroom.app|
+ibis Paint X|Media & creative|jp.ne.ibis.ibispaintx.app|
+Infinite Painter|Media & creative|com.brakefield.painter|
+Sketchbook|Media & creative|com.adsk.sketchbook|
+Krita|Media & creative|org.krita|
+FL Studio Mobile|Media & creative|com.imageline.FLM|
+BandLab|Media & creative|com.bandlab.bandlab|
+Koala Sampler|Media & creative|com.elf.koalasampler|
+Musicolet|Media & creative|in.krosbits.musicolet|in.krosbits.musicolet.MusicActivity
+AIMP|Media & creative|com.aimp.player|com.aimp.player.activities.MainActivity,com.aimp.player.views.Main.MainActivity,com.aimp.player.views.MainActivity.MainActivity
+USB Audio Player PRO|Media & creative|com.extreamsd.usbaudioplayerpro|com.extreamsd.usbaudioplayershared.MediaPlaybackActivity
+Symfonium|Media & creative|app.symfonik.music.player|
+Plexamp|Media & creative|tv.plex.labs.plexamp|
+AntennaPod|Media & creative|de.danoeh.antennapod|de.danoeh.antennapod.activity.MainActivity,de.danoeh.antennapod.activity.SplashActivity
+Podcast Addict|Media & creative|com.bambuna.podcastaddict|com.bambuna.podcastaddict.activity.PodcastListActivity
+Google One|Global|com.google.android.apps.subscriptions.red|
+Google Arts & Culture|Global|com.google.android.apps.cultural|
+Google Fit|Global|com.google.android.apps.fitness|
+Google Opinion Rewards|Global|com.google.android.apps.paidtasks|
+Google News|Global|com.google.android.apps.magazines|
+Google Go|Global|com.google.android.apps.searchlite|
+Microsoft Family Safety|Global|com.microsoft.familysafety|
+Amazon Alexa|Global|com.amazon.dee.app|com.amazon.dee.app.Launcher
+Amazon Photos|Global|com.amazon.clouddrive.photos|com.amazon.clouddrive.photos.display.LauncherActivity
+Thunderbird|Global|net.thunderbird.android|
+Vivaldi Snapshot|Global|com.vivaldi.browser.snapshot|
+Samsung Internet Beta|Global|com.sec.android.app.sbrowser.beta|com.sec.android.app.sbrowser.SBrowserMainActivity
+Samsung Global Goals|Global|com.samsung.sree|
+LG ThinQ|Global|com.lgeha.nuts|
+Nothing Community|Global|com.nothing.community|
+Xiaomi Home|Global|com.xiaomi.smarthome|com.xiaomi.smarthome.SmartHomeMainActivity
+Zepp Life|Global|com.xiaomi.hm.health|com.xiaomi.hm.health.activity.StartUpActivity
+Mi Fitness|Global|com.xiaomi.wearable|
+Huawei Health|Global|com.huawei.health|
+Huawei AI Life|Global|com.huawei.smarthome|
+Garmin Connect|Global|com.garmin.android.apps.connectmobile|
+Fitbit|Global|com.fitbit.FitbitMobile|
+Strava|Global|com.strava|
+Nike Run Club|Global|com.nike.plusone|
+Adidas Running|Global|com.runtastic.android|
+MyFitnessPal|Global|com.myfitnesspal.android|
+YAZIO|Global|com.yazio.android|com.yazio.android.feature.splash.SplashActivity
+Komoot|Global|de.komoot.android|
+AllTrails|Global|com.alltrails.alltrails|
