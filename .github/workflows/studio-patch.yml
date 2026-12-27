@@ -27,6 +27,8 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.9'
+      - uses: android-actions/setup-android@v4
+      - uses: android-actions/setup-android@v4
       - run: sdkmanager "platforms;android-35" "build-tools;35.0.0"
       - run: gradle --no-daemon :app:assembleRelease
       - uses: actions/upload-artifact@v4
@@ -43,6 +45,8 @@ jobs:
       - uses: actions/download-artifact@v4
         with:
           name: studio-unsigned
+      - uses: android-actions/setup-android@v4
+      - uses: android-actions/setup-android@v4
       - run: sdkmanager "build-tools;35.0.0"
       - name: Sign reviewed artifact
         env:
