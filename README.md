@@ -3,7 +3,7 @@ An open-source Android icon studio bringing back the soul of classic design. 13,
 
 **Back when icons had a soul.**
 
-Android 6.0+ · Version 1.0.1 Aurora · Seven collections · No root required
+Android 6.0+ · Version 1.0.2 Aurora · Seven collections · No root required
 
 [Quick start](#quick-start) · [Collections](#collections) · [Icon Doctor](#icon-doctor) · [Build from source](#build-from-source) · [Contributing](#contributing) · [Licensing](#licensing)
 
@@ -15,7 +15,7 @@ Nexus Retro is built in Kotlin and Java with Jetpack Compose and Android Views. 
 
 ## Quick start
 
-1. Install the Studio APK from a trusted build of this project. The Aurora build is named `Nexus-Aurora-1.0.1.apk`.
+1. Install the Studio APK from a trusted build of this project. The Aurora build is named `Nexus-Aurora-1.0.2.apk`.
 2. Open **Icon styles** or **Time Machine**. Pick a collection and browse the gallery. Studio remembers your selection.
 3. For **Original**, select the main Nexus pack in your launcher's icon settings. For another style, open **Settings → Icon pack plugins** in Studio and install the matching companion pack.
 4. If Android asks for permission to install from Studio, allow it only if you trust the build. Return to Studio, tap **Install** again, and confirm the system prompt.
@@ -79,7 +79,7 @@ The part before the slash is the package. Everything after it identifies the lau
 4. Open an issue with the relevant lines and the actual version shown in Studio. In 3.3.1, the copied report header can still show an older version.
 
 ```text
-Studio version    1.0.1 Aurora
+Studio version    1.0.2 Aurora
 Device            A142
 Android           17
 Launcher          com.nothing.launcher
@@ -88,6 +88,12 @@ App               Psiphon
 Component         com.psiphon3/ca.psiphon.psiphon4.MainActivity
 Observed          The launcher shows the original app icon.
 ```
+
+### 1.0.2 Aurora · Travel to 2007
+
+Open Travel to 2007 from Home or Time Machine. A blue glass toolbar and a grid of twelve shortcuts replace the numbered menu. Choose Lagoon, Sunset or Graphite for the desktop. Browse 1,505 classic icons by category, switch grid density, export PNGs or clear the local list of up to 32 recent icons. Favorites are shared with the main gallery. Preview and Apply switch Studio to the 2007 collection and open the relevant full-screen tool. Back from the desktop returns to Aurora.
+
+The floating dock now sits over a color band that responds to tab changes. Discover adds five tappable suggestions on Home and Styles. The strip stays clear of the last controls and remains absent in the classic desktop.
 
 ### 1.0.1 Aurora · Hotfix
 

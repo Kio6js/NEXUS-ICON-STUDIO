@@ -1,4 +1,4 @@
-name: Nexus 1.0.1 Aurora
+name: Nexus 1.0.2 Aurora
 on:
   workflow_dispatch:
   push:
@@ -32,7 +32,7 @@ jobs:
           python3 tools/test-aurora.py "$APK"
       - uses: actions/upload-artifact@v4
         with:
-          name: Nexus_Aurora_1.0.1_unsigned
+          name: Nexus_Aurora_1.0.2_unsigned
           path: app/build/outputs/apk/release/app-release-unsigned.apk
           if-no-files-found: error
           retention-days: 7

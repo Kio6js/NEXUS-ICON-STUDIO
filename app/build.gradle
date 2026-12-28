@@ -11,8 +11,8 @@ android {
         applicationId 'io.nexus.retroicons'
         minSdk 23
         targetSdk 34
-        versionCode 46
-        versionName "1.0.1"
+        versionCode 47
+        versionName "1.0.2"
     }
     buildFeatures { compose true }
     compileOptions { sourceCompatibility JavaVersion.VERSION_1_8; targetCompatibility JavaVersion.VERSION_1_8 }

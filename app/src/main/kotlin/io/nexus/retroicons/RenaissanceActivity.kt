@@ -227,90 +227,247 @@ class RenaissanceActivity : ComponentActivity() {
         }
     }
     @Composable private fun Classic2007(){
-        val paper=Color(0xfff3f3ed)
-        val ink=Color(0xff202820)
-        val blue=Color(0xff263f56)
-        val font=androidx.compose.ui.text.font.FontFamily.Monospace
-        var section by rememberSaveable{mutableIntStateOf(0)}
-        var parentSection by rememberSaveable{mutableIntStateOf(1)}
-        var selected by rememberSaveable{mutableIntStateOf(0)}
-        var query07 by rememberSaveable{mutableStateOf("")}
-        val lines=rememberLazyListState()
-        val close:()->Unit={if(section==0)vintage=false else section=if(section==3)parentSection else 0}
-        BackHandler{close()}
-        val entries by produceState<List<Pair<String,Int>>>(emptyList()){
+        val fa=lang=="fa"
+        fun label(en:String,ir:String)=if(fa)ir else tr(en)
+        val ink=Color(0xff263751)
+        val bar=Brush.verticalGradient(0f to Color(0xffb2c4dc),.48f to Color(0xff8099b9),.51f to Color(0xff58749a),1f to Color(0xff375378))
+        val shine=Brush.verticalGradient(0f to Color(0x55ffffff),.49f to Color(0x12ffffff),.51f to Color(0x14000000),1f to Color.Transparent)
+        val raised=TextStyle(shadow=androidx.compose.ui.graphics.Shadow(Color(0xb0000000),Offset(0f,2f),3f))
+        val walls=remember{listOf(
+            listOf(Color(0xff071829),Color(0xff155075),Color(0xff449aa8),Color(0xff092139)),
+            listOf(Color(0xff351425),Color(0xff913c49),Color(0xffea9152),Color(0xff492137)),
+            listOf(Color(0xff101312),Color(0xff384145),Color(0xff20272c),Color(0xff070809)))}
+        val symbols=remember{listOf("photos","game_center","clock","app_store","compass","camera","settings","maps","notes","weather","contacts","safari").map{resources.getIdentifier("era2007_ic_phone_"+it+"_uncropped","drawable",packageName)}}
+        val titles=listOf(label("Gallery","گالری"),label("Favorites","علاقه‌ها"),label("Recent","اخیر"),label("Categories","دسته‌ها"),
+            label("Surprise me","تصادفی"),label("Home Preview","پیش‌نمایش"),label("Settings","تنظیمات"),label("Apply pack","اعمال تم"),
+            label("History","تاریخچه"),label("Wallpaper","پس‌زمینه"),label("About","درباره"),"Aurora")
+        val store=remember{getSharedPreferences("classic_desktop",0)}
+        var wall by remember{mutableIntStateOf(store.getInt("wall",0).coerceIn(0,2))}
+        var dense by remember{mutableStateOf(store.getBoolean("dense",false))}
+        var page by rememberSaveable{mutableIntStateOf(-1)}
+        var from by rememberSaveable{mutableIntStateOf(-1)}
+        var focus by rememberSaveable{mutableStateOf("")}
+        var search by rememberSaveable{mutableStateOf("")}
+        var group by rememberSaveable{mutableStateOf("")}
+        var recent by remember{mutableStateOf(store.getString("recent","").orEmpty().split('|').filter{it.isNotEmpty()})}
+        val data by produceState<List<IconEntry>>(emptyList()){
             value=withContext(Dispatchers.IO){
-                val rows=JSONArray(assets.open("catalog.json").bufferedReader().use{it.readText()})
-                (0 until rows.length()).mapNotNull{idx->
-                    val item=rows.getJSONObject(idx)
-                    val name=item.getString("name")
-                    if(name.startsWith("ic_aurora_"))null else {
-                        val rid=resources.getIdentifier("era2007_"+name,"drawable",packageName)
-                        if(rid==0)null else item.getString("label") to rid
+                val a=JSONArray(assets.open("catalog.json").bufferedReader().use{it.readText()})
+                (0 until a.length()).mapNotNull{idx->
+                    val item=a.getJSONObject(idx);val id=item.getString("name")
+                    if(id.startsWith("ic_aurora_"))null else {
+                        val res=resources.getIdentifier("era2007_"+id,"drawable",packageName)
+                        if(res==0)null else IconEntry(id,item.getString("label"),item.getString("category"),"",res,"")
                     }
                 }
             }
         }
-        val filtered=remember(entries,query07){entries.indices.filter{entries[it].first.contains(query07,true)}}
-        val buttons=listOf(tr("Gallery"),tr("Favorites"),tr("Apply pack"),tr("About"),"Aurora")
-        @Composable fun line(n:Int,label:String,click:()->Unit){
-            Row(Modifier.fillMaxWidth().clickable(onClick=click).padding(14.dp),verticalAlignment=Alignment.CenterVertically){
-                Text(n.toString().padStart(2,'0'),fontFamily=font,fontSize=14.sp,color=blue)
-                Text(label,Modifier.weight(1f).padding(horizontal=14.dp),fontSize=17.sp,color=ink)
-                Text("›",color=blue,fontSize=22.sp)
+        val lookup=remember(data){data.associateBy{it.id}}
+        val groups=remember(data){data.groupingBy{it.category}.eachCount().toSortedMap()}
+        val subset=remember(data,page,group,search,favorites,recent){
+            val list=when(if(page==12)from else page){
+                1->data.filter{it.id in favorites}
+                2->recent.mapNotNull{lookup[it]}
+                13->data.filter{it.category==group}
+                else->data
             }
-            HorizontalDivider(color=ink.copy(alpha=.21f))
+            list.filter{search.isBlank()||it.label.contains(search,true)||it.id.contains(search,true)}
         }
-        Column(Modifier.fillMaxSize().background(paper)){
-            Row(Modifier.fillMaxWidth().background(blue).padding(12.dp),verticalAlignment=Alignment.CenterVertically){
-                Text("NEXUS / 2007",Modifier.weight(1f),fontFamily=font,fontWeight=FontWeight.Bold,color=Color.White,fontSize=18.sp)
-                Text(tr("Back"),Modifier.clickable{close()}.padding(9.dp),color=Color.White)
+        val grid=rememberLazyGridState()
+        fun showIcon(item:IconEntry){
+            if(page!=12)from=page
+            focus=item.id;page=12
+            recent=(listOf(focus)+recent.filterNot{it==focus}).take(32)
+            store.edit().putString("recent",recent.joinToString("|")).apply()
+        }
+        fun leave(){
+            if(page==-1)vintage=false
+            else page=when(page){12->from;13->3;else->-1}
+        }
+        BackHandler{leave()}
+        val scope=rememberCoroutineScope()
+        var exporting by rememberSaveable{mutableStateOf("")}
+        val export=rememberLauncherForActivityResult(ActivityResultContracts.CreateDocument("image/png")){uri->
+            val entry=lookup[exporting]
+            if(uri!=null && entry!=null)scope.launch{
+                val ok=withContext(Dispatchers.IO){savePicture(uri,BitmapFactory.decodeResource(resources,entry.resource),false)}
+                Toast.makeText(this@RenaissanceActivity,if(ok)label("Saved","ذخیره شد") else tr("Export failed"),Toast.LENGTH_SHORT).show()
             }
-            when(section){
-                0->Column(Modifier.verticalScroll(rememberScrollState())){
-                    Text("Nexus Icon Studio",Modifier.padding(16.dp),fontWeight=FontWeight.Bold,color=ink,fontSize=22.sp)
-                    buttons.forEachIndexed{i,label->line(i+1,label){
-                        when(i){
-                            0->section=1
-                            1->section=2
-                            2->{vintage=false;activateStyle("era2007_","apply")}
-                            3->section=4
-                            else->vintage=false
-                        }
-                    }}
+        }
+        @Composable fun Gloss(name:String,onTap:()->Unit){
+            val shape=RoundedCornerShape(8.dp)
+            Box(Modifier.heightIn(min=46.dp).clickable(onClick=onTap).padding(vertical=6.dp).clip(shape).background(Color(0xff43658d)).background(shine)
+                .border(1.dp,Color(0xff304c72),shape).padding(horizontal=11.dp,vertical=7.dp),contentAlignment=Alignment.Center){
+                Text(name,color=Color.White,fontSize=14.sp,fontWeight=FontWeight.Bold,style=raised)
+            }
+        }
+        @Composable fun ClassicRow(name:String,note:String="",click:()->Unit){
+            Row(Modifier.fillMaxWidth().padding(horizontal=12.dp,vertical=3.dp).clip(RoundedCornerShape(10.dp))
+                .background(Color.White).border(1.dp,Color(0xffa4afbd),RoundedCornerShape(10.dp)).clickable(onClick=click)
+                .heightIn(min=50.dp).padding(horizontal=14.dp,vertical=9.dp),verticalAlignment=Alignment.CenterVertically){
+                Text(name,Modifier.weight(1f),fontSize=16.sp,color=ink,fontWeight=FontWeight.SemiBold)
+                Text(note,color=Color(0xff41608a),fontSize=14.sp)
+                Text(if(fa)"  ‹" else "  ›",color=ink,fontSize=21.sp)
+            }
+        }
+        val backdrop=Modifier.background(Brush.verticalGradient(walls[wall])).drawWithCache{
+            val dots=List(35){i->Offset(size.width*((i*43+11)%101)/100f,size.height*((i*71+3)%103)/102f)}
+            val glow=Brush.radialGradient(listOf(Color.White.copy(alpha=.20f),Color.Transparent),Offset(size.width*.72f,size.height*.68f),size.width.coerceAtLeast(1f))
+            onDrawBehind{
+                drawRect(glow)
+                dots.forEachIndexed{i,p->
+                    val radius=(4+((i*37)%28)).dp.toPx()
+                    drawCircle(Color.White.copy(alpha=.037f),radius,p)
+                    drawCircle(Color.White.copy(alpha=.09f),radius,p,style=androidx.compose.ui.graphics.drawscope.Stroke(1.dp.toPx()))
                 }
-                1,2->{
-                    androidx.compose.foundation.text.BasicTextField(query07,{query07=it},singleLine=true,
-                        textStyle=TextStyle(color=ink,fontSize=16.sp),
-                        modifier=Modifier.fillMaxWidth().padding(10.dp).border(1.dp,blue).padding(12.dp),
-                        decorationBox={field->if(query07.isEmpty())Text(tr("Search icons"),color=blue);field()})
-                    val ids=if(section==1)filtered else filtered.filter{idx->
-                        resources.getResourceEntryName(entries[idx].second).removePrefix("era2007_") in favorites}
-                    Text(ids.size.toString()+" / "+entries.size,Modifier.padding(horizontal=14.dp),fontFamily=font,color=ink)
-                    LazyColumn(state=lines,modifier=Modifier.weight(1f)){
-                        items(ids,key={it}){i->
-                            Row(Modifier.fillMaxWidth().clickable{parentSection=section;selected=i;section=3}.padding(10.dp),verticalAlignment=Alignment.CenterVertically){
-                                Image(painterResource(entries[i].second),null,Modifier.size(42.dp))
-                                Text(entries[i].first,Modifier.padding(horizontal=12.dp),color=ink,fontSize=16.sp)
+            }
+        }
+        Column(Modifier.fillMaxSize().background(Color(0xffd5dbe4))){
+            Row(Modifier.fillMaxWidth().background(bar).padding(horizontal=8.dp,vertical=3.dp),verticalAlignment=Alignment.CenterVertically){
+                Gloss(if(page<0)"Aurora" else tr("Back")){leave()}
+                Text(when(page){-1->"Nexus 2007";12->label("Icon","آیکون");13->tr(group);else->titles[page]},
+                    Modifier.weight(1f),textAlign=TextAlign.Center,maxLines=1,overflow=TextOverflow.Ellipsis,
+                    color=Color.White,fontWeight=FontWeight.Bold,fontSize=19.sp,style=raised)
+                if(page<0)Gloss(label("Find","جستجو")){page=0;search=""} else Gloss(tr("Home")){page=-1}
+            }
+            AnimatedContent(page,modifier=Modifier.weight(1f).fillMaxWidth(),label="Classic panels",transitionSpec={
+                val sign=if((targetState>initialState) xor fa)1 else -1
+                val ms=if(motionOK)215 else 0
+                (slideInHorizontally(tween(ms)){it*sign/3}+fadeIn(tween(ms))) togetherWith
+                    (slideOutHorizontally(tween(ms)){-it*sign/3}+fadeOut(tween(ms)))
+            }){panel->
+                when(panel){
+                    -1->BoxWithConstraints(Modifier.fillMaxSize().then(backdrop)){
+                        val cols=if(maxWidth>570.dp)6 else if(maxWidth<345.dp||LocalDensity.current.fontScale>1.2f)3 else 4
+                        Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal=10.dp,vertical=18.dp),verticalArrangement=Arrangement.spacedBy(14.dp)){
+                            Column(Modifier.fillMaxWidth().padding(horizontal=6.dp).clip(RoundedCornerShape(15.dp)).background(Color(0x69001020))
+                                .border(1.dp,Color(0x70ffffff),RoundedCornerShape(15.dp)).padding(16.dp)){
+                                Text("Travel to 2007",color=Color.White,fontWeight=FontWeight.Bold,fontSize=26.sp,style=raised)
+                                Text(if(data.isEmpty())"…" else data.size.toString()+" "+label("icons","آیکون")+"   •   "+groups.size+" "+label("categories","دسته"),color=Color.White,fontSize=14.sp)
                             }
-                            HorizontalDivider(color=ink.copy(alpha=.18f))
+                            titles.indices.chunked(cols).forEach{row->
+                                Row(Modifier.fillMaxWidth()){
+                                    row.forEach{i->
+                                        Column(Modifier.weight(1f).clickable{
+                                            search=""
+                                            when(i){
+                                                4->data.randomOrNull()?.let{showIcon(it)}
+                                                5,7->{vintage=false;activateStyle("era2007_",if(i==5)"homepreview" else "apply")}
+                                                8->{vintage=false;go("changelog")}
+                                                11->vintage=false
+                                                else->page=i
+                                            }
+                                        }.padding(3.dp),horizontalAlignment=Alignment.CenterHorizontally){
+                                            Image(painterResource(symbols[i]),null,Modifier.size(69.dp))
+                                            Text(titles[i],color=Color.White,fontSize=13.sp,fontWeight=FontWeight.Bold,
+                                                style=raised,textAlign=TextAlign.Center,maxLines=2,overflow=TextOverflow.Ellipsis)
+                                        }
+                                    }
+                                }
+                            }
+                            val latest=recent.mapNotNull{lookup[it]}.take(4).ifEmpty{data.filter{it.id in favorites}.take(4)}
+                            if(latest.isNotEmpty()){
+                                Text(label("Quick access","دسترسی سریع"),Modifier.padding(start=12.dp),color=Color.White,fontWeight=FontWeight.Bold)
+                                Row(Modifier.fillMaxWidth(),horizontalArrangement=Arrangement.SpaceEvenly){
+                                    latest.forEach{item->Image(painterResource(item.resource),item.label,Modifier.size(58.dp).clickable{showIcon(item)})}
+                                }
+                            }
+                        }
+                    }
+                    0,1,2,13->Column(Modifier.fillMaxSize()){
+                        androidx.compose.foundation.text.BasicTextField(search,{search=it;scope.launch{grid.scrollToItem(0)}},singleLine=true,textStyle=TextStyle(color=ink,fontSize=16.sp),
+                            modifier=Modifier.fillMaxWidth().padding(10.dp).clip(RoundedCornerShape(18.dp)).background(Color.White).padding(13.dp),
+                            decorationBox={field->if(search.isEmpty())Text(tr("Search icons"),color=ink);field()})
+                        if(subset.isEmpty())Text(if(data.isEmpty())"…" else label("No icons here","آیکونی پیدا نشد"),Modifier.padding(18.dp),color=ink)
+                        LazyVerticalGrid(GridCells.Adaptive(if(dense)76.dp else 104.dp),state=grid,contentPadding=PaddingValues(8.dp),modifier=Modifier.weight(1f)){
+                            items(subset,key={it.id}){item->
+                                Column(Modifier.clickable{showIcon(item)}.padding(5.dp),horizontalAlignment=Alignment.CenterHorizontally){
+                                    Image(painterResource(item.resource),null,Modifier.size(if(dense)50.dp else 70.dp))
+                                    Text(item.label,color=ink,fontSize=13.sp,maxLines=2,minLines=2,textAlign=TextAlign.Center,overflow=TextOverflow.Ellipsis)
+                                }
+                            }
+                        }
+                    }
+                    3->LazyColumn(Modifier.fillMaxSize(),contentPadding=PaddingValues(vertical=14.dp)){
+                        items(groups.keys.toList()){name->ClassicRow(tr(name),groups[name].toString()){group=name;search="";page=13}}
+                    }
+                    12->lookup[focus]?.let{item->
+                        Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(vertical=18.dp),horizontalAlignment=Alignment.CenterHorizontally){
+                            Image(painterResource(item.resource),item.label,Modifier.size(154.dp))
+                            Text(item.label,Modifier.padding(12.dp),fontWeight=FontWeight.Bold,color=ink,fontSize=20.sp)
+                            ClassicRow(tr("Favorites"),if(item.id in favorites)"★" else "☆"){toggleFavorite(item.id)}
+                            ClassicRow(label("Save PNG","ذخیره PNG")){exporting=item.id;export.launch(item.id+".png")}
+                            ClassicRow(tr("Surprise me")){data.randomOrNull()?.let{showIcon(it)}}
+                        }
+                    }?:Text("…",color=ink)
+                    else->Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(vertical=16.dp)){
+                        when(panel){
+                            6->{
+                                ClassicRow(label("Compact grid","گالری فشرده"),if(dense)"✓" else ""){dense=!dense;store.edit().putBoolean("dense",dense).apply()}
+                                ClassicRow(label("Clear recent icons","پاک کردن فهرست اخیر"),recent.size.toString()){recent=emptyList();store.edit().remove("recent").apply()}
+                                ClassicRow(titles[9]){page=9}
+                            }
+                            9->listOf(label("Lagoon","دریا"),label("Sunset","غروب"),label("Graphite","گرافیت")).forEachIndexed{i,name->
+                                Box(Modifier.fillMaxWidth().padding(horizontal=12.dp,vertical=6.dp).height(104.dp).clip(RoundedCornerShape(12.dp))
+                                    .background(Brush.verticalGradient(walls[i])).clickable{wall=i;store.edit().putInt("wall",i).apply();page=-1},contentAlignment=Alignment.Center){
+                                    Text(name+if(i==wall)"  ✓" else "",color=Color.White,fontSize=20.sp,fontWeight=FontWeight.Bold)
+                                }
+                            }
+                            else->{
+                                Image(painterResource(R.drawable.universal_original),null,Modifier.align(Alignment.CenterHorizontally).size(100.dp))
+                                Text("Nexus Icon Studio\nAurora 1.0.2\nKiyarash Farhid",Modifier.fillMaxWidth().padding(20.dp),textAlign=TextAlign.Center,color=ink,fontSize=18.sp)
+                                ClassicRow(tr("Nexus Museum")){vintage=false;go("museum")}
+                            }
                         }
                     }
                 }
-                3->entries.getOrNull(selected)?.let{(label,rid)->
-                    val id=resources.getResourceEntryName(rid).removePrefix("era2007_")
-                    Column(Modifier.verticalScroll(rememberScrollState())){
-                        Image(painterResource(rid),label,Modifier.align(Alignment.CenterHorizontally).padding(22.dp).size(128.dp))
-                        Text(label,Modifier.padding(16.dp),color=ink,fontSize=20.sp)
-                        line(1,(if(id in favorites)"− " else "+ ")+tr("Favorites")){toggleFavorite(id)}
-                        val exportScope=rememberCoroutineScope()
-                        val save=rememberLauncherForActivityResult(ActivityResultContracts.CreateDocument("image/png")){uri->
-                            if(uri!=null)exportScope.launch{val ok=withContext(Dispatchers.IO){savePicture(uri,BitmapFactory.decodeResource(resources,rid),false)};if(!ok)Toast.makeText(this@RenaissanceActivity,tr("Export failed"),Toast.LENGTH_SHORT).show()}
-                        }
-                        line(2,"PNG"){save.launch(id+".png")}
-                    }
+            }
+        }
+    }
+    @Composable private fun DockRail(){
+        if(dockOff||vintage||voidMode&&prefs.pureBlack)return
+        val primary=Color(skin.primary)
+        val pair=when(screen){
+            "gallery","detail"->Color(0xff168dcc) to Color(0xff41c6a9)
+            "styles","time"->Color(0xffdd774b) to Color(0xff9967db)
+            "settings","about"->Color(0xff6592bd) to primary
+            else->Color(0xff358ced) to Color(0xff9e65e1)
+        }
+        val lift by animateFloatAsState(when(screen){"gallery"->.36f;"styles"->.60f;"settings"->.84f;else->.13f},if(motionOK)tween(240) else snap(),label="Dock light")
+        Box(Modifier.fillMaxSize(),contentAlignment=Alignment.BottomCenter){
+            Box(Modifier.fillMaxWidth().height((dockHeight()+17).dp).drawWithCache{
+                val w=size.width;val h=size.height
+                val wash=Brush.verticalGradient(listOf(Color.Transparent,Color(skin.background).copy(alpha=.35f),Color(skin.background).copy(alpha=.86f)))
+                val ribbon=Brush.horizontalGradient(listOf(pair.first.copy(alpha=.52f),primary.copy(alpha=.25f),pair.second.copy(alpha=.54f)))
+                val path=androidx.compose.ui.graphics.Path()
+                val gleam=Brush.radialGradient(listOf(Color.White.copy(alpha=.31f),Color.Transparent),Offset.Zero,h.coerceAtLeast(1f))
+                onDrawBehind{
+                    drawRect(wash)
+                    path.reset();path.moveTo(0f,h*.63f)
+                    path.cubicTo(w*.26f,h*1.04f,w*.61f,-h*.23f,w,h*.48f)
+                    path.lineTo(w,h);path.lineTo(0f,h);path.close()
+                    drawPath(path,ribbon)
+                    translate(w*lift,h*.72f){drawCircle(gleam,h,Offset.Zero)}
                 }
-                else->Text("Nexus Icon Studio\n2007 Edition\n\nAurora 1.0.1\nKiyarash Farhid",Modifier.padding(22.dp),color=ink,fontFamily=font)
+            })
+        }
+    }
+    @Composable private fun ExploreEnd(){
+        if(icons.isEmpty())return
+        var jump by rememberSaveable(era){mutableIntStateOf(0)}
+        val picks=remember(icons,jump,screen){
+            val start=(screen.hashCode().toLong()+jump*5L).and(0x7fffffffL)
+            List(minOf(5,icons.size)){icons[((start+it)%icons.size).toInt()]}
+        }
+        Column(Modifier.fillMaxWidth().clip(MaterialTheme.shapes.large).background(Color(skin.surface)).padding(horizontal=12.dp,vertical=8.dp)){
+            Row(verticalAlignment=Alignment.CenterVertically){
+                Text(packText("Discover","کشف آیکون‌ها","Подборка"),Modifier.weight(1f),style=MaterialTheme.typography.titleMedium,color=mainInk(skin.surface))
+                TextButton(onClick={jump++}){Text(tr("Shuffle preview"))}
+            }
+            Row(Modifier.fillMaxWidth(),horizontalArrangement=Arrangement.SpaceEvenly){
+                picks.forEach{item->
+                    Image(painterResource(item.resource),item.label,Modifier.weight(1f).heightIn(min=48.dp,max=64.dp).clickable{openIcon(item.id)}.padding(4.dp))
+                }
             }
         }
     }
@@ -401,7 +558,7 @@ class RenaissanceActivity : ComponentActivity() {
     private fun controlInk(fill:Int,preferred:Int)=Color(ReadableColors.control(fill,preferred))
     private fun actionFill(title:String)=if(isPlayful)MaterialSkin.mix(skin.surface,NexusPlayful.colors(title,dark)[0],.004f*intensity) else skin.surface
     private fun cardFill(category:String)=if(isPlayful)MaterialSkin.mix(skin.surface,NexusPlayful.colors(category,dark)[0],.004f*intensity) else skin.surface
-    private fun dockPadding()=if(dockOff)20.dp else (dockHeight()+24).dp
+    private fun dockPadding()=if(dockOff)20.dp else (dockHeight()+18).dp
     private var returnPage by mutableStateOf("studio")
     private fun go(destination:String){
         if(destination==screen)return
@@ -548,7 +705,7 @@ class RenaissanceActivity : ComponentActivity() {
                             else -> Home()
                         }
                     }
-                    if(vintage) Classic2007() else Surface(modifier=Modifier.fillMaxSize().then(if(menus>0 && glassEnabled && prism.blur>0)Modifier.blur(minOf(10,prism.blur).dp) else Modifier),color=Color(skin.background),contentColor=mainInk()){
+                    if(vintage) Classic2007() else Box(Modifier.fillMaxSize()){Surface(modifier=Modifier.fillMaxSize().then(if(menus>0 && glassEnabled && prism.blur>0)Modifier.blur(minOf(10,prism.blur).dp) else Modifier),color=Color(skin.background),contentColor=mainInk()){
                         Column(Modifier.fillMaxSize()){
                             if(dockOff)Box(Modifier.fillMaxWidth().height(dockHeight().dp).background(Color(skin.surface))){Navigation()}
                             Box(Modifier.weight(1f)){
@@ -577,6 +734,8 @@ class RenaissanceActivity : ComponentActivity() {
                                 }
                             }
                         }
+                    }
+                    DockRail()
                     }
                 }
             }
@@ -968,6 +1127,8 @@ class RenaissanceActivity : ComponentActivity() {
                 QuickTile("Home Preview","home",2,Modifier.weight(1f)){go("homepreview")}
                 QuickTile("Studio","layers",3,Modifier.weight(1f)){go("studio")}
             }
+            Action("Travel to 2007",packText("Classic desktop · 12 shortcuts","دسکتاپ کلاسیک · ۱۲ میان‌بر","Классический экран · 12 ярлыков")){vintage=true}
+            ExploreEnd()
             Row(Modifier.fillMaxWidth(),horizontalArrangement=Arrangement.SpaceBetween){
                 TextButton(onClick={selectGallery(CategoryGroups.FAVORITES)}){Text(tr("Favorites"))}
                 TextButton(onClick={go("changelog")}){Text(tr("What's new"))}
@@ -1168,7 +1329,7 @@ class RenaissanceActivity : ComponentActivity() {
             "Personalization" to listOf(Triple("Appearance","Theme, font, language & motion","appearance"),Triple("Adaptive Brand Engine","Automatic device identity","brand"),Triple("App Icon Studio","Change the Nexus launcher icon","identity"),Triple("Nexus Prism Engine","Glass dock and visual effects","prism"),Triple("Prism Demo","Scroll to see the lens distort the colors beneath the dock.","prismdemo"),Triple("Profile Studio","Save and restore appearance profiles","profiles"),Triple("Theme Scheduler","Day and night theme","scheduler")),
             "Icon pack" to listOf(Triple("Icon styles","Gallery and exports","styles"),Triple("Time Machine","2007 · 2010 · 2012 · 2026","time"),Triple("Retro Studio","Frames, shadows and shortcuts","editor"),Triple("Apply icon pack","Launcher setup guide","apply"),Triple("Icon Doctor","Coverage analyzer","installed"),Triple("Smart Mapping 2.0","Local icon choices and request reports","mapping"),Triple("Backup","Export brand-specific ZIP","backup"),Triple("Collections","Your own icon collections","collections"),Triple("Icon Composer","Make a retro icon","composer"),Triple("Home Preview","Preview your home screen","homepreview")),
             "System" to listOf(Triple("Performance Lab","Speed and night schedule","performance"),Triple("Migration Center","Move your profile to the next version","migration"),Triple("Nexus Vault","Encrypted migration backup","vault"),Triple("Privacy","Launcher visibility and recovery","privacy"),Triple("Nexus Diagnostics","Compatibility and integrity checks","diagnostics"),Triple("Nexus Rescue","Restore settings safely","rescue")),
-            "Support" to listOf(Triple("Nexus Academy","Interactive guides","academy"),Triple("What's new","1.0.1 Aurora","changelog"),Triple("About Nexus Icon Studio","About the developer","about"))
+            "Support" to listOf(Triple("Nexus Academy","Interactive guides","academy"),Triple("What's new","1.0.2 Aurora","changelog"),Triple("About Nexus Icon Studio","About the developer","about"))
         )}
         Page("Settings"){
             Search(search,"Search settings"){search=it}
@@ -1190,6 +1351,7 @@ class RenaissanceActivity : ComponentActivity() {
                     key(group){GroupPanel(group,rows,forced=q.isNotEmpty())}
                 }
             }
+            if(q.isEmpty())Action("Nexus Museum", "Aurora  ·  2007"){go("museum")}
             if(!found)Text(tr("No matching settings"),color=supportingInk())
         }
     }
@@ -1462,7 +1624,7 @@ class RenaissanceActivity : ComponentActivity() {
                         lastTap=now
                         if(logoTaps>=7){logoTaps=0; devSession.lock(); go("dev")}
                     })
-                Text("Studio  ·  1.0.1 Aurora",modifier=Modifier.clickable{taps++;if(taps==7){egg=true;taps=0;NexusDiscovery.unlock(this@RenaissanceActivity,"java")}}.padding(14.dp))
+                Text("Studio  ·  1.0.2 Aurora",modifier=Modifier.clickable{taps++;if(taps==7){egg=true;taps=0;NexusDiscovery.unlock(this@RenaissanceActivity,"java")}}.padding(14.dp))
                 Text(tr("Made by Kiyarash Farhid"))
                 Text(tr("Code: GPL-3.0-or-later"))
                 Text(tr("Artwork and fonts have separate terms."),textAlign=TextAlign.Center)
@@ -1548,7 +1710,7 @@ class RenaissanceActivity : ComponentActivity() {
                 flags to scan
             }
             flagged=result.first;list=result.second;loading=false
-            StudioPrefs.set(this@RenaissanceActivity,"lastCoverage","1.0.1 Aurora · "+list.count{it.state=="Mapped"}+"/"+list.size)
+            StudioPrefs.set(this@RenaissanceActivity,"lastCoverage","1.0.2 Aurora · "+list.count{it.state=="Mapped"}+"/"+list.size)
         }
         Column(Modifier.fillMaxSize().prismBackdrop().padding(horizontal=16.dp,vertical=12.dp),verticalArrangement=Arrangement.spacedBy(8.dp)){
             GlassStack(Modifier.weight(1f).fillMaxWidth(),header={
@@ -1556,7 +1718,7 @@ class RenaissanceActivity : ComponentActivity() {
             Text((if(list.isEmpty())"—" else (100*list.count{it.state=="Mapped"}/list.size).toString()+"%")+" · "+tr("Mapped")+": "+list.count{it.state=="Mapped"}+" · "+tr("Unmapped")+": "+list.count{it.state!="Mapped"})
             Toggle("Only unmapped",missingOnly){missingOnly=it}
             FilledTonalButton(onClick={
-                val report=list.filter{it.state!="Mapped"}.joinToString("\n","Nexus Retro 1.0.1 Aurora · ${Build.MODEL} · Android ${Build.VERSION.RELEASE} · $launcherName\n"){it.label+" | "+it.component}
+                val report=list.filter{it.state!="Mapped"}.joinToString("\n","Nexus Retro 1.0.2 Aurora · ${Build.MODEL} · Android ${Build.VERSION.RELEASE} · $launcherName\n"){it.label+" | "+it.component}
                 getSystemService(ClipboardManager::class.java)?.setPrimaryClip(ClipData.newPlainText("Nexus",report))
                 Toast.makeText(this@RenaissanceActivity,tr("Copy"),Toast.LENGTH_SHORT).show()
             },modifier=Modifier.fillMaxWidth()){Text(tr("Copy unmapped"))}
@@ -1835,7 +1997,7 @@ class RenaissanceActivity : ComponentActivity() {
         Page(if(historic)"Time Machine" else "Icon styles"){
             Showcase(trial,samples)
             if(historic){
-                Button(onClick={vintage=true}){Text("2007 Edition")}
+                Button(onClick={vintage=true}){Text("Travel to 2007")}
                 EpochSlider(demoIds[2])
             }
             Text(packText("Tap a style to save it in Studio. Apply it separately in your launcher.","برای ذخیره در استودیو روی سبک بزن. اعمال روی لانچر جداست.","Нажмите стиль для сохранения. В лаунчере примените отдельно."),color=supportingInk(),style=MaterialTheme.typography.bodyMedium)
@@ -1850,6 +2012,7 @@ class RenaissanceActivity : ComponentActivity() {
             }
             val prev=StudioPrefs.get(this@RenaissanceActivity,"previous_style","?")
             if(prev!=era && eras.any{it.first==prev})TextButton(onClick={activateStyle(prev,if(prev.startsWith("era20"))"time" else "styles")}){Text(packText("Restore","بازگردانی","Вернуть")+" · "+tr(eras.first{it.first==prev}.second))}
+            if(!historic)ExploreEnd()
             if(!historic)Action("Time Machine","2007 · 2010 · 2012 · 2026"){go("time")}
             Button(onClick={activateStyle(trial,"gallery")},modifier=Modifier.fillMaxWidth()){Text(tr("Use in gallery and exports"))}
             FilledTonalButton(onClick={activateStyle(trial,"pins")},modifier=Modifier.fillMaxWidth()){Text(tr("Home shortcuts"))}
@@ -1862,6 +2025,10 @@ class RenaissanceActivity : ComponentActivity() {
     }
     @Composable private fun History(){
         Page("Release Vault"){
+            Text("1.0.2   /   Aurora",style=MaterialTheme.typography.headlineSmall)
+            Text("Classic desktop · Wallpapers · Recent icons · Discover · Dock lighting")
+            TextButton(onClick={vintage=true}){Text("Travel to 2007")}
+            HorizontalDivider()
             Text("1.0.1   /   Aurora",style=MaterialTheme.typography.headlineSmall)
             Text("Aurora 4000 · Liquid lens · 2007 Edition")
             TextButton(onClick={activateStyle("","home");selectGallery("Aurora 4000")}){Text("Aurora 4000")}
