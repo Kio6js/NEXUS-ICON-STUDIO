@@ -16,7 +16,7 @@ final class TestCategory{
    if(CategoryGroups.matches(CategoryGroups.NEW,cat,id,fav))news++;
    if(CategoryGroups.matches(CategoryGroups.FAVORITES,cat,id,fav))favorites++;
   }
-  if(all!=1500||news!=300||favorites!=1||counts.size()!=25||seen.size()!=28)throw new AssertionError("unexpected totals");
+  if(all!=7505||news!=2000||favorites!=1||counts.size()!=27||seen.size()!=30)throw new AssertionError("unexpected totals");
   System.out.println("PASS: "+all+" icons; "+counts.size()+" categories; "+news+" recent additions; favorites exact.");
  }
 }

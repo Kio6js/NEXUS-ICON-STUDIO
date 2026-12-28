@@ -52,7 +52,7 @@ final class StudioSplash extends FrameLayout {
         mark=new ImageView(c);mark.setImageResource(AdaptiveBrandEngine.icon(c,AdaptiveBrandEngine.target(c,prefs)));mark.setScaleType(ImageView.ScaleType.FIT_CENTER);
         mark.setImportantForAccessibility(IMPORTANT_FOR_ACCESSIBILITY_NO);
         brand.addView(mark,new LinearLayout.LayoutParams(dp(minimal?64:96),dp(minimal?64:96)));
-        TextView title=new TextView(c);title.setText(strings.get("Nexus Studio")+" · Aurora");title.setTextColor(Color.WHITE);
+        TextView title=new TextView(c);title.setText(strings.get("Nexus Studio")+" · Borealis");title.setTextColor(Color.WHITE);
         title.setTextSize(29);title.setGravity(Gravity.CENTER);title.setTypeface(Typeface.create("sans-serif-medium",Typeface.NORMAL));title.setLetterSpacing(.035f);
         LinearLayout.LayoutParams titleLp=new LinearLayout.LayoutParams(-1,-2);titleLp.topMargin=dp(18);if(isVoid&&prefs.dotMatrix){dots=new DotMatrix(c,"NEXUS STUDIO",Color.WHITE);brand.addView(dots,new LinearLayout.LayoutParams(dp(240),dp(40)));if(!"en".equals(strings.language())){title.setTextSize(20);title.setLetterSpacing(0);brand.addView(title,titleLp);}}else brand.addView(title,titleLp);
         TextView author=new TextView(c);author.setText(strings.get("Made by Kiyarash"));author.setTextColor(isVoid?0xffd0d0d0:0xffc7d7e7);author.setTextSize(14);author.setGravity(Gravity.CENTER);

@@ -29,7 +29,7 @@ with zipfile.ZipFile(apk) as app:
     allowed=json.loads(app.read("assets/hyper_packages.json"))
     assert all(k[14:].split("/")[0] in allowed for k in mapping)
     assert not any("fallback_retro" in n for n in pack.namelist())
-   else:assert mapping=={k:v for k,v in original.items() if not v.startswith("ic_aurora_")} and len(mapping)==5352
+   else:assert mapping=={k:v for k,v in original.items() if not v.startswith(('ic_aurora_','ic_borealis_'))} and len(mapping)==5352
    picker={i.get('drawable') for i in ET.fromstring(pack.read('assets/drawable.xml')).iter('item')}
    assert len(picker)==(73 if style=="hyper" else 1505)
    images={pathlib.Path(n).stem:n for n in pack.namelist() if n.endswith('.webp')}

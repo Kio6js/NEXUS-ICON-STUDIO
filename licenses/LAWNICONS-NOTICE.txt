@@ -1,7 +1,7 @@
 Lawnicons / Lawnchair Launcher contributors, Apache License 2.0
 https://github.com/LawnchairLauncher/lawnicons/tree/06d4b7884b61bacc9381d8b93a9796f2ec400a65
-Aurora 1.0.1, modifications by Nexus Icon Studio (2026-12-27).
-4,000 SVG designs were rasterized, resized and recolored with original gloss,
+Borealis 2.0.0, modifications by Nexus Icon Studio (2026-12-28).
+6,000 SVG designs were rasterized, resized and recolored with original gloss,
 frames and shadows. Source paths are recorded in catalog.json. Component,
 activity and package mappings were adapted from app/assets/appfilter.xml.
 Prior mappings also use the 2026-12-17 extraction. See Apache-2.0.txt.

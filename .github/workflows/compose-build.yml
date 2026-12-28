@@ -1,26 +1,32 @@
-name: Nexus 1.0.2 Aurora
+name: Nexus 2.0.2 Borealis
 on:
   workflow_dispatch:
   push:
     branches: [main]
 permissions:
   contents: read
+concurrency:
+  group: compose-${{ github.ref }}
+  cancel-in-progress: true
 jobs:
   compose:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-java@v4
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v6.3.0
         with:
           distribution: temurin
           java-version: '17'
-      - uses: gradle/actions/setup-gradle@v4
+      - uses: gradle/actions/setup-gradle@v6.5.0
         with:
           gradle-version: '8.9'
-      - uses: android-actions/setup-android@v4
+      - uses: android-actions/setup-android@v4.0.4
       - name: Install Android SDK
         run: sdkmanager "platforms;android-35" "build-tools;35.0.0"
+      - run: python3 tools/test-borealis.py
       - name: Build actual Kotlin and Compose app
         run: gradle --no-daemon --stacktrace :app:assembleRelease
       - name: Validate release
@@ -30,9 +36,10 @@ jobs:
           "$ANDROID_HOME/build-tools/35.0.0/aapt2" dump badging "$APK" | head -8
           python3 tools/verify-compose-apk.py "$APK"
           python3 tools/test-aurora.py "$APK"
-      - uses: actions/upload-artifact@v4
+          python3 tools/test-drive.py "$APK"
+      - uses: actions/upload-artifact@v7.0.2
         with:
-          name: Nexus_Aurora_1.0.2_unsigned
+          name: Nexus_Borealis_2.0.2_unsigned
           path: app/build/outputs/apk/release/app-release-unsigned.apk
           if-no-files-found: error
           retention-days: 7

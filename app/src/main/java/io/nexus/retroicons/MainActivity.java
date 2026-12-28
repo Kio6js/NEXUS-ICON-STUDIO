@@ -48,7 +48,7 @@ import java.util.concurrent.ThreadPoolExecutor;
 
 public class MainActivity extends Activity {
     private static final int SAVE_ICON=41, SAVE_BACKUP=42, IMPORT_FONT=43, IMPORT_PROFILE=44, EXPORT_PROFILE=45;
-    private static final String VERSION="1.0.2 Aurora";
+    private static final String VERSION="2.0.2 Borealis";
     private AppearancePrefs prefs;private FontEngine fontEngine;private UiStrings txt;private String locale="en";
     private String tr(String s){return txt==null?s:txt.get(s);}
     private String formatNumber(int n){return java.text.NumberFormat.getIntegerInstance(Locale.forLanguageTag(locale)).format(n);}
@@ -232,9 +232,13 @@ public class MainActivity extends Activity {
                 try{for(int t=parser.getEventType();t!=XmlPullParser.END_DOCUMENT;t=parser.next()){
                     if(t==XmlPullParser.START_TAG&&"item".equals(parser.getName())){
                         String c=parser.getAttributeValue(null,"component"),id=parser.getAttributeValue(null,"drawable");
-                        if(c!=null&&c.startsWith("ComponentInfo{")&&c.endsWith("}"))created.components.put(c.substring(14,c.length()-1),id);
+                        if(created.byName.containsKey(id)&&c!=null&&c.startsWith("ComponentInfo{")&&c.endsWith("}"))created.components.put(c.substring(14,c.length()-1),id);
                     }
                 }}finally{parser.close();}
+                for(java.util.Iterator<String> it=created.packages.keys();it.hasNext();){
+                    String key=it.next();
+                    if(!created.byName.containsKey(created.packages.optString(key)))it.remove();
+                }
                 // Only publish fully constructed data; never retain an Activity or drawable.
                 data=created;catalogCache=created;
             }

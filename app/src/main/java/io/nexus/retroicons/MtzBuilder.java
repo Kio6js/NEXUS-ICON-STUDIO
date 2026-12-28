@@ -33,7 +33,7 @@ final class MtzBuilder {
   File out=new File(dir,name(prefix)),part=new File(dir,name(prefix)+".tmp");
   Map<String,String> aliases=new LinkedHashMap<>();
   try(BufferedReader br=new BufferedReader(new InputStreamReader(c.getAssets().open(prefix.equals("erahyper_")?"mtz_hyper.tsv":"mtz_regular.tsv"),"UTF-8"))){
-   String line;while((line=br.readLine())!=null){String[] a=line.split("\\t",2);if(a.length!=2||!a[0].matches("[A-Za-z0-9_.$]+")||!a[1].matches("[a-z0-9_]+"))throw new IOException("Invalid alias");aliases.put(a[0],a[1]);}
+   String line;while((line=br.readLine())!=null){String[] a=line.split("\\t",2);if(a.length!=2||!a[0].matches("[A-Za-z0-9_.$]+")||!a[1].matches("[a-z0-9_]+"))throw new IOException("Invalid alias");if(CategoryGroups.supports(prefix,a[1]))aliases.put(a[0],a[1]);}
   }
   // Encode each unique drawable once, then stream it to all package aliases.
   Map<String,List<String>> grouped=new LinkedHashMap<>();
@@ -44,7 +44,7 @@ final class MtzBuilder {
   try(ZipOutputStream outer=new ZipOutputStream(new BufferedOutputStream(new FileOutputStream(part)))){
    outer.setLevel(1);
    String label=LauncherEdition.label(prefix);
-   String desc="<?xml version=\"1.0\" encoding=\"UTF-8\"?><MIUI-Theme><title>"+label+"</title><author>Kiyarash Farhid</author><designer>Kiyarash Farhid</designer><version>3.1.0</version><uiVersion>14</uiVersion><description>Nexus icons</description></MIUI-Theme>";
+   String desc="<?xml version=\"1.0\" encoding=\"UTF-8\"?><MIUI-Theme><title>"+label+"</title><author>Kiyarash Farhid</author><designer>Kiyarash Farhid</designer><version>2.0.2</version><uiVersion>14</uiVersion><description>Nexus icons</description></MIUI-Theme>";
    outer.putNextEntry(new ZipEntry("description.xml"));outer.write(desc.getBytes("UTF-8"));outer.closeEntry();
    outer.putNextEntry(new ZipEntry("icons"));
    ZipOutputStream inner=new ZipOutputStream(new FilterOutputStream(outer){@Override public void close()throws IOException{flush();}});

@@ -104,6 +104,9 @@ final class MaterialSkin {
             p.setColor(color);p.setStyle(Paint.Style.STROKE);p.setStrokeWidth(2);p.setStrokeCap(Paint.Cap.ROUND);p.setStrokeJoin(Paint.Join.ROUND);path.reset();
             if(("back".equals(icon)||"chevron".equals(icon))&&getLayoutDirection()==View.LAYOUT_DIRECTION_RTL){canvas.translate(24,0);canvas.scale(-1,1);}
             switch(icon){
+                case "heart":path.moveTo(12,21);path.cubicTo(10,19,2,14,2,8);path.cubicTo(2,2,9,1,12,6);path.cubicTo(15,1,22,2,22,8);path.cubicTo(22,14,14,19,12,21);canvas.drawPath(path,p);break;
+                case "clock":canvas.drawCircle(12,12,9,p);canvas.drawLine(12,6,12,12,p);canvas.drawLine(12,12,16,14,p);break;
+                case "split":canvas.drawRoundRect(3,5,21,19,3,3,p);canvas.drawLine(12,2,12,22,p);break;
                 case "back":path.moveTo(12,5);path.lineTo(5,12);path.lineTo(12,19);canvas.drawPath(path,p);canvas.drawLine(5,12,21,12,p);break;
                 case "search":canvas.drawCircle(10.5f,10.5f,6.5f,p);canvas.drawLine(15.5f,15.5f,21,21,p);break;
                 case "down":path.moveTo(6,9);path.lineTo(12,15);path.lineTo(18,9);canvas.drawPath(path,p);break;

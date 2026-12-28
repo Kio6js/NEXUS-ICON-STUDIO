@@ -24,7 +24,7 @@ def pack(style):
  af=ET.parse(src/'res/xml'/('hyper_filter.xml' if style=='hyper' else 'appfilter.xml'))
  if style!='hyper':
   for entry in af.findall('item'):
-   if entry.get('drawable','').startswith('ic_aurora_'):af.getroot().remove(entry)
+   if entry.get('drawable','').startswith(('ic_aurora_','ic_borealis_')):af.getroot().remove(entry)
  items=af.findall('item');assert len(items)==(507 if style=="hyper" else 5352)
  if style=='hyper':
   for i in items:

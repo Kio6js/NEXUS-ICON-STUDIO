@@ -84,7 +84,7 @@ final class BackupExporter {
             Set<String> included=new HashSet<>();List<BackupArchive.Entry> entries=new ArrayList<>();int shared=0;
             for(int i=0;i<source.length();i++){
                 j.check();JSONObject record=source.getJSONObject(i);String id=record.getString("name"),category=record.getString("category");
-                if(!j.profile.includes(id,category))continue;
+                if(!CategoryGroups.supports(selectedEra,id)||!j.profile.includes(id,category))continue;
                 if(!id.matches("[a-z0-9_]+")||!included.add(id))throw new IOException("Invalid or duplicate resource name");
                 if(BackupProfiles.owners(id,category).isEmpty())shared++;
                 int resource=c.getResources().getIdentifier(selectedEra+id,"drawable",c.getPackageName());
@@ -118,7 +118,7 @@ final class BackupExporter {
                 }
             }
             serializer.endTag(null,"resources");serializer.endDocument();serializer.flush();
-            JSONObject manifest=new JSONObject();manifest.put("schema",1);manifest.put("era",selectedEra);manifest.put("pack_version","2.6.0");manifest.put("profile",j.profile.id);manifest.put("profile_label",j.profile.label);
+            JSONObject manifest=new JSONObject();manifest.put("schema",1);manifest.put("era",selectedEra);manifest.put("pack_version","2.0.2");manifest.put("profile",j.profile.id);manifest.put("profile_label",j.profile.label);
             manifest.put("format",j.png?"PNG":"original_lossless");manifest.put("icons",included.size());manifest.put("shared_icons",shared);manifest.put("excluded_icons",source.length()-included.size());manifest.put("mapped_packages",filtered.length());manifest.put("component_entries",mapped);
             manifest.put("note","Archive of pack artwork and static mappings, not an APK or installed-app backup.");
             entries.add(BackupArchive.text("manifest.json",manifest.toString(2)));

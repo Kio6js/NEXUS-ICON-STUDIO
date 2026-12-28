@@ -182,6 +182,12 @@ class RenaissanceActivity : ComponentActivity() {
     }
     private val budget by lazy { AuroraBudget(this) }
     private var vintage by mutableStateOf(false)
+    private var transit by mutableStateOf<Boolean?>(null)
+    private val currentYear by lazy { java.util.Calendar.getInstance().get(java.util.Calendar.YEAR) }
+    private fun travel(past:Boolean){
+        if(transit!=null || vintage==past)return
+        if(motionOK && StudioPrefs.performance(this)!="lite")transit=past else vintage=past
+    }
     private var autoArt by mutableStateOf(false)
     private var wallpaperInk by mutableIntStateOf(0)
     private val epochs=listOf("2007","2010","2012","2026","Hyper","Mono","Original")
@@ -196,7 +202,7 @@ class RenaissanceActivity : ComponentActivity() {
                 Image(painterResource(variants[lo]),epochs[lo],Modifier.fillMaxSize())
                 if(lo<3)Image(painterResource(variants[lo+1]),null,Modifier.fillMaxSize(),alpha=year-lo)
             }
-            Text("Time Machine  ·  "+epochs[year.roundToInt()],style=MaterialTheme.typography.titleMedium)
+            Text("Timeline  ·  "+epochs[year.roundToInt()],style=MaterialTheme.typography.titleMedium)
             Slider(year,{year=it},valueRange=0f..3f,onValueChangeFinished={year=year.roundToInt().toFloat()})
             Row(Modifier.fillMaxWidth(),horizontalArrangement=Arrangement.SpaceBetween){
                 epochs.take(4).forEachIndexed{i,v->TextButton(onClick={year=i.toFloat()}){Text(v)}}
@@ -240,7 +246,7 @@ class RenaissanceActivity : ComponentActivity() {
         val symbols=remember{listOf("photos","game_center","clock","app_store","compass","camera","settings","maps","notes","weather","contacts","safari").map{resources.getIdentifier("era2007_ic_phone_"+it+"_uncropped","drawable",packageName)}}
         val titles=listOf(label("Gallery","گالری"),label("Favorites","علاقه‌ها"),label("Recent","اخیر"),label("Categories","دسته‌ها"),
             label("Surprise me","تصادفی"),label("Home Preview","پیش‌نمایش"),label("Settings","تنظیمات"),label("Apply pack","اعمال تم"),
-            label("History","تاریخچه"),label("Wallpaper","پس‌زمینه"),label("About","درباره"),"Aurora")
+            label("History","تاریخچه"),label("Wallpaper","پس‌زمینه"),label("About","درباره"),label("Museum","موزه"))
         val store=remember{getSharedPreferences("classic_desktop",0)}
         var wall by remember{mutableIntStateOf(store.getInt("wall",0).coerceIn(0,2))}
         var dense by remember{mutableStateOf(store.getBoolean("dense",false))}
@@ -255,7 +261,7 @@ class RenaissanceActivity : ComponentActivity() {
                 val a=JSONArray(assets.open("catalog.json").bufferedReader().use{it.readText()})
                 (0 until a.length()).mapNotNull{idx->
                     val item=a.getJSONObject(idx);val id=item.getString("name")
-                    if(id.startsWith("ic_aurora_"))null else {
+                    if(!CategoryGroups.supports("era2007_",id))null else {
                         val res=resources.getIdentifier("era2007_"+id,"drawable",packageName)
                         if(res==0)null else IconEntry(id,item.getString("label"),item.getString("category"),"",res,"")
                     }
@@ -281,7 +287,7 @@ class RenaissanceActivity : ComponentActivity() {
             store.edit().putString("recent",recent.joinToString("|")).apply()
         }
         fun leave(){
-            if(page==-1)vintage=false
+            if(page==-1)travel(false)
             else page=when(page){12->from;13->3;else->-1}
         }
         BackHandler{leave()}
@@ -324,7 +330,7 @@ class RenaissanceActivity : ComponentActivity() {
         }
         Column(Modifier.fillMaxSize().background(Color(0xffd5dbe4))){
             Row(Modifier.fillMaxWidth().background(bar).padding(horizontal=8.dp,vertical=3.dp),verticalAlignment=Alignment.CenterVertically){
-                Gloss(if(page<0)"Aurora" else tr("Back")){leave()}
+                if(page<0)Gloss(label("Wall","تصویر")){page=9} else Gloss(tr("Back")){leave()}
                 Text(when(page){-1->"Nexus 2007";12->label("Icon","آیکون");13->tr(group);else->titles[page]},
                     Modifier.weight(1f),textAlign=TextAlign.Center,maxLines=1,overflow=TextOverflow.Ellipsis,
                     color=Color.White,fontWeight=FontWeight.Bold,fontSize=19.sp,style=raised)
@@ -342,7 +348,7 @@ class RenaissanceActivity : ComponentActivity() {
                         Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal=10.dp,vertical=18.dp),verticalArrangement=Arrangement.spacedBy(14.dp)){
                             Column(Modifier.fillMaxWidth().padding(horizontal=6.dp).clip(RoundedCornerShape(15.dp)).background(Color(0x69001020))
                                 .border(1.dp,Color(0x70ffffff),RoundedCornerShape(15.dp)).padding(16.dp)){
-                                Text("Travel to 2007",color=Color.White,fontWeight=FontWeight.Bold,fontSize=26.sp,style=raised)
+                                Text(packText("January 2007","ژانویهٔ ۲۰۰۷","Январь 2007"),color=Color.White,fontWeight=FontWeight.Bold,fontSize=26.sp,style=raised)
                                 Text(if(data.isEmpty())"…" else data.size.toString()+" "+label("icons","آیکون")+"   •   "+groups.size+" "+label("categories","دسته"),color=Color.White,fontSize=14.sp)
                             }
                             titles.indices.chunked(cols).forEach{row->
@@ -354,7 +360,7 @@ class RenaissanceActivity : ComponentActivity() {
                                                 4->data.randomOrNull()?.let{showIcon(it)}
                                                 5,7->{vintage=false;activateStyle("era2007_",if(i==5)"homepreview" else "apply")}
                                                 8->{vintage=false;go("changelog")}
-                                                11->vintage=false
+                                                11->{vintage=false;go("museum")}
                                                 else->page=i
                                             }
                                         }.padding(3.dp),horizontalAlignment=Alignment.CenterHorizontally){
@@ -415,12 +421,15 @@ class RenaissanceActivity : ComponentActivity() {
                             }
                             else->{
                                 Image(painterResource(R.drawable.universal_original),null,Modifier.align(Alignment.CenterHorizontally).size(100.dp))
-                                Text("Nexus Icon Studio\nAurora 1.0.2\nKiyarash Farhid",Modifier.fillMaxWidth().padding(20.dp),textAlign=TextAlign.Center,color=ink,fontSize=18.sp)
+                                Text("Nexus Icon Studio\nBorealis 2.0.2\nKiyarash Farhid",Modifier.fillMaxWidth().padding(20.dp),textAlign=TextAlign.Center,color=ink,fontSize=18.sp)
                                 ClassicRow(tr("Nexus Museum")){vintage=false;go("museum")}
                             }
                         }
                     }
                 }
+            }
+            if(page<0)Box(Modifier.fillMaxWidth().background(Color(0xff091630)).padding(10.dp)){
+                TimeConsole(packText("Back to the future","بازگشت به آینده","Назад в будущее"),currentYear,true){travel(false)}
             }
         }
     }
@@ -462,7 +471,7 @@ class RenaissanceActivity : ComponentActivity() {
         Column(Modifier.fillMaxWidth().clip(MaterialTheme.shapes.large).background(Color(skin.surface)).padding(horizontal=12.dp,vertical=8.dp)){
             Row(verticalAlignment=Alignment.CenterVertically){
                 Text(packText("Discover","کشف آیکون‌ها","Подборка"),Modifier.weight(1f),style=MaterialTheme.typography.titleMedium,color=mainInk(skin.surface))
-                TextButton(onClick={jump++}){Text(tr("Shuffle preview"))}
+                FilledTonalButton(colors=ButtonDefaults.filledTonalButtonColors(containerColor=Color(plate(2)),contentColor=mainInk(plate(2))),onClick={jump++}){Text(tr("Shuffle preview"))}
             }
             Row(Modifier.fillMaxWidth(),horizontalArrangement=Arrangement.SpaceEvenly){
                 picks.forEach{item->
@@ -477,12 +486,11 @@ class RenaissanceActivity : ComponentActivity() {
             Text("1.0   ·   Java",style=MaterialTheme.typography.headlineSmall)
             Text("400 icons  /  The original collection")
             Ribbon("",demoIds)
-            Text("2.0   ·   Time Machine",style=MaterialTheme.typography.headlineSmall)
+            Text("2.0   ·   Timeline",style=MaterialTheme.typography.headlineSmall)
             EpochSlider(demoIds[2])
             Text("3.4.0   ·   Prism",style=MaterialTheme.typography.headlineSmall)
             Ribbon("era2026_",demoIds)
             Text("1.0   ·   Aurora   /   Reboot")
-            Button(onClick={vintage=true;go("home")}){Text("Take me back to 2007")}
             TextButton(onClick={go("changelog")}){Text(tr("What's new"))}
         }
     }
@@ -556,7 +564,17 @@ class RenaissanceActivity : ComponentActivity() {
     private fun mainInk(fill:Int=skin.background,preferred:Int=skin.foreground)=Color(ReadableColors.main(fill,preferred))
     private fun supportingInk(fill:Int=skin.background,preferred:Int=skin.secondary)=Color(ReadableColors.supporting(fill,preferred))
     private fun controlInk(fill:Int,preferred:Int)=Color(ReadableColors.control(fill,preferred))
-    private fun actionFill(title:String)=if(isPlayful)MaterialSkin.mix(skin.surface,NexusPlayful.colors(title,dark)[0],.004f*intensity) else skin.surface
+    private val hues=intArrayOf(0xffbf3265.toInt(),0xff6242ca.toInt(),0xff00786c.toInt(),0xffb94d0a.toInt(),0xff1166c9.toInt(),0xff903aa8.toInt())
+    private fun accent(i:Int)=if(isPlayful && !prefs.isSteel())hues[(i and Int.MAX_VALUE)%hues.size] else skin.primary
+    private fun plate(i:Int)=MaterialSkin.mix(skin.surface,accent(i),if(isPlayful)(if(dark).24f else .09f)+intensity*.0011f else .075f)
+    private fun actionFill(title:String)=plate(title.hashCode())
+    @Composable private fun Badge(glyph:String,index:Int){
+        val bg=accent(index)
+        val ink=ReadableColors.main(bg,0xffffffff.toInt())
+        Box(Modifier.size(36.dp).clip(RoundedCornerShape(12.dp)).background(Color(bg)),contentAlignment=Alignment.Center){
+            key(glyph){AndroidView(factory={MaterialSkin.Glyph(it,glyph,ink)},update={it.update(ink,false)},modifier=Modifier.size(21.dp))}
+        }
+    }
     private fun cardFill(category:String)=if(isPlayful)MaterialSkin.mix(skin.surface,NexusPlayful.colors(category,dark)[0],.004f*intensity) else skin.surface
     private fun dockPadding()=if(dockOff)20.dp else (dockHeight()+18).dp
     private var returnPage by mutableStateOf("studio")
@@ -593,7 +611,7 @@ class RenaissanceActivity : ComponentActivity() {
         override fun sizeOf(key:Int,value:Bitmap)=value.allocationByteCount
     }
     override fun attachBaseContext(base:Context){super.attachBaseContext(AppearancePrefs.configured(base))}
-    private fun tr(value:String)=words.get(value)
+    private fun tr(value:String)=if(value=="Timeline")packText("Timeline","خط زمان","Шкала времени") else words.get(value)
     private fun dp(value:Int)=(value*resources.displayMetrics.density+.5f).toInt()
     private fun fingerprint(p:AppearancePrefs):String = try {p.json().toString()+StudioPrefs.exportProfile(this).toString()} catch(e:Exception){p.theme.id}
     override fun onCreate(savedInstanceState:Bundle?){
@@ -635,9 +653,9 @@ class RenaissanceActivity : ComponentActivity() {
             it.setViewCompositionStrategy(ViewCompositionStrategy.DisposeOnDetachedFromWindow)
             it.setContent {
                 NexusTheme {
-                    DisposableEffect(vintage){
+                    DisposableEffect(vintage,dockMode,transit){
                         val bar=glass
-                        if(vintage){bar?.visibility=android.view.View.GONE;bar?.pauseCapture()}
+                        if(vintage || transit!=null){bar?.visibility=android.view.View.GONE;bar?.pauseCapture()}
                         onDispose{if(vintage || bar?.visibility==android.view.View.GONE){bar?.visibility=android.view.View.VISIBLE;bar?.paused=false;bar?.schedule()}}
                     }
                     LaunchedEffect(refresh,era){
@@ -654,7 +672,7 @@ class RenaissanceActivity : ComponentActivity() {
                                         IconEntry(id,label,cat,UiStrings.searchKey(label+" "+o.getString("label")+" "+fa.icon(o.getString("label"))+" "+ru.icon(o.getString("label"))+" "+cat+" "+o.optString("packages")+" "+id),0,UiStrings.searchKey(cat+" "+o.optString("stem",label)).removeSuffix(" uncropped"))
                                     }.also{catalogMetadata[mi]=it}
                                     }
-                                    data.mapNotNull{if(prefix.isNotEmpty() && it.id.startsWith("ic_aurora_"))return@mapNotNull null;val rid=resources.getIdentifier(prefix+it.id,"drawable",packageName);if(rid==0)null else it.copy(resource=rid)}
+                                    data.mapNotNull{if(!CategoryGroups.supports(prefix,it.id))return@mapNotNull null;val rid=resources.getIdentifier(prefix+it.id,"drawable",packageName);if(rid==0)null else it.copy(resource=rid)}
                                 }.also{recentStyles.put(prefix,it)}
                                 loaded=true;error=false;glass?.schedule()
                             } catch(e:kotlinx.coroutines.CancellationException){throw e} catch(e:Exception){error=true}
@@ -705,6 +723,7 @@ class RenaissanceActivity : ComponentActivity() {
                             else -> Home()
                         }
                     }
+                    Box(Modifier.fillMaxSize()){
                     if(vintage) Classic2007() else Box(Modifier.fillMaxSize()){Surface(modifier=Modifier.fillMaxSize().then(if(menus>0 && glassEnabled && prism.blur>0)Modifier.blur(minOf(10,prism.blur).dp) else Modifier),color=Color(skin.background),contentColor=mainInk()){
                         Column(Modifier.fillMaxSize()){
                             if(dockOff)Box(Modifier.fillMaxWidth().height(dockHeight().dp).background(Color(skin.surface))){Navigation()}
@@ -736,6 +755,11 @@ class RenaissanceActivity : ComponentActivity() {
                         }
                     }
                     DockRail()
+                    }
+                    transit?.let{past->
+                        BackHandler{}
+                        TimeTransit(past,currentYear,{vintage=past},{transit=null})
+                    }
                     }
                 }
             }
@@ -1008,18 +1032,13 @@ class RenaissanceActivity : ComponentActivity() {
         val interaction=remember{MutableInteractionSource()}
         val pressed by interaction.collectIsPressedAsState()
         val scale by animateFloatAsState(if(pressed&&motionOK) .985f else 1f,if(motionOK)tween(if(pressed)95 else 165) else snap(),label="card bounce")
-        val pop=NexusPlayful.colors(title,dark)
         val fill=if(prefs.isSteel())metal.surface() else actionFill(title)
-        val iconFill=when{voidMode->skin.surface;isPlayful || style==ThemeProfile.SILK->pop[0];else->skin.container}
-        val iconInk=ReadableColors.main(iconFill,if(voidMode)skin.foreground else if(isPlayful||style==ThemeProfile.SILK)pop[1] else skin.onContainer)
         val detailInk=if(prefs.isSteel())Color(metal.fg()) else supportingInk(fill)
         val glyphInk=ReadableColors.ink(fill,skin.secondary,3.0)
         Surface(shape=MaterialTheme.shapes.large,color=Color(fill),contentColor=mainInk(fill),
             modifier=Modifier.fillMaxWidth().graphicsLayer{scaleX=scale;scaleY=1f-(1f-scale)*1.85f}.clip(MaterialTheme.shapes.large).clickable(interactionSource=interaction,indication=if(motionOK)androidx.compose.foundation.LocalIndication.current else null,onClick=action)){
             Row(Modifier.panel().padding(horizontal=12.dp,vertical=if(style==ThemeProfile.SILK)9.dp else 12.dp),verticalAlignment=Alignment.CenterVertically,horizontalArrangement=Arrangement.spacedBy(12.dp)){
-                Box(Modifier.size(if(voidMode)30.dp else 40.dp).clip(if(style==ThemeProfile.AQUA)CircleShape else RoundedCornerShape(14.dp)).background(Color(iconFill)),contentAlignment=Alignment.Center){
-                    AndroidView(factory={MaterialSkin.Glyph(it,when(title){"Gallery","Icon Composer","Home Preview"->"grid";"Settings","Appearance","Nexus Prism Engine"->"settings";"Favorites"->"sun";"Backup","Collections"->"layers";else->"info"},iconInk)},update={it.update(iconInk,false)},modifier=Modifier.size(23.dp))
-                }
+                Badge(when(title){"Gallery","Icon Composer","Home Preview","Borealis 2000"->"grid";"Settings","Appearance","Nexus Prism Engine"->"settings";"Favorites"->"sun";"Backup","Collections","Profile Studio"->"layers";else->"info"},title.hashCode())
                 Column(Modifier.weight(1f),verticalArrangement=Arrangement.spacedBy(2.dp)){
                     Text(tr(title),style=MaterialTheme.typography.titleMedium,color=mainInk(fill),fontWeight=FontWeight.SemiBold)
                     if(detail.isNotEmpty())Text(tr(detail),style=MaterialTheme.typography.bodyMedium,color=detailInk)
@@ -1029,20 +1048,15 @@ class RenaissanceActivity : ComponentActivity() {
         }
     }
     @Composable private fun QuickTile(title:String,glyph:String,index:Int,modifier:Modifier=Modifier,action:()->Unit){
-        val fill=when{
-            candy->candyFill(index)
-            personality=="night"->MaterialSkin.mix(skin.surface,0xff54468d.toInt(),.32f)
-            isPlayful->MaterialSkin.mix(skin.surface,NexusPlayful.colors(title,dark)[0],intensity*.008f)
-            else->skin.surface
-        }
+        val fill=plate(index)
         val color=ReadableColors.main(fill,skin.foreground)
         val interaction=remember{MutableInteractionSource()}
         val held by interaction.collectIsPressedAsState()
         val shrink by animateFloatAsState(if(held&&motionOK).98f else 1f,if(motionOK)tween(if(held)95 else 165) else snap(),label="quick tile")
         Surface(color=Color(fill),contentColor=Color(color),shape=MaterialTheme.shapes.large,modifier=modifier.graphicsLayer{scaleX=shrink;scaleY=1f-(1f-shrink)*1.8f}.clip(MaterialTheme.shapes.large).clickable(interactionSource=interaction,indication=if(motionOK)androidx.compose.foundation.LocalIndication.current else null){touch();action()}){
-            Column(Modifier.panel().padding(horizontal=8.dp,vertical=15.dp),horizontalAlignment=Alignment.CenterHorizontally,verticalArrangement=Arrangement.spacedBy(8.dp)){
-                AndroidView(factory={MaterialSkin.Glyph(it,glyph,color)},modifier=Modifier.size(25.dp))
-                Text(tr(title),style=MaterialTheme.typography.labelLarge,color=Color(color),textAlign=TextAlign.Center,maxLines=2,minLines=2,overflow=TextOverflow.Ellipsis)
+            Column(Modifier.panel().padding(horizontal=5.dp,vertical=10.dp),horizontalAlignment=Alignment.CenterHorizontally,verticalArrangement=Arrangement.spacedBy(8.dp)){
+                Badge(glyph,index)
+                Text(tr(title),style=MaterialTheme.typography.labelLarge,color=Color(color),textAlign=TextAlign.Center,maxLines=3,minLines=2,overflow=TextOverflow.Ellipsis)
             }
         }
     }
@@ -1088,32 +1102,46 @@ class RenaissanceActivity : ComponentActivity() {
             onDrawBehind{drawRect(glow);drawRect(echo);drawCircle(Color.White.copy(alpha=.1f),size.width*.51f,Offset(size.width*.89f,0f),style=androidx.compose.ui.graphics.drawscope.Stroke(1.dp.toPx()))}
         }.border(1.dp,Color.White.copy(alpha=.18f),shape).padding(20.dp),verticalArrangement=Arrangement.spacedBy(16.dp)){
             Text(tr(if(prefix==era)"Saved style" else "Preview"),style=MaterialTheme.typography.labelLarge,color=Color(0xffe4e7fa))
-            Text(tr(eras.first{it.first==prefix}.second),color=Color.White,style=MaterialTheme.typography.headlineMedium)
+            val secret=if(screen=="home" && prefix=="era2007_" && era==prefix){
+                var count by remember{mutableIntStateOf(0)}
+                var last by remember{mutableStateOf(0L)}
+                Modifier.clickable(interactionSource=remember{MutableInteractionSource()},indication=null){
+                    val now=android.os.SystemClock.elapsedRealtime()
+                    count=if(now-last>900L)1 else count+1
+                    last=now
+                    if(count==7){count=0;touch();travel(true)}
+                }
+            }else Modifier
+            Text(tr(eras.first{it.first==prefix}.second),modifier=secret,color=Color.White,style=MaterialTheme.typography.headlineMedium)
             Ribbon(prefix,if(prefix!=era && (prefix=="erahyper_"||era=="erahyper_"))demoIds else ids)
         }
     }
     @Composable private fun Home(){
         Page("Nexus Icon Studio"){
             Showcase(era,remember(era,sampleRevision){savedSamples(era)})
-            Row(Modifier.fillMaxWidth().horizontalScroll(rememberScrollState()),horizontalArrangement=Arrangement.SpaceBetween){
-                TextButton(onClick={autoArt=true;go("editor")}){Text("Icon DNA")}
-                TextButton(onClick={go("time")}){Text(tr("Time Machine"))}
-                TextButton(onClick={go("homepreview")}){Text(tr("Before / After"))}
+            if(era.isEmpty())Action("Borealis 2000",packText("2,000 new icons","۲٬۰۰۰ آیکون جدید","2 000 новых значков")){selectGallery("Borealis 2000")}
+            Row(Modifier.fillMaxWidth(),horizontalArrangement=Arrangement.spacedBy(8.dp)){
+                QuickTile("Icon DNA","filter",0,Modifier.weight(1f)){autoArt=true;go("editor")}
+                QuickTile("Timeline","clock",1,Modifier.weight(1f)){go("time")}
+                QuickTile("Before / After","split",2,Modifier.weight(1f)){go("homepreview")}
             }
-            Row(Modifier.fillMaxWidth(),verticalAlignment=Alignment.CenterVertically){
-                Text(if(loaded)icons.size.toString()+" "+packText("icons","آیکون","значков") else "…",Modifier.weight(1f),color=supportingInk())
-                TextButton(enabled=loaded,onClick={shuffleSamples()}){Text(packText("Shuffle preview","تغییر نمونه‌ها","Сменить примеры"))}
+            val stats=plate(4)
+            Row(Modifier.fillMaxWidth().clip(MaterialTheme.shapes.large).background(Color(stats)).padding(horizontal=14.dp,vertical=4.dp),verticalAlignment=Alignment.CenterVertically){
+                Text(if(loaded)icons.size.toString()+" "+packText("icons","آیکون","значков") else "…",Modifier.weight(1f),color=mainInk(stats),fontWeight=FontWeight.Bold)
+                FilledTonalButton(enabled=loaded,onClick={shuffleSamples()},colors=ButtonDefaults.filledTonalButtonColors(containerColor=Color(skin.surface),contentColor=mainInk(skin.surface))){Text(packText("Shuffle preview","تغییر نمونه‌ها","Сменить примеры"))}
             }
             Row(horizontalArrangement=Arrangement.spacedBy(10.dp)){
-                Button(onClick={go("styles")},modifier=Modifier.weight(1f).heightIn(min=52.dp)){Text(tr("Icon styles"),textAlign=TextAlign.Center)}
-                FilledTonalButton(onClick={go("apply")},modifier=Modifier.weight(1f).heightIn(min=52.dp)){Text(tr("Apply pack"),textAlign=TextAlign.Center)}
+                listOf("Icon styles","Apply pack").forEachIndexed{i,title->
+                    val fill=accent(if(i==0)1 else 2)
+                    Button(onClick={go(if(i==0)"styles" else "apply")},colors=ButtonDefaults.buttonColors(containerColor=Color(fill),contentColor=mainInk(fill)),modifier=Modifier.weight(1f).heightIn(min=52.dp)){Text(tr(title),textAlign=TextAlign.Center)}
+                }
             }
             val featured=remember(icons,favorites){icons.filter{it.id in favorites}.take(4).ifEmpty{icons.takeLast(4)}}
             if(featured.isNotEmpty()){
                 val saved=featured.first().id in favorites
                 Row(Modifier.fillMaxWidth(),verticalAlignment=Alignment.CenterVertically){
                     Text(tr(if(saved)"Favorites" else "Gallery"),Modifier.weight(1f),style=MaterialTheme.typography.titleMedium)
-                    TextButton(onClick={selectGallery(if(saved)CategoryGroups.FAVORITES else "All")}){Text(tr("All icons"))}
+                    FilledTonalButton(colors=ButtonDefaults.filledTonalButtonColors(containerColor=Color(plate(1)),contentColor=mainInk(plate(1))),onClick={selectGallery(if(saved)CategoryGroups.FAVORITES else "All")}){Text(tr("All icons"))}
                 }
                 Row(Modifier.fillMaxWidth().clip(MaterialTheme.shapes.large).background(Color(skin.surface)).padding(8.dp),horizontalArrangement=Arrangement.spacedBy(6.dp)){
                     featured.forEach{item->Box(Modifier.weight(1f).clip(MaterialTheme.shapes.medium).clickable{openIcon(item.id)}.padding(7.dp)){
@@ -1123,15 +1151,14 @@ class RenaissanceActivity : ComponentActivity() {
                 }
             }
             Row(Modifier.fillMaxWidth(),horizontalArrangement=Arrangement.spacedBy(8.dp)){
-                QuickTile("Icon Doctor","grid",1,Modifier.weight(1f)){go("installed")}
-                QuickTile("Home Preview","home",2,Modifier.weight(1f)){go("homepreview")}
-                QuickTile("Studio","layers",3,Modifier.weight(1f)){go("studio")}
+                QuickTile("Icon Doctor","grid",3,Modifier.weight(1f)){go("installed")}
+                QuickTile("Home Preview","home",4,Modifier.weight(1f)){go("homepreview")}
+                QuickTile("Studio","layers",5,Modifier.weight(1f)){go("studio")}
             }
-            Action("Travel to 2007",packText("Classic desktop · 12 shortcuts","دسکتاپ کلاسیک · ۱۲ میان‌بر","Классический экран · 12 ярлыков")){vintage=true}
             ExploreEnd()
-            Row(Modifier.fillMaxWidth(),horizontalArrangement=Arrangement.SpaceBetween){
-                TextButton(onClick={selectGallery(CategoryGroups.FAVORITES)}){Text(tr("Favorites"))}
-                TextButton(onClick={go("changelog")}){Text(tr("What's new"))}
+            Row(Modifier.fillMaxWidth(),horizontalArrangement=Arrangement.spacedBy(8.dp)){
+                QuickTile("Favorites","heart",0,Modifier.weight(1f)){selectGallery(CategoryGroups.FAVORITES)}
+                QuickTile("What's new","clock",1,Modifier.weight(1f)){go("changelog")}
             }
         }
     }
@@ -1220,22 +1247,21 @@ class RenaissanceActivity : ComponentActivity() {
     @Composable private fun GroupPanel(title:String,entries:List<Triple<String,String,String>>,forced:Boolean=false){
         var expanded by rememberSaveable(title){mutableStateOf(title!="System")}
         val shown=forced||expanded
-        val fill=skin.surface
-        Surface(modifier=Modifier.fillMaxWidth(),shape=MaterialTheme.shapes.large,color=Color(fill),contentColor=mainInk(fill)){
-            Column{
-                Row(Modifier.fillMaxWidth().clickable(enabled=!forced){expanded=!expanded}.padding(horizontal=16.dp,vertical=17.dp),verticalAlignment=Alignment.CenterVertically){
-                    Text(tr(title),modifier=Modifier.weight(1f),style=MaterialTheme.typography.titleMedium,color=mainInk(fill))
-                    AndroidView(factory={MaterialSkin.Glyph(it,"down",ReadableColors.main(fill,skin.foreground))},modifier=Modifier.size(19.dp).graphicsLayer{rotationZ=if(shown)180f else 0f})
-                }
-                if(shown)entries.forEach{(name,desc,dest)->
-                    HorizontalDivider(Modifier.padding(horizontal=16.dp),color=Color(skin.outlineVariant))
-                    Row(Modifier.fillMaxWidth().clickable{navigate(dest)}.padding(horizontal=16.dp,vertical=12.dp),verticalAlignment=Alignment.CenterVertically){
-                        Column(Modifier.weight(1f)){
-                            Text(tr(name),style=MaterialTheme.typography.titleMedium,color=mainInk(fill))
-                            if(desc.isNotBlank())Text(tr(desc),style=MaterialTheme.typography.bodySmall,color=supportingInk(fill))
-                        }
-                        AndroidView(factory={MaterialSkin.Glyph(it,"chevron",ReadableColors.main(fill,skin.foreground))},modifier=Modifier.size(18.dp))
+        val fill=plate(title.hashCode())
+        Column(verticalArrangement=Arrangement.spacedBy(6.dp)){
+            Row(Modifier.fillMaxWidth().clip(MaterialTheme.shapes.large).background(Color(fill)).clickable(enabled=!forced){expanded=!expanded}.padding(16.dp),verticalAlignment=Alignment.CenterVertically){
+                Text(tr(title),Modifier.weight(1f),style=MaterialTheme.typography.titleMedium,fontWeight=FontWeight.Bold,color=mainInk(fill))
+                AndroidView(factory={MaterialSkin.Glyph(it,"down",ReadableColors.main(fill,skin.foreground))},update={it.update(ReadableColors.main(fill,skin.foreground),false)},modifier=Modifier.size(19.dp).graphicsLayer{rotationZ=if(shown)180f else 0f})
+            }
+            if(shown)entries.forEachIndexed{i,(name,desc,dest)->
+                val tint=plate(i+1)
+                Row(Modifier.fillMaxWidth().clip(MaterialTheme.shapes.medium).background(Color(tint)).clickable{navigate(dest)}.padding(12.dp),verticalAlignment=Alignment.CenterVertically,horizontalArrangement=Arrangement.spacedBy(12.dp)){
+                    Badge(when(dest){"appearance"->"sun";"prism","profiles","styles"->"layers";"identity","installed","collections"->"grid";"time","changelog"->"clock";"brand","backup","rescue"->"settings";"apply"->"check";"prismdemo"->"split";else->"info"},i+1)
+                    Column(Modifier.weight(1f)){
+                        Text(tr(name),style=MaterialTheme.typography.titleMedium,color=mainInk(tint))
+                        if(desc.isNotBlank())Text(tr(desc),style=MaterialTheme.typography.bodySmall,color=supportingInk(tint))
                     }
+                    AndroidView(factory={MaterialSkin.Glyph(it,"chevron",ReadableColors.main(tint,skin.foreground))},update={it.update(ReadableColors.main(tint,skin.foreground),false)},modifier=Modifier.size(18.dp))
                 }
             }
         }
@@ -1250,7 +1276,7 @@ class RenaissanceActivity : ComponentActivity() {
                 QuickTile("Collections","layers",1,Modifier.weight(1f)){go("collections")}
             }
             Row(Modifier.fillMaxWidth(),horizontalArrangement=Arrangement.spacedBy(12.dp)){
-                QuickTile("Home Preview","home",2,Modifier.weight(1f)){go("homepreview")}
+                QuickTile("Home Preview","home",4,Modifier.weight(1f)){go("homepreview")}
                 QuickTile("Backup","layers",3,Modifier.weight(1f)){legacy("backup")}
             }
             GroupPanel("Tools",listOf(Triple("Icon Workshop","Create your own retro icon","workshop"),Triple("Smart Mapping 2.0","Local icon choices and request reports","mapping"),Triple("Icon Request Center","Scan visible launcher activities","installed")))
@@ -1276,7 +1302,7 @@ class RenaissanceActivity : ComponentActivity() {
         Page("Profile Studio"){
             Text(tr("Current profile"),style=MaterialTheme.typography.titleLarge)
             Text(description(snapshot()))
-            Action("Time Machine","Gallery and exports"){go("styles")}
+            Action("Timeline","Gallery and exports"){go("styles")}
             Text(tr("Save appearance and glass settings. Restoring a profile pauses the theme schedule."))
             if(records.length()==0)Text(tr("No saved profiles yet"))
             OutlinedTextField(name,{name=it.take(48)},singleLine=true,label={Text(tr("Profile name"))},modifier=Modifier.fillMaxWidth())
@@ -1327,9 +1353,9 @@ class RenaissanceActivity : ComponentActivity() {
         var search by rememberSaveable{mutableStateOf("")}
         val groups=remember{listOf(
             "Personalization" to listOf(Triple("Appearance","Theme, font, language & motion","appearance"),Triple("Adaptive Brand Engine","Automatic device identity","brand"),Triple("App Icon Studio","Change the Nexus launcher icon","identity"),Triple("Nexus Prism Engine","Glass dock and visual effects","prism"),Triple("Prism Demo","Scroll to see the lens distort the colors beneath the dock.","prismdemo"),Triple("Profile Studio","Save and restore appearance profiles","profiles"),Triple("Theme Scheduler","Day and night theme","scheduler")),
-            "Icon pack" to listOf(Triple("Icon styles","Gallery and exports","styles"),Triple("Time Machine","2007 · 2010 · 2012 · 2026","time"),Triple("Retro Studio","Frames, shadows and shortcuts","editor"),Triple("Apply icon pack","Launcher setup guide","apply"),Triple("Icon Doctor","Coverage analyzer","installed"),Triple("Smart Mapping 2.0","Local icon choices and request reports","mapping"),Triple("Backup","Export brand-specific ZIP","backup"),Triple("Collections","Your own icon collections","collections"),Triple("Icon Composer","Make a retro icon","composer"),Triple("Home Preview","Preview your home screen","homepreview")),
+            "Icon pack" to listOf(Triple("Icon styles","Gallery and exports","styles"),Triple("Timeline","2007 · 2010 · 2012 · 2026","time"),Triple("Retro Studio","Frames, shadows and shortcuts","editor"),Triple("Apply icon pack","Launcher setup guide","apply"),Triple("Icon Doctor","Coverage analyzer","installed"),Triple("Smart Mapping 2.0","Local icon choices and request reports","mapping"),Triple("Backup","Export brand-specific ZIP","backup"),Triple("Collections","Your own icon collections","collections"),Triple("Icon Composer","Make a retro icon","composer"),Triple("Home Preview","Preview your home screen","homepreview")),
             "System" to listOf(Triple("Performance Lab","Speed and night schedule","performance"),Triple("Migration Center","Move your profile to the next version","migration"),Triple("Nexus Vault","Encrypted migration backup","vault"),Triple("Privacy","Launcher visibility and recovery","privacy"),Triple("Nexus Diagnostics","Compatibility and integrity checks","diagnostics"),Triple("Nexus Rescue","Restore settings safely","rescue")),
-            "Support" to listOf(Triple("Nexus Academy","Interactive guides","academy"),Triple("What's new","1.0.2 Aurora","changelog"),Triple("About Nexus Icon Studio","About the developer","about"))
+            "Support" to listOf(Triple("Nexus Academy","Interactive guides","academy"),Triple("What's new","2.0.2 Borealis","changelog"),Triple("About Nexus Icon Studio","About the developer","about"))
         )}
         Page("Settings"){
             Search(search,"Search settings"){search=it}
@@ -1359,7 +1385,7 @@ class RenaissanceActivity : ComponentActivity() {
         var open by remember{mutableStateOf(false)}
         MenuBackdrop(open)
         val valueText=tr(pairs.firstOrNull{it.first==value}?.second?:value)
-        val fill=skin.surface
+        val fill=plate(title.hashCode())
         Surface(Modifier.fillMaxWidth(),shape=MaterialTheme.shapes.medium,color=Color(fill),contentColor=mainInk(fill)){
             BoxWithConstraints(Modifier.fillMaxWidth().padding(horizontal=14.dp,vertical=6.dp)){
                 val availableWidth=maxWidth
@@ -1386,10 +1412,11 @@ class RenaissanceActivity : ComponentActivity() {
         }
     }
     @Composable private fun Toggle(title:String,checked:Boolean,change:(Boolean)->Unit){
-        Surface(Modifier.fillMaxWidth(),shape=MaterialTheme.shapes.medium,color=Color(skin.surface),contentColor=mainInk(skin.surface)){
+        val tint=if(checked)plate(2) else skin.surface
+        Surface(Modifier.fillMaxWidth(),shape=MaterialTheme.shapes.medium,color=Color(tint),contentColor=mainInk(tint)){
             Row(Modifier.fillMaxWidth().padding(horizontal=14.dp,vertical=10.dp),verticalAlignment=Alignment.CenterVertically,horizontalArrangement=Arrangement.spacedBy(8.dp)){
-                Text(tr(title),Modifier.weight(1f),style=MaterialTheme.typography.titleMedium,color=mainInk(skin.surface))
-                Switch(checked=checked,onCheckedChange=change)
+                Text(tr(title),Modifier.weight(1f),style=MaterialTheme.typography.titleMedium,color=mainInk(tint))
+                Switch(checked=checked,onCheckedChange=change,colors=SwitchDefaults.colors(checkedTrackColor=Color(accent(2)),checkedThumbColor=mainInk(accent(2))))
             }
         }
     }
@@ -1624,7 +1651,7 @@ class RenaissanceActivity : ComponentActivity() {
                         lastTap=now
                         if(logoTaps>=7){logoTaps=0; devSession.lock(); go("dev")}
                     })
-                Text("Studio  ·  1.0.2 Aurora",modifier=Modifier.clickable{taps++;if(taps==7){egg=true;taps=0;NexusDiscovery.unlock(this@RenaissanceActivity,"java")}}.padding(14.dp))
+                Text("Studio  ·  2.0.2 Borealis",modifier=Modifier.clickable{taps++;if(taps==7){egg=true;taps=0;NexusDiscovery.unlock(this@RenaissanceActivity,"java")}}.padding(14.dp))
                 Text(tr("Made by Kiyarash Farhid"))
                 Text(tr("Code: GPL-3.0-or-later"))
                 Text(tr("Artwork and fonts have separate terms."),textAlign=TextAlign.Center)
@@ -1700,9 +1727,9 @@ class RenaissanceActivity : ComponentActivity() {
                 val scan=packageManager.queryIntentActivities(Intent(Intent.ACTION_MAIN).addCategory(Intent.CATEGORY_LAUNCHER),0).map{info->
                     val component=keyOf(info);val pkg=info.activityInfo.packageName
                     val name=runCatching{info.loadLabel(packageManager).toString()}.getOrDefault(pkg)
-                    val state=when{component in mappings->"Mapped";manual.has(component)->"Local suggestion";packages.has(pkg)->"Possible activity change";else->"Unmapped"}
+                    val state=when{component in mappings->"Mapped";manual.optString(component) in lookup->"Local suggestion";packages.optString(pkg) in lookup->"Possible activity change";else->"Unmapped"}
                     val key=UiStrings.searchKey(name)
-                    val id=mappings[component]?:manual.optString(component).ifEmpty{packages.optString(pkg)}.ifEmpty{
+                    val id=mappings[component]?:manual.optString(component).takeIf{it in lookup}?:packages.optString(pkg).takeIf{it in lookup}?:run{
                         labels[key]?.id?:icons.firstOrNull{key.length>2 && it.search.contains(key)}?.id.orEmpty()
                     }
                     AppMatch(name,component,state,id)
@@ -1710,7 +1737,7 @@ class RenaissanceActivity : ComponentActivity() {
                 flags to scan
             }
             flagged=result.first;list=result.second;loading=false
-            StudioPrefs.set(this@RenaissanceActivity,"lastCoverage","1.0.2 Aurora · "+list.count{it.state=="Mapped"}+"/"+list.size)
+            StudioPrefs.set(this@RenaissanceActivity,"lastCoverage","2.0.2 Borealis · "+list.count{it.state=="Mapped"}+"/"+list.size)
         }
         Column(Modifier.fillMaxSize().prismBackdrop().padding(horizontal=16.dp,vertical=12.dp),verticalArrangement=Arrangement.spacedBy(8.dp)){
             GlassStack(Modifier.weight(1f).fillMaxWidth(),header={
@@ -1718,7 +1745,7 @@ class RenaissanceActivity : ComponentActivity() {
             Text((if(list.isEmpty())"—" else (100*list.count{it.state=="Mapped"}/list.size).toString()+"%")+" · "+tr("Mapped")+": "+list.count{it.state=="Mapped"}+" · "+tr("Unmapped")+": "+list.count{it.state!="Mapped"})
             Toggle("Only unmapped",missingOnly){missingOnly=it}
             FilledTonalButton(onClick={
-                val report=list.filter{it.state!="Mapped"}.joinToString("\n","Nexus Retro 1.0.2 Aurora · ${Build.MODEL} · Android ${Build.VERSION.RELEASE} · $launcherName\n"){it.label+" | "+it.component}
+                val report=list.filter{it.state!="Mapped"}.joinToString("\n","Nexus Retro 2.0.2 Borealis · ${Build.MODEL} · Android ${Build.VERSION.RELEASE} · $launcherName\n"){it.label+" | "+it.component}
                 getSystemService(ClipboardManager::class.java)?.setPrimaryClip(ClipData.newPlainText("Nexus",report))
                 Toast.makeText(this@RenaissanceActivity,tr("Copy"),Toast.LENGTH_SHORT).show()
             },modifier=Modifier.fillMaxWidth()){Text(tr("Copy unmapped"))}
@@ -1871,7 +1898,8 @@ class RenaissanceActivity : ComponentActivity() {
     private fun keyOf(a:android.content.pm.ResolveInfo)=a.activityInfo.packageName+"/"+a.activityInfo.name
     private val regularMappings by lazy{readMappings(R.xml.appfilter)}
     private val miMappings by lazy{readMappings(R.xml.hyper_filter)}
-    private val mappings get()=if(era=="erahyper_")miMappings else regularMappings
+    private val commonMappings by lazy{regularMappings.filterValues{CategoryGroups.supports("era2007_",it)}}
+    private val mappings get()=when(era){"erahyper_"->miMappings;""->regularMappings;else->commonMappings}
     private fun readMappings(xml:Int):Map<String,String>{
         val map=HashMap<String,String>()
         val x=resources.getXml(xml)
@@ -1939,7 +1967,7 @@ class RenaissanceActivity : ComponentActivity() {
                 val packages=org.json.JSONObject(assets.open(if(era=="erahyper_")"hyper_packages.json" else "packages.json").bufferedReader().use{it.readText()})
                 inventory.mapNotNull{(info,label)->
                     val key=keyOf(info)
-                    val id=manual.optString(key).ifBlank{mappings[key]?:packages.optString(info.activityInfo.packageName)}
+                    val id=manual.optString(key).takeIf{it in index}?:mappings[key]?:packages.optString(info.activityInfo.packageName)
                     index[id]?.let{PinTarget(key,label.ifBlank{info.activityInfo.packageName},it.resource)}
                 }
             }
@@ -1994,10 +2022,9 @@ class RenaissanceActivity : ComponentActivity() {
         val choices=eras.filter{it.first.startsWith("era20")==historic}
         val trial=choices.find{it.first==era}?.first?:choices.first().first
         val samples=remember(trial,sampleRevision){savedSamples(trial)}
-        Page(if(historic)"Time Machine" else "Icon styles"){
+        Page(if(historic)"Timeline" else "Icon styles"){
             Showcase(trial,samples)
             if(historic){
-                Button(onClick={vintage=true}){Text("Travel to 2007")}
                 EpochSlider(demoIds[2])
             }
             Text(packText("Tap a style to save it in Studio. Apply it separately in your launcher.","برای ذخیره در استودیو روی سبک بزن. اعمال روی لانچر جداست.","Нажмите стиль для сохранения. В лаунчере примените отдельно."),color=supportingInk(),style=MaterialTheme.typography.bodyMedium)
@@ -2013,7 +2040,7 @@ class RenaissanceActivity : ComponentActivity() {
             val prev=StudioPrefs.get(this@RenaissanceActivity,"previous_style","?")
             if(prev!=era && eras.any{it.first==prev})TextButton(onClick={activateStyle(prev,if(prev.startsWith("era20"))"time" else "styles")}){Text(packText("Restore","بازگردانی","Вернуть")+" · "+tr(eras.first{it.first==prev}.second))}
             if(!historic)ExploreEnd()
-            if(!historic)Action("Time Machine","2007 · 2010 · 2012 · 2026"){go("time")}
+            if(!historic)Action("Timeline","2007 · 2010 · 2012 · 2026"){go("time")}
             Button(onClick={activateStyle(trial,"gallery")},modifier=Modifier.fillMaxWidth()){Text(tr("Use in gallery and exports"))}
             FilledTonalButton(onClick={activateStyle(trial,"pins")},modifier=Modifier.fillMaxWidth()){Text(tr("Home shortcuts"))}
             if(MtzBuilder.xiaomi(this@RenaissanceActivity)){
@@ -2025,19 +2052,28 @@ class RenaissanceActivity : ComponentActivity() {
     }
     @Composable private fun History(){
         Page("Release Vault"){
+            Text("2.0.2   /   Borealis",style=MaterialTheme.typography.headlineSmall)
+            Text(packText("Simplified Home and style navigation","ساده‌سازی خانه و انتخاب سبک","Упрощена навигация по стилям"))
+            HorizontalDivider()
+            Text("2.0.1   /   Borealis",style=MaterialTheme.typography.headlineSmall)
+            Text(packText("Color cards and new icons in Settings","کارت‌های رنگی و آیکون‌های جدید تنظیمات","Цветные карточки и значки настроек"))
+            HorizontalDivider()
+            Text("2.0.0   /   Borealis",style=MaterialTheme.typography.headlineSmall)
+            Text(packText("2,000 new Original icons · Style-aware backups, MTZ and Icon Doctor · Safer wallpaper imports","۲٬۰۰۰ آیکون جدید در Original · اصلاح بکاپ، MTZ و تشخیص آیکون‌ها برای هر سبک · بهبود بارگذاری تصویر","2 000 новых значков Original · Исправления экспорта, диагностики и загрузки обоев"))
+            TextButton(onClick={activateStyle("","home");selectGallery("Borealis 2000")}){Text("Borealis 2000")}
+            HorizontalDivider()
             Text("1.0.2   /   Aurora",style=MaterialTheme.typography.headlineSmall)
-            Text("Classic desktop · Wallpapers · Recent icons · Discover · Dock lighting")
-            TextButton(onClick={vintage=true}){Text("Travel to 2007")}
+            Text("Discover · Dock lighting")
             HorizontalDivider()
             Text("1.0.1   /   Aurora",style=MaterialTheme.typography.headlineSmall)
-            Text("Aurora 4000 · Liquid lens · 2007 Edition")
+            Text("Aurora 4000 · Liquid lens")
             TextButton(onClick={activateStyle("","home");selectGallery("Aurora 4000")}){Text("Aurora 4000")}
             HorizontalDivider()
             Text("1.0   /   Aurora",style=MaterialTheme.typography.headlineSmall)
             Text("Reboot · Liquid navigation · Icon DNA · Adaptive effects")
             HorizontalDivider()
             Text("Legacy   /   1.0 – 3.4.0",style=MaterialTheme.typography.titleLarge)
-            listOf("3.4.0" to "Glass dock · New splash · Faster style switching","3.3.1" to "8 app fixes · All styles","3.3.0" to "Auto-save","3.2.0" to "Motion polish","3.1.0" to "MTZ · Launcher compatibility","3.0 Hotfix" to "Prism","2.6.0" to "Xiaomi · Plugins","2.5.0" to "Hyper · Mono","2.3.1" to "Nexus Icon Studio","2.3.0" to "Nexus Universal","2.2.0" to "All styles","2.1.0" to "Nexus Hyper 4 · Nexus Mono","2.0.1" to "Profile Studio","2.0.0" to "Time Machine","2.0 RC6 · 1,500" to "Copypus · Maglev","2.0 RC5" to "Liquid Glass","1.99" to "The Java Era","1.7 · 1,037" to "Collections","1.0 · 400" to "Original").forEach{(v,n)->
+            listOf("3.4.0" to "Glass dock · New splash · Faster style switching","3.3.1" to "8 app fixes · All styles","3.3.0" to "Auto-save","3.2.0" to "Motion polish","3.1.0" to "MTZ · Launcher compatibility","3.0 Hotfix" to "Prism","2.6.0" to "Xiaomi · Plugins","2.5.0" to "Hyper · Mono","2.3.1" to "Nexus Icon Studio","2.3.0" to "Nexus Universal","2.2.0" to "All styles","2.1.0" to "Nexus Hyper 4 · Nexus Mono","2.0.1" to "Profile Studio","2.0.0" to "Timeline","2.0 RC6 · 1,500" to "Copypus · Maglev","2.0 RC5" to "Liquid Glass","1.99" to "The Java Era","1.7 · 1,037" to "Collections","1.0 · 400" to "Original").forEach{(v,n)->
                 Text(v,style=MaterialTheme.typography.titleMedium);Text(tr(n));HorizontalDivider()
             }
             Button(onClick={selectGallery(CategoryGroups.NEW)}){Text(tr("What's new"))}
@@ -2160,13 +2196,36 @@ class RenaissanceActivity : ComponentActivity() {
         return result
     }
     @Composable private fun HomePreview(){
-        var grid by rememberSaveable{mutableStateOf(StudioPrefs.get(this,"grid211","4×6"))}
+        var grid by rememberSaveable{mutableStateOf(StudioPrefs.get(this,"grid211","4×6").takeIf{it in listOf("4×6","5×6","5×7")} ?: "4×6")}
         var split by rememberSaveable{mutableFloatStateOf(StudioPrefs.number(this,"preview_split",50,100)/100f)}
         var size by rememberSaveable{mutableFloatStateOf(40f+StudioPrefs.number(this,"preview_size",14,24))}
-        val file=java.io.File(filesDir,"home-preview.png")
-        var wall by remember{mutableStateOf<Bitmap?>(BitmapFactory.decodeFile(file.absolutePath))}
+        val file=remember{android.util.AtomicFile(java.io.File(filesDir,"home-preview.png"))}
+        var wall by remember{mutableStateOf<Bitmap?>(null)}
+        var reading by remember{mutableStateOf(true)}
+        LaunchedEffect(Unit){
+            wall=withContext(Dispatchers.IO){runCatching{file.openRead().use{BitmapFactory.decodeStream(it)}}.getOrNull()}
+            reading=false
+        }
+        val scope=rememberCoroutineScope()
         val picker=rememberLauncherForActivityResult(ActivityResultContracts.GetContent()){uri->
-            if(uri!=null)runCatching{val bmp=IconWorkshop.read(contentResolver,uri);file.outputStream().use{bmp.compress(Bitmap.CompressFormat.PNG,100,it)};wall=bmp}.onFailure{Toast.makeText(this,tr("Could not decode icon"),Toast.LENGTH_SHORT).show()}
+            if(uri!=null)scope.launch{
+                reading=true
+                try{
+                    wall=withContext(Dispatchers.IO){
+                        val b=IconWorkshop.read(contentResolver,uri)
+                        val stream=file.startWrite()
+                        try{
+                            check(b.compress(Bitmap.CompressFormat.PNG,100,stream))
+                            file.finishWrite(stream)
+                        }catch(t:Throwable){file.failWrite(stream);throw t}
+                        b
+                    }
+                    wallpaperInk=0
+                    StudioPrefs.set(this@RenaissanceActivity,"wallInk",0)
+                }catch(e:kotlinx.coroutines.CancellationException){throw e}
+                catch(e:Exception){Toast.makeText(this@RenaissanceActivity,tr("Could not decode icon"),Toast.LENGTH_SHORT).show()}
+                finally{reading=false}
+            }
         }
         val extracted by produceState(0,wall){value=0;wall?.let{value=withContext(Dispatchers.Default){AuroraArt.palette(it)}}}
         val pair by produceState<Pair<Bitmap,Bitmap>?>(null,grid,wall,icons,size,wallpaperInk){
@@ -2189,7 +2248,7 @@ class RenaissanceActivity : ComponentActivity() {
             Slider(split,{split=it},onValueChangeFinished={StudioPrefs.set(this@RenaissanceActivity,"preview_split",(split*100).roundToInt())})
             Text(tr("Icon size"));Slider(size,{size=it},valueRange=40f..64f,onValueChangeFinished={StudioPrefs.set(this@RenaissanceActivity,"preview_size",size.toInt()-40)})
             SavePicture(pair?.first,overlay=pair?.second,amount=split)
-            Button(onClick={picker.launch("image/*")}){Text(tr("Choose wallpaper"))}
+            Button(enabled=!reading,onClick={picker.launch("image/*")}){Text(tr("Choose wallpaper"))}
             if(Build.VERSION.SDK_INT>=27)TextButton(onClick={
                 wallpaperInk=wallColors.first.toArgb()
                 StudioPrefs.set(this@RenaissanceActivity,"wallInk",wallpaperInk)
@@ -2200,7 +2259,7 @@ class RenaissanceActivity : ComponentActivity() {
                     StudioPrefs.set(this@RenaissanceActivity,"wallInk",wallpaperInk)
                 }){Text(if(wallpaperInk==extracted)tr("Reset") else packText("Use in preview & Icon DNA","اعمال روی پیش‌نمایش و Icon DNA","Цвет обоев для Icon DNA"))}
             }
-            TextButton(onClick={file.delete();wall=null;wallpaperInk=0;StudioPrefs.set(this@RenaissanceActivity,"wallInk",0)}){Text(tr("Reset wallpaper"))}
+            TextButton(enabled=!reading,onClick={file.delete();wall=null;wallpaperInk=0;StudioPrefs.set(this@RenaissanceActivity,"wallInk",0)}){Text(tr("Reset wallpaper"))}
             Text(tr("Preview only. Your actual launcher is not changed."))
         }
     }
